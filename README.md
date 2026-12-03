@@ -298,6 +298,33 @@ Points drift: the same 54 entries read 116,476 that morning versus 114,812 at ma
 so it does not establish that the proofs are correct — only that they contain no obvious escape hatch and
 state what the platform says they state.
 
+## 8f. What else follows from the same axiom (2026-12-04 sweep)
+
+`reports/derive_scan/` records a sweep of all 475 claimable tasks asking which of them are derivable from the
+*single* trusted input `|psi(x) - x| <= 0.94 sqrt(x)` (11 < x <= 1e19) plus Mathlib alone.
+
+**Result: none beyond the 36 already covered.** The vein is exhausted for that one axiom:
+
+| verdict | tasks |
+|---|---:|
+| already-done (35 psi + 1 theta) | 36 |
+| not-derivable | 439 |
+
+Two near misses, with precise gaps (not hand-waving):
+
+* `L-goldbach-cut-9d71819f` (theta interval): the **lower** bound `5e-2 sqrt x < x - theta x` is proved on the
+  whole frozen range `x >= 1427`; the **upper** bound `x - theta x <= 1.95 sqrt x` is proved only on
+  `[1e13, 1e19]`. The chain gives `2.639 sqrt x` at `x = 1427` and `1.95138 sqrt x` at `x = 1e12`; the crossing
+  point is `x0 = 1.988e12`. Closing it needs a psi constant `<= 0.4125` (ours is 0.94, 2.3x) or a sharper
+  explicit theta input — or a task whose interval starts at `1e13`.
+* `L-goldbach-cut-69c32d27`: provable on `[1e12, 1e19]` with 17.6 % margin, but the frozen quantifier has no
+  upper bound, and Mathlib only supplies `theta >= 0.69 x` above `1e19`.
+* `L-goldbach-cut-ddcd9943`: numerically satisfiable at the low end, but the interval ends at `e^45 = 3.5e19`,
+  i.e. 3.5x beyond the axiom's `1e19` domain (later intervals reach `e^200`).
+
+Compiled evidence for the two `9d71819f` halves is in `handoff/derive/lean/` in the working tree
+(`rc = 0`, axioms `[propext, Classical.choice, psi_error_bound_094, Quot.sound]`).
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

@@ -1,0 +1,230 @@
+{
+ "schema": "goldbach.lit.receipt/v1",
+ "entry_id": "bmobr-2018-thm1.1-psi-ap-blanket",
+ "trust_level": "L1",
+ "kind": "peer-reviewed-theorem (blanket corollary)",
+ "verified_on": "2026-12-04",
+ "purpose": "Close the 17 pool tasks of family psi_in_ap that ask |psi(x;q,a)-x/phi(q)| <= x/(840 log x) for 3<=q<=105 and x>=8e9.",
+ "paper_theorem": {
+  "citation": "M. A. Bennett, G. Martin, K. O'Bryant, A. Rechnitzer, Explicit bounds for primes in arithmetic progressions, Illinois J. Math. 62 (2018), no. 1-4, 427-532",
+  "arxiv": "1802.00085v3",
+  "journal_theorem": "Theorem 1.1, p. 431, eqs. (1.9)-(1.11)",
+  "arxiv_theorem": "Theorem 1 (label 'main psi theorem'), EBPAP.tex lines 212-234",
+  "hypotheses": {
+   "q": "integer with q >= 3",
+   "a": "integer coprime to q; the definition (1.5) says a,q are relatively prime positive integers",
+   "x": "real, x >= x_psi(q)"
+  },
+  "inequality_verbatim_latex": "\\bigg| \\psi (x; q, a) - \\frac{x}{\\phi (q)} \\bigg| < c_\\psi(q) \\frac{x}{\\log x}  \\quad\\text{for all } x \\ge x_\\psi(q).",
+  "strict": true,
+  "c_psi_bound": "c_psi(q) <= c_0(q)",
+  "x_psi_bound": "x_psi(q) <= x_0(q)",
+  "c_0": [
+   {
+    "lo": 3,
+    "hi": 10000,
+    "value": "1/840",
+    "decimal": 0.0011904761904761906,
+    "source": "eq. (1.10); EBPAP.tex l.223"
+   },
+   {
+    "lo": 10001,
+    "hi": null,
+    "value": "1/160",
+    "decimal": 0.00625,
+    "source": "eq. (1.10); EBPAP.tex l.224"
+   }
+  ],
+  "x_0": [
+   {
+    "lo": 3,
+    "hi": 100000,
+    "value": "8000000000",
+    "source": "eq. (1.11); EBPAP.tex l.229-230"
+   },
+   {
+    "lo": 100001,
+    "hi": null,
+    "value": "exp(0.03*sqrt(q)*log(q)^3)",
+    "source": "eq. (1.11); EBPAP.tex l.231-232"
+   }
+  ],
+  "psi_definition": "psi(x;q,a) = sum_{p^n <= x, p^n = a mod q} log p = sum_{n <= x, n = a mod q} Lambda(n)  [eq. (1.5), p. 429]"
+ },
+ "trusted_corollary": {
+  "statement": "For every integer q with 3 <= q <= 10^4 and every integer a coprime to q, for every real x >= 8*10^9: |psi(x;q,a) - x/phi(q)| < (1/840) * x/log x.",
+  "derivation": "Theorem 1.1 gives c_psi(q) <= 1/840 (1.10) and x_psi(q) <= 8e9 (1.11, since q <= 1e4 <= 1e5); apply at x >= 8e9 and use x/log x > 0.",
+  "strict_to_nonstrict": "the paper prints '<'; the pool writes '<=', which follows",
+  "note_abstract": "The abstract advertises only the uniform theta constant 1/160 for 3<=q<=1e5; that is WEAKER for q<=1e4 and must not be used for psi in this range. (1.10) is the source of 1/840."
+ },
+ "provenance": {
+  "arxiv": {
+   "id": "1802.00085",
+   "version": "v3",
+   "version_date": "2018-11-27T22:59:14Z",
+   "pages": 103,
+   "e_print_bytes": 111134,
+   "url": "https://arxiv.org/e-print/1802.00085",
+   "fetched": "2026-12-04T02:08:50+0800",
+   "local_tar_gz": "handoff/litmatch/lit/bmobr2018/source.bin",
+   "local_sha256": {
+    "source.bin": "72352427a2f8717029319cc76033cc539b076bc98b680aa98cb52680b8d48ac6",
+    "EBPAP.tex": "2a709b83d08cd74d4385cccd4cf373ab449725a6219178e146954a44159e752f"
+   },
+   "local_EBPAP_tex": "handoff/litmatch/lit/bmobr2018/EBPAP.tex",
+   "theorem_location": "EBPAP.tex lines 212-234; label 'main psi theorem'; eq. (1.9) label 'ultimate psi bound'; (1.10) 'c_0(q) definition'; (1.11) 'x_0(q) definition'"
+  },
+  "journal": {
+   "citation": "Illinois J. Math. 62 (2018), no. 1-4, 427-532",
+   "pdf_url": "https://personal.math.ubc.ca/~bennett/BeMaObRe-IJM-2018.pdf",
+   "pdf_bytes": 933725,
+   "pdf_sha256": "958b0390475236b68afdec28ce006b1a1d6ac59484eea9443e0b287e9f61a541",
+   "local_pdf": "handoff/bmobr/lit/BeMaObRe-IJM-2018.pdf",
+   "local_text_layer": "handoff/bmobr/lit/ijm_text.txt",
+   "fetched": "2026-12-04T02:31:00+0800",
+   "statement_page": "p. 431, Theorem 1.1, eqs. (1.9)-(1.11)",
+   "table1_page": "p. 432 (c_psi, c_theta, c_pi, x_psi for q=3..10)",
+   "received": "December 21, 2018",
+   "copyright": "2019 University of Illinois"
+  },
+  "data_table": {
+   "url": "http://www.nt.math.ubc.ca/BeMaObRe/c-psi-theta-pi/c_all_rounded.txt",
+   "bytes": 4836626,
+   "sha256": "ce5d67887f3e95a4b76b5cfcf9037187c0399357d6848a2f24e65cadf03f443c",
+   "local": "handoff/bmobr/lit/c_all_rounded.txt",
+   "local_gz_previous_round": "handoff/litmatch/lit/bmobr_c_table.tsv.gz",
+   "local_gz_sha256": "50d5b375ab985927c4e48991a753bc350dddd609951e0702a0a9c00f51ceb0b5",
+   "rows": 99998,
+   "q_range": [
+    3,
+    100000
+   ],
+   "refetched": "2026-12-04T02:36:00+0800",
+   "identity_check": "decompressed gz equals refetched txt (row-by-row, 99998/99998)"
+  }
+ },
+ "verification": {
+  "level": "L1-statement",
+  "status": "pass",
+  "checked": [
+   "arXiv v3 theorem statement read verbatim from EBPAP.tex lines 212-234 (sha256-pinned)",
+   "journal Theorem 1.1 read from the IJM typeset PDF, p. 431 (sha256-pinned); agrees with arXiv v3 on inequality sign, hypotheses, c_0(q) and x_0(q)",
+   "c_0(q)=1/840 for 3<=q<=1e4 (not a finer q<=1e2 split; single switch at 1e4)",
+   "x_0(q)=8e9 for 3<=q<=1e5 (not a different threshold)",
+   "inequality is strict '<' in both versions",
+   "hypothesis is q>=3 integer and gcd(a,q)=1; definition (1.5) adds that a,q are positive",
+   "journal Table 1 (q=3..10) c_psi values match the authors' data table (8/8)",
+   "appendix Table 6 samples q=5040,55440,99991 match the data table",
+   "data table max c_psi(q) over 3<=q<=1e4 is 0.0011278 at q=9240, below 1/840=0.00119048 (5.26% margin)",
+   "c_psi(q) <= c_theta(q) <= c_pi(q) <= c_0(q) for 3<=q<=1e5 (paper, p. 432)"
+  ],
+  "not_checked": [
+   "Lean kernel check (no lean/lake run; this is a literature L1 receipt, not a proof)",
+   "full page-by-page diff of journal PDF vs arXiv v3 (only Theorem 1.1, Table 1, Table 6, Table 9, (1.5) and the c_psi<=c_theta<=c_pi chain were compared)",
+   "the 17 frozen pool statements were parsed, not re-derived from the platform API",
+   "the data table is 'rounded'; it is used only as a margin cross-check, never as the constant"
+  ]
+ },
+ "lean": {
+  "module": "Conjectures.Goldbach.FixedApBmorPsi",
+  "namespace": "FR7022.BmorReduction",
+  "uncompiled": true,
+  "axiom_name": "bmobr_thm1_1_blanket",
+  "axiom_signature": "axiom bmobr_thm1_1_blanket (q a : Nat) (x : Real) (hq3 : 3 <= q) (hq4 : q <= 10^4) (ha : a.Coprime q) (hx : (8*10^9 : Real) <= x) : |psiAP x q a - x / (q.totient : Real)| < x / (840 * Real.log x)",
+  "psiAP": "noncomputable def psiAP (x : Real) (q a : Nat) : Real := sum n in Finset.range (Nat.floor x + 1), if n % q = a % q then ArithmeticFunction.vonMangoldt n else 0",
+  "bridge": "theorem psiAP_natCast : psiAP (n:Real) q a = FR7022.BmorReduction.psi q a n  (unfold; rw [Nat.floor_natCast, Finset.sum_filter])",
+  "bridge_loc_estimate": "12-18 lines once (uncompiled draft)",
+  "derived_named_input": "theorem bmobr_explicit_ap_bound : FR7022.BmorReduction.ExplicitAPBound  (rw [psiAP_natCast] at h; exact le_of_lt h)",
+  "per_task_loc": "1 line each",
+  "draft_file": "handoff/bmobr/LEAN.md"
+ },
+ "covered_tasks": {
+  "n": 17,
+  "points": 36328,
+  "family": "psi_in_ap",
+  "required_constant": "1/840",
+  "all_covered_by_blanket_constant": true,
+  "need_finer_per_q_constant": [],
+  "tasks": [
+   {
+    "task_id": "L-goldbach-cut-ac21cbfc6b3ea0da898faa58",
+    "points": 2179
+   },
+   {
+    "task_id": "L-goldbach-cut-10797a62cd6af1a82d2f6e56",
+    "points": 2177
+   },
+   {
+    "task_id": "L-goldbach-cut-6f45adaf7a957b962a2f766b",
+    "points": 2177
+   },
+   {
+    "task_id": "L-goldbach-cut-67e91b9225d5ec6de3e5ee0a",
+    "points": 2173
+   },
+   {
+    "task_id": "L-goldbach-cut-85ed6f8b6e2169f99c82f19b",
+    "points": 2167
+   },
+   {
+    "task_id": "L-goldbach-cut-d0a8995041e206fe36cb9c8a",
+    "points": 2166
+   },
+   {
+    "task_id": "L-goldbach-cut-8db46434cc03d5f1c40587a3",
+    "points": 2153
+   },
+   {
+    "task_id": "L-goldbach-cut-f018922cb96b55bc467ee2de",
+    "points": 2146
+   },
+   {
+    "task_id": "L-goldbach-cut-ebd65971772cd0960bdbc27c",
+    "points": 2145
+   },
+   {
+    "task_id": "L-goldbach-cut-efffdf1e2a405c12cc38a31b",
+    "points": 2145
+   },
+   {
+    "task_id": "L-goldbach-cut-6d87ee809bbf383799992c4c",
+    "points": 2123
+   },
+   {
+    "task_id": "L-goldbach-cut-8f9df0999f9efb43c5202775",
+    "points": 2123
+   },
+   {
+    "task_id": "L-goldbach-cut-cd1f9bf54c9d1b43dfffad84",
+    "points": 2104
+   },
+   {
+    "task_id": "L-goldbach-cut-763ccc578a7c17c4ef193875",
+    "points": 2092
+   },
+   {
+    "task_id": "L-goldbach-cut-b90b40306b82c88bfc92f078",
+    "points": 2092
+   },
+   {
+    "task_id": "L-goldbach-cut-04053f397f27a918475d3cf7",
+    "points": 2083
+   },
+   {
+    "task_id": "L-goldbach-cut-b0ff81cb33d2ffeff9994238",
+    "points": 2083
+   }
+  ],
+  "parent_task_also_closed": {
+   "task_id": "L-goldbach-fixed-ap-bmor-psi",
+   "points": 3437,
+   "note": "not counted in the 17; also one line"
+  },
+  "pool_snapshot": "handoff/pool/tasks_20261204.json (all 17 have active_claims==0; points match)"
+ },
+ "diff_vs_previous_round": [
+  "no mathematical difference: c_0(q)=1/840 for 3<=q<=1e4, c_0=1/160 above; x_0=8e9 for 3<=q<=1e5; '<'; q>=3, gcd(a,q)=1 -- all confirmed",
+  "bibliographic: 'Illinois J. Math., to appear' is superseded by Illinois J. Math. 62 (2018), no. 1-4, 427-532",
+  "numbering: arXiv v3 calls it Theorem 1; the journal calls it Theorem 1.1 (the pool's brief already uses Theorem 1.1 and eqs (1.9)-(1.11))"
+ ]
+}

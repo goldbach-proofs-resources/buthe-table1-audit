@@ -1,0 +1,442 @@
+id	points	active_claims	max_exp	verdict	evidence_line
+L-goldbach-cut-cc06f2117ef76f499077bcc3	2196	0	14	T2a	c=0.94*sqrt(x); I=[10^13,10^14] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-dc020fe256f426af9c414594	2184	0	14	T2a	c=0.94*sqrt(x); I=[10^12,10^14] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-1244051226c122061f4b3ec3	2181	0	16	T2a	c=0.94*sqrt(x); I=[10^15,10^16] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-6dd9c5671c5150dd94a2badd	2181	0	19	T2a	c=0.94*sqrt(x); I=[10^17,10^18] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-e2fa1784786a076297930b27	2181	0	17	T2a	c=0.94*sqrt(x); I=[10^16,10^17] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-c445b93e5ccf44f59a402485	2180	0	14	T2a	c=0.94*sqrt(x); I=[10^13,10^14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-8ad20b50f23b0177733da610	2178	0	17	T2a	c=0.94*sqrt(x); I=[10^15,10^17] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-8c8d4336aafe8cf26e14733f	2167	0	19	T2a	c=0.94*sqrt(x); I=[10^10,10^19] ⊂ (11,1e19]; sides=lower
+L-goldbach-cut-af6b70c951568623abfc80d0	2163	0	15	T2a	c=0.94*sqrt(x); I=[7.5e14,10^15] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-bf99458b63cd7d88a67f5614	2163	0	14	T2a	c=0.94*sqrt(x); I=[5e14,7.5e14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-498840293f696e4e9bc7dcd0	2161	0	13	T2a	c=0.94*sqrt(x); I=[7.5e12,10^13] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-55cbc7703cb275ccd2356327	2161	0	12	T2a	c=0.94*sqrt(x); I=[5e12,7.5e12] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-812e3a374e7fafc74e4a1b4c	2161	0	12	T2a	c=0.94*sqrt(x); I=[2.5e12,5e12] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-ed01bc2110840266d34f0ce9	2148	0	19	T2a	c=0.94*sqrt(x); I=[10^14,10^19] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-71df45848647d9192117ae93	2134	0	15	T2a	c=0.94*sqrt(x); I=[10^14,3.16228e14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-825b27be4b7289aa20ded7b7	2134	0	15	T2a	c=0.94*sqrt(x); I=[3.16228e14,10^15] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-18aa7d21e1283178e76f1209	2125	0	19	T2a	c=0.94*sqrt(x); I=[10^18,10^19] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-8b8d13cc21972c8e848bf860	2125	0	19	T2a	c=0.94*sqrt(x); I=[10^17,10^18] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-b0825e6604efcdfa590e1f2c	2124	0	15	T2a	c=0.94*sqrt(x); I=[10^12,10^15] ⊂ (11,1e19]; sides=lower+upper; plus trivial 0<=x
+L-goldbach-cut-5f14d658274c7588198982f5	2103	0	14	T2a	c=0.94*sqrt(x); I=[10^13,10^14] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-80a670279a79c97fd257ca60	2103	0	14	T2a	c=0.94*sqrt(x); I=[10^12,10^13] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-500ad90de54cd094869c6a59	2093	0	15	T2a	c=0.94*sqrt(x); I=[10^14,3.16228e14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-e66717d13b445cc78d43d3b5	2086	0	19	T2a	c=0.94*sqrt(x); I=[10^17,10^18] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-08437a2fe7b06764506b7704	2085	0	19	T2a	c=0.94*sqrt(x); I=[10^17,10^19] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-50704961094d2c982424f4c5	2085	0	19	T2a	c=0.94*sqrt(x); I=[10^10,5e18] ⊂ (11,1e19]; sides=lower
+L-goldbach-cut-ed413d7558e2a025ed8c5443	2085	0	19	T2a	c=0.94*sqrt(x); I=[5e18,10^19] ⊂ (11,1e19]; sides=lower
+L-goldbach-cut-fb2c441af1c9e20115063e05	2081	0	15	T2a	c=0.94*sqrt(x); I=[10^14,5e14] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-4cf4b6462039d74d1b38c388	2080	0	15	T2a	c=0.94*sqrt(x); I=[2.08114e14,3.16228e14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-9e35162ccd3a887fd15c4f7e	2080	0	15	T2a	c=0.94*sqrt(x); I=[10^14,2.08114e14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-cae381bd0714d9cb12994231	2074	0	13	T2a	c=0.94*sqrt(x); I=[3.16228e12,10^13] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-59e1c58c31d10c92ff839ba0	2073	0	13	T2a	c=0.94*sqrt(x); I=[10^12,3.16228e12] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-b731fc55779d7b5571ba52a2	2073	0	13	T2a	c=0.94*sqrt(x); I=[3.16228e12,10^13] ⊂ (11,1e19]; sides=lower+upper
+L-goldbach-cut-1237ef4b01e4e1d51b71f01b	2071	0	14	T2a	c=0.94*sqrt(x); I=[10^12,10^14] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-49562f55ceaf3164fb89b51a	2071	0	14	T2a	c=0.94*sqrt(x); I=[10^12,10^14] ⊂ (11,1e19]; sides=lower
+L-goldbach-cut-6c1a5c776f4e091c4b7fdfe2	2066	0	19	T2a	c=0.94*sqrt(x); I=[10^16,3.16228e17] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-cf3025c3b3283fe1fd97786a	2066	0	19	T2a	c=0.94*sqrt(x); I=[3.16228e17,10^19] ⊂ (11,1e19]; sides=upper
+L-goldbach-cut-ff33afb52859eb3c3f708d6b	2062	0	19	T2a	c=0.94*sqrt(x); I=[10^15,5e18] ⊂ (11,1e19]; sides=lower
+L-goldbach-farey-buchstab-reflected-limit	2641	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
+L-goldbach-cut-23f45784cd5bd1d5849dceef	2464	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-18e2796d5b1f02703e2a8091	2409	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
+L-goldbach-cut-a93480050665e7c7ad14b026	2358	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
+L-goldbach-cut-ce0317e9fe31280c8dc633ec	2262	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5165102e58c0c11ef7d94e66	2259	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-688449931307bb674ac649ab	2239	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
+L-goldbach-cut-023dc8a04ab14a91cdcb1776	2198	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0b8fc3bf47639604708e718f	2193	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-08344cae38591af5d6ce3a96	2188	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-36b957809c90ab73bc92b1a0	2188	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3f0496c7e7c163c096bdc535	2188	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-50c5e9cdd38f280a0898a66f	2188	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-eb1c6d954754e8bd69d6ef5f	2186	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3e9aa83b8fd819be2708f9f6	2184	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-10ea837797753a7787eb3ddc	2182	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d0c2786404df922ac452d371	2182	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d2f864b944c7717950fe40a3	2182	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4b16cefec6b92d7c80fcc25a	2181	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-78c0ede1f98bdb9e3b392606	2181	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-012dfcf29b7afe451946fd37	2180	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-056279e4f73a2786f3335546	2180	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-146df0e8a4a6d892f34d6ed5	2180	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-54c7556599eae0fbe19ef2c0	2180	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-cca3bd6a9c0200cadb0ad500	2180	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e73dcacce46d487ac81f33a8	2180	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2ad0eab4fc1ead57a1ac07f4	2179	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-6f9c96a742cea02671ada649	2179	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-a524b481c147274b52d61807	2179	0	11	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-ac21cbfc6b3ea0da898faa58	2179	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-e0ddd3d0f27589398aed9d49	2179	0	4	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f260ade737cb9fa6fb30d473	2179	0	11	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-cbd7fabc58fe95de117017f7	2178	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ce90653a321f4322354e5466	2178	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ddf812610e5ac79fcdd6919d	2178	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-10797a62cd6af1a82d2f6e56	2177	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-4791bc7b846a11d507c88136	2177	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-6f45adaf7a957b962a2f766b	2177	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-ccc77366a7738e33fe14f95c	2177	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-d6659f1c16e35e582958aa61	2177	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f92b7d76dd31147c38d2f8af	2176	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-112b5fd2e28640c297528e54	2175	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3ece3e10921d19d17ba06755	2175	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4d06ae77fc9f8616aea077e4	2175	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ac47ff306746681c7cc0ecdc	2175	0	15	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-cd1070aafbd0c0e2f4972771	2175	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7a29f3410b41a14bb6f83d06	2174	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e9b5d0d842d916ab94945fcb	2174	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-67e91b9225d5ec6de3e5ee0a	2173	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-6daa12d83c2737cc97cd0a38	2173	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c69ff96dd27b279d2abd2b10	2173	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-dfad9a49a235966dbc4c6c30	2173	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b0894a525680bd74d3459650	2172	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-bfd3c74a6eced010f9c21c47	2172	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5155bb69f13305670a4ad0fb	2171	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-956a22743a2ba66a0814a728	2171	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-cddac25a1db6c929ae38cec5	2170	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-45a1f08edbd61494f5167215	2169	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6aca426eea862a017768cc63	2169	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8b4236b134d0713f75a7ed78	2169	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-39ad58262804071a1bed84a3	2168	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-57342c13ecd6aaf9c43df743	2168	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5d561f4a599dcb3d82fec57a	2168	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7554d9c4f274f8eb73d63268	2168	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-de8571b1e02b04bf61ffc074	2168	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0ad539d62a93ecfbfe274a9d	2167	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-11f3b4bade9cc618f9eb7cd4	2167	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1e6f865cb896baafce502f88	2167	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2cc7d5494c890b16a605349e	2167	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-7aebf8488cf942446345e284	2167	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-85ed6f8b6e2169f99c82f19b	2167	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-b48573e403a8d8d6c16f0db7	2167	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c37f7a7c14aea28e069c1b9e	2167	0	6	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-dd73c60dfae421e085fd7f02	2167	0	6	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-f849e9453b5612ed7e12dc8e	2167	0	12	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-0ff9cb93cd6b93dc7d28fd5c	2166	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a6166c186675a36596379a79	2166	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d0a8995041e206fe36cb9c8a	2166	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-5669129cf74b24af5bbb03d2	2165	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7aeffee92f9427994f6c04dd	2165	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6390e23aa5643b1ee0467b9a	2164	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8912cb70f23181070c89033d	2164	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-aee135cd068d53aac7c16a5d	2164	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-526c9b49614d44d25300ea64	2163	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-656876ab063be3f18e2749e4	2163	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6d0e85b5f6b7095cf41985dc	2163	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-ab690ff1ff1e54c783ea6ef8	2163	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c83fcd7a65be97e2bbaf87e7	2163	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-d200d70e89927f9eb7a52ab0	2163	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-db224990207d55f40b279c8c	2163	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-dc28c3d4c3ae7427b0133676	2163	0	11	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-3db45b50d0af6990b21a80ef	2162	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6a9f17c7684bbd0ea37dee19	2162	0	13	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-7c6f5c900ef8f3722339db1b	2162	0	7	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b2b7b370fea4bb25bdceb4a5	2162	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e136ca2f49e6ecaaeabefe9c	2162	0	13	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-29eef1db5fbd281a0f1a843c	2161	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-98cccb4249babf560e5501be	2161	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ea88180b63a7fbae287c1934	2161	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-fd4f14ba76c3bb16a1f727af	2161	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3d23a626e72d6dbbbb5f614f	2160	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-89fc3bfaf3da3060798cf0fa	2160	0	3	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-0402fef7887046492dbe9c3c	2159	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-dd1a6d81e42ba543b36e7239	2159	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2761af16f83c234a8d122b94	2158	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ad9b2997ac4b2ecdb26d14c2	2157	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-fbfbf3ca427805eb9ff28b06	2157	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-809443f05dd96b1004378037	2156	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-eeb1dc653a3c0d629f81874f	2156	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-264b3049e8c18745630a0681	2155	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a53df537372e8abced6092f9	2155	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-cebaf4acdd26dde741506bf6	2155	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5d7f06e0f956869b5150d5cd	2154	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-da2e53820ebfaafc742ebdcf	2154	0	7	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-fd92dcf55e7917f02fc3c05a	2154	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-228a41dc12bdea27707c9d9c	2153	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-6e65d420c1e68e9dd463fe4e	2153	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8db46434cc03d5f1c40587a3	2153	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-8e0fdfc2b70180e9ab70f870	2153	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b36b10faaacd3eb712512f75	2153	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-c2a4c92ac58d68c589c4564c	2153	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c6498fe956c98a261585a195	2153	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-1b6c6edffd3d1aba902fcbe7	2152	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-38b794215f0a23525ceabcc8	2152	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5e5a1b94db8b4cb035c467fd	2152	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-836feedce41ddf6ddbb7b5a3	2152	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ac0ba378244c29a0bbc6c229	2152	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-11eb996a7363206a0588d938	2151	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5ce05f31975318305a6ac258	2151	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7c5686ed315ecc9eea9db24c	2151	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-950a36cf6c58938f5b4fa141	2151	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3bdf25a10eed5a7d0644045d	2150	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d7eb5af2774e7c70e921128c	2150	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0e3188b4178e3ab5f5cb9b9e	2149	0	8	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6b414565f7ec583a3569bbb8	2149	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-870e5821bb35cbea2278e8b5	2149	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a96bf03589407fc456fbf9a4	2149	0	12	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-acbbbe62afaf5ca6db7aef25	2149	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b9d2e78493adbb53a4b306f2	2148	0	15	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-033885e5cd421be191213ec7	2147	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-26840b973b7c51913003379e	2147	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-57ce53e7f8878f48153b468b	2147	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-9b9154c5f9898ffb2a0bcc2e	2147	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-a3d1b750d0a2b54a4809da15	2147	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e82add5d162f6b1361c1aa9d	2147	0	14	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-131f3e381f0f0411ab9feb56	2146	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3646dad1a91d4eaf8cc07379	2146	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8030a3c624ef513b4b697704	2146	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-caaa17091399b8c2155e669a	2146	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e7e84ceef9977803512759b4	2146	0	8	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f018922cb96b55bc467ee2de	2146	0	10	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-a278927a04a0f894ec41393e	2145	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ebd65971772cd0960bdbc27c	2145	0	10	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-efffdf1e2a405c12cc38a31b	2145	0	10	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-4b747af91cdb3631d7271685	2144	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a489855d91035d7ec4069293	2144	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-62740379397a41f2b0458125	2143	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-64287feb30ec46d7666da762	2143	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-64cebb2d287231209660deaf	2143	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-65131a75511afaff3d2a2e32	2143	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a74ae05126f2c733fedadf52	2143	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e1e26934d71636798b10a5c5	2143	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2ed018b22ab96f5d2ce2195c	2142	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4932edd908fc888293d70d53	2142	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5ba8e7d4411b8feadbab7ff0	2142	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f5b7b74ab23ac88cd6fb4ad7	2142	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-fec46a84da50b4df25c73f6e	2142	0	12	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-2db5449c8e0e07916013943a	2141	0	19	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-c4b890f21e270377cc5fb15f	2141	0	19	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-4b64f4c8ac255a510aef47f3	2140	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6ea36e95c9fb53fc7fef00a4	2140	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-088292b427ce8e51201cb625	2139	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0e384f3bbcfa8e778558293f	2139	0	9	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-16ec3bc8cc0ddc2407f91184	2139	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-195bcaa1f54089794efa3a70	2139	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1bd504c9e61251cadfe5a96f	2139	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7dee3ef443c6e4b9035e78b3	2139	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8312a8834eb25c44982d9e9f	2139	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8a134f5e610b68feac708f69	2139	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-f71f8c3d84b8363f6f2a7975	2139	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-287bc1e5990c9ff96f88101b	2138	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-df2542b4f39010386d955d3b	2138	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2849aa4dee3ad31925618bd9	2135	0	19	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-22b288d4e25fffdd500be451	2134	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4f6ba66e12e793b333a57ff2	2134	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a50ccc9ce378567b79c577f6	2134	0	5	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f75e3abab42a3088dd3b7aa6	2127	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-046def37b33e6508da8b7c2f	2126	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c9364cf718bd04ead568ad0d	2126	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c97f1751a96f29f0095571aa	2126	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-17181e8c8b04678882b5a046	2125	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-69bc74a4e5072d5d31c18812	2125	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e83f5cae9b143143d5096382	2125	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ecd6db38bd2c328def69ada6	2125	0	18	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-0c1e7654fb0f02318c37df62	2124	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1d49ccaa7cef9ae610bed975	2124	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a524a6ca93e2b7922b3ecc4f	2124	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d8228d266a2eb4116fbd2816	2124	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-07e285bf8aaf5dfcc1775d8b	2123	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6d87ee809bbf383799992c4c	2123	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-8f9df0999f9efb43c5202775	2123	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-a92fd3e49bce06893a30b652	2123	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6f432d963e23dbb22037e045	2122	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-705d8d8d633b0155e47f2392	2122	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d84a87647b55cae6910eeb5c	2122	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b656578360c3af5698cc2882	2120	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ebd0f6654e60d89da6c6c0f7	2120	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3ccf213b48af2878637b3690	2118	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-67c7296f464e20bb44328237	2118	0	19	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-70ad4bb0ba5d935d28a8b871	2118	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b6ed78cf0d0837d46685ebb8	2118	0	19	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-18c43de3a43ddabe65fec5bf	2117	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ac3803fca1360dcf53a233b7	2117	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2afa0b9382d6c1a4e913e9ed	2116	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2e2260f6709829cb3b5b3845	2116	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8b8c56601b131e24163a31e2	2113	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-aad0385d46d5e4a005187b43	2113	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3b988bfb9a3e2806b0548bb9	2110	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-9c9f2f882b71191f050e3723	2110	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-cddf24893d4dc3224bc9439d	2110	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e3f859c19b669307387ec710	2110	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-182dea50451efc4af4105fb9	2109	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-23d037356f86b452f28e2e42	2109	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3668d24b82fecb1e82c39cd4	2109	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4858e8e683e067f3f4144ae4	2109	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4decb32526afb890692d383d	2109	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-915d5090d7d69c2dcd4ddd88	2109	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-9d71819fe7ab5e3668be5390	2109	0	19	none	Chebyshev.theta bound; constants=1.95,5e-2 (no 0.94); I=[1.427e3,10^19]
+L-goldbach-cut-ddcd994327b2928ec65b3f50	2109	0	86	none	multi-segment conjunction (4 quantified windows); not one Table 1 window
+L-goldbach-cut-eaa7c6f7a3663216933e4981	2109	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f3e7a3e20629caa423d38d8f	2109	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-08dc0ebd61425ffb63ee7960	2108	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-3f0c4d11ef4890f18736b639	2108	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-47bbf76622f83f5a77fce608	2108	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a31d1c027f364c492c7a3a4d	2108	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-c45444cc2cec5e1d614158c0	2108	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-10b256d6380f10199ff91240	2107	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-11aa66b58ba95cc4cba5d9fa	2107	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-192406f4b7bab180ea134527	2107	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-463d7d3640b3118f7baab926	2107	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4852f9188fd05dfe6564b445	2107	0	19	none	Chebyshev.theta bound; constants=2 (no 0.94); I=[10^12,10^19]
+L-goldbach-cut-e6419b0a691b795aeef7f029	2107	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-000622f7d10923c60eb4ad6a	2106	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-05bda1690eb46f6f4c39f615	2106	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-08063777887f268f334f94c7	2106	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-15537a159dbc26b618021fcd	2106	0	19	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-49fd89d1bab7eb48c2ff1ddb	2106	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-318070940db26a1fa1bb5d48	2104	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5187a2cd884a89005d4e0a19	2104	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-cd1f9bf54c9d1b43dfffad84	2104	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-603c9974b7ca5f6d53dae6f0	2103	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2f067999ceec29261d376f77	2102	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3b234a66e4e0b06a599d42b7	2102	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7b34a9c2b20ae674da6b29ba	2102	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-83b992944ebbed4c398ca8a4	2102	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-9e665313f511e04926555456	2102	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b5fc5f9eba67ab550bcee284	2102	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-bd2e94f11d0697b557c71513	2102	0	43	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-cc0907e33538780537f0e07f	2102	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e8a8cefcbe533cb6484f1603	2102	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f4519b86b2d5b3e5c8bfcc8e	2102	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0101d5ad04bd8322d98f0dff	2101	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5dd98d79fcdff2058340bbe5	2101	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-37154c01ac66e71f8ae91ef2	2100	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5ce7d6e8dca20bc66a267462	2100	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b35c60d4581b1b2f19b76965	2100	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c4073170396c29328645847d	2100	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-320dba64af591edcec532b12	2099	0	19	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-794e4a9595fd69edb85f6b7c	2099	0	19	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-b81c1768ce64bdae582e2fdf	2099	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-dfa5d522e7a1a43fbe31bbf3	2099	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-028bf601a8ed30c702724f49	2098	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-24a87d87cfb93f86aaa3a3c5	2098	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-35a4a878beffaa0ef8c33956	2098	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-36faa11ad302801cdcc9b0c9	2098	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-497ca8c8b8c97af57983f084	2098	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8a67811860395774cf021c18	2098	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a27ac046d59fdce26986bd25	2098	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-f712104bc5855598aa3a9e09	2098	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1b7711c387ddeae27ed90d18	2097	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-53b64e0bcdd99f854c5a6f6e	2097	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-56aa331fe914ad8386a38faa	2097	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5b923299da8408ed9d9fffe7	2097	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5c2f520d68e2f6560d3297dd	2097	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b86b547d91b79eb5f23ad6db	2097	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b955fb4dd844f91b71bfabe2	2097	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-bfa6109dad5ed963cec5146f	2097	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4cd80d5d861f6a465e889b89	2096	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5e9f8a8dd0dc91001a5656ec	2096	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a4d516a3a6c7ef90a2f3b5b7	2096	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-008ad20d4c39e8816793e4fb	2095	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-15ec6f95212970625efd9eac	2095	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8474cfc34ca843832ef7743b	2095	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f660bcfe79b97b8cbb00ca8e	2095	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3472aa6911c3c8220f87f3de	2094	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7a690fd9a5ed34537d148603	2094	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8038881d52c525fd58312782	2094	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1a5a5cc4866aadf7924213de	2093	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-9cf8b2b7020fc2b446e78a08	2093	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-fa07c7207992ab5e67083656	2093	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-763ccc578a7c17c4ef193875	2092	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-902043ca991c5f6f0160a854	2092	0	6	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-a93fcf8a93e9313dbf51d2a3	2092	0	12	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-b90b40306b82c88bfc92f078	2092	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-e4683fb8c796ebc7d5ab377e	2092	0	4	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-5f86190609bf32232d64c9a8	2091	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-852027f283f3bef1872f4fec	2091	0	4	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-917e34c2ea1b2361b2f775a7	2091	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e1640339741d868d61651d3c	2091	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1bb7e8435b68257f2fe7182e	2090	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-98f1e6ed95f1987072b71616	2089	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-35dd9b9d87d539042e203eb4	2087	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4ca790f7a110ece87817dbdf	2087	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-33968aab8b665e5361626b9d	2086	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-35bcf367b07b88c3931bb6f4	2086	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d1489cb6fd3b946138f9cbf4	2086	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0abe2f66ae5cfc4c9ae3e57e	2085	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0c8eb4310de7346ff5a0dd5e	2085	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-1c8b5e305598ce5c7d3de01b	2085	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-474cb6da608c4447edb68643	2085	0	4	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ae39fc485b13d63edea41961	2085	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f48e38de01670eb7d812c641	2085	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-09d6fb92b5c26e3af402af1c	2084	0	18	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0d5a57782fb275866cff3678	2084	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-12a4466b7af3140e43be3413	2084	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6aff3078131fa5bf07fe800c	2084	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6ce6802139a1ab466bf948e6	2084	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-76ae0cf496a4da1a59c37bca	2084	0	18	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-bf3c3e96bac67e952d188b73	2084	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-00ebf375a1d219b8ba976e18	2083	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-04053f397f27a918475d3cf7	2083	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-0b87ebedfa63e360be39db47	2083	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-17c761e18e79f6d930e43c05	2083	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3d6f850c9874ab61ed1a3705	2083	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-8b74fab952887cc361b3050a	2083	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
+L-goldbach-cut-b0ff81cb33d2ffeff9994238	2083	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-09812fc158dca46835319e50	2082	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3004cc7f660effb7ab6572ac	2082	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-38c428003e894a9c0c200b44	2082	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6ccc2f3669eee25340732962	2082	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-97277361a9a326cfb96dfc63	2082	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-b5a96839f57b8bbcb26fb308	2082	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f02de6d26e0c6b2129a78605	2082	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-71569282ffd366307538181c	2081	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a19cce8d83d1a549e6787858	2081	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-22ed19e2946c10a83715eddb	2080	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-3afc4d35d7c70aa383c4ad53	2080	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d553c5e489b135db6cb1dc5b	2080	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c298be249cbc85eb8c0d0828	2079	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-c861867c51b9e82863d0819e	2079	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a5fdb2ff3f516c2c9921833b	2078	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d448a429e8a4eb020643db3d	2078	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-69c32d27a631ecd4a4cd9d69	2077	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-f43cf436fb2466e130d05cd6	2077	0	9	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-19193a6567225f497b2c29bd	2075	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-7122434e3bce94a0c7ec085d	2075	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a9b2ca099f2070bb4b806fd0	2075	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-af9de710fbe2647053d3ac17	2075	0	9	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-c05259562c2631f07218d0d2	2075	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-31b075f4e82d73510ae53b94	2074	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-46252a8123dedd6190c1fed4	2074	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-473131ab41c7eebffd77b641	2074	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-6a69a591a70543aba2fd6a0e	2074	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-75073aeec8255aa9da2bd567	2074	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-acd9a4786a528a15f9d1673a	2074	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-acf73c78a87c5196119039d9	2074	0	12	none	sum/integral statement; no explicit pointwise psi/theta bound
+L-goldbach-cut-9b2e408a744a73fb18cc85cb	2073	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-a0608f5737e6db66e1856f11	2073	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2c8fb421fb8310d54f38e898	2072	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8f639050b49883ed15445c35	2072	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-9057c7842ab93d414494323b	2072	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-dddb9a652e1087250c72bb18	2071	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-f236d8edb2e78cdbe38508ac	2071	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4472257c0bbb14527effcefc	2070	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-8bded40ba3887f762398c3e3	2070	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-adfbe3186c4ed0b7492166c6	2070	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-cc4b15b885967ea4663d9c81	2070	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-387de8c368f86cf059140678	2069	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5cd72398ad3afe732d32edba	2069	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-79b59cc80492c2671af897f0	2069	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-446e375b6725543eae923059	2068	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4c61fe5dff45d4985e280ec6	2068	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4ca2432d7da277e448146d10	2068	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-ec74707f0b03981c06a5f02d	2068	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-28b73832ec508c44ba7be12b	2067	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-72857c09a80dc13f80f19f51	2067	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-109b544ec4f00fec39df3435	2066	0	19	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-63daabae123d51b284d2d8e1	2066	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-0bcdba874af5d18083535dda	2064	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-2b3aaa7fefe7bb0145d87177	2064	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5c1ada8d2dfd84e562020a68	2064	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-61d9afdecea7af79e412160a	2064	0	0	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-667e6a56fecf5461fbfd3e70	2064	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-4f1477444d5e0789c5e2de55	2063	0	12	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-e94b529c1beada626a65046d	2063	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-10977f96488db8504a37009c	2062	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-384617b9b3f09863c358a6c7	2062	0	2	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-d01ea712b82c5962ce2d67a1	2062	0	12	none	explicit-sum statement; no psi/theta bound
+L-goldbach-cut-ebf806f4f3c225d54c4bcd14	2062	0	6	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-5c78f3f2d7edd0d1e06ac99b	2061	0	3	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-cut-74cce65ff2c379c937e8bb50	2059	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-li-liu-macroscopic-mixed-obstruction	659	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
+L-goldbach-li-liu-window-sieve-obstruction	636	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-liouville-reflected-moments	460	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound

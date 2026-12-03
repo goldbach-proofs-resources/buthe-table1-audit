@@ -107,9 +107,80 @@ python3 tools/buthe_audit.py        # exit 0 = all 31 rows mutually consistent a
 | `ROUNDING.md` | reconstruction of the two-decimal rounding rule, 31-row fit, boundary-row verdicts |
 | `tools/fit_rounding.py` | reproduces the rounding fit |
 | `tools/buthe_audit.py` | L1 audit (no Lean required) |
-| `receipts/row30.json` | sample per-row receipt |
+| `tools/gen_receipts.py` | regenerates `receipts/row_NN.json` + `receipts/index.json` from `table1.tsv` |
+| `tools/coverage.py` | syntax-level pool coverage check (`reports/coverage.tsv`) |
+| `receipts/row_00.json` … `receipts/row_30.json` | complete v1 per-row receipt pack (31 rows) |
+| `receipts/index.json` | receipt index, tail-24 filter, margins, per-file sha256 |
+| `receipts/row30.json` | original v0 sample (kept for reference; `row_30.json` is the v1 data) |
+| `reports/coverage.tsv` | 441 free pool tasks: `T2a` / `row:<idx>` / `none`, with evidence |
 
-## 8. Attribution
+## 8. Receipt pack
+
+`receipts/` now holds a **complete, machine-readable pack**, not just one sample:
+
+* `receipts/row_00.json` … `receipts/row_30.json` — one receipt per Table 1 row
+  (`schema = "goldbach.buthe.receipt/v1"`);
+* `receipts/index.json` — the 31-row summary, the tail-24 filter, margin extremes and a
+  sha256 for every receipt;
+* `tools/gen_receipts.py` — regenerates both from `table1.tsv` (no Lean, no network).
+
+`receipts/row30.json` is the original v0 sample, kept for reference only; `row_30.json` is the
+v1 receipt for the same row and supersedes it as data.
+
+### What a receipt contains
+
+| Field | Meaning |
+|---|---|
+| `idx`, `x`, `mLo`, `mHi` | the Table 1 row; `M⁻ = mLo/100`, `M⁺ = mHi/100` (integer hundredths, never floats) |
+| `interval` | the closed cell `[x, 2x]` |
+| `tail24` | `true` iff `x ≥ 10^12` (rows 7…30) |
+| `fmin`, `fmax` | the author's final bounds as printed in the `.psb` log |
+| `margin_lo`, `margin_hi` | positive safety margins `fmin − mLo/100` and `mHi/100 − fmax`, rounded to 6 dp (31/31 positive) |
+| `rounding_rule` | the reconstructed outward rule, plus whether this row carries the extra hundredth |
+| `trust_level` | `"L1"` — see below |
+| `lean_statement` | `lower`, `upper` and `combined` pointwise, stateless `Prop`s, one line each, ready to paste (imports listed) |
+| `sources` | paper, dissertation, DNB log (per-row `.psb` member **and sha256**), PNT+ transcription |
+| `run` | `c`, `eps`, `T1_max`, `Nzeros`, `cpu_h`, `pieces`, `E1..E5` |
+| `audit` | what was checked and what was **not** checked |
+
+### How to consume it
+
+1. Read `receipts/index.json`; keep `items` with `tail24 == true` (equivalently `x >= 10^12`).
+   That is **24 rows**, index `7..30`, cells `[10^12, 1.024·10^19]`, closed and gapless
+   (`rows.filter (fun r => 10^12 <= r.x)`, *not* `drop 6`, which leaves 25 rows).
+2. Mint one axiom per row for `lean_statement.upper` (this is the ψ **lower** bound used by
+   `cut-592a`) and/or `lower`. The statements are pointwise and composable, with no internal state.
+3. Weaken only where you consume: `mHi ≤ 94` is decidable, and for a tighter constant `c` check
+   `mLo ≥ −100c` and `mHi ≤ 100c` on exactly the cells you use (see `reports/coverage.tsv`).
+4. Trust nothing implicitly: `index.json` pins each receipt by sha256, the receipts pin the log
+   member by sha256, and `table.sha256` pins `table1.tsv`.
+
+Note that the last cell ends at `10240000000000000000 > 2^63 − 1`: parse the `interval` values
+as bignums (Python `int`, Lean `Nat`), not as int64.
+
+### `trust_level`
+
+* **L0** — transcription: the 31 numeric rows agree across the paper, the dissertation and PNT+.
+* **L1** — **this pack**: L0 plus arithmetic self-consistency against the author's log
+  (`Nzeros = N(T1_max)`, positive margins, rounding reconstructed). It is **not** a
+  recomputation and **not** a Lean proof; the remaining trust is Büthe's theorem and program.
+  An axiom's docstring must say `trusted: L1, NOT recomputed`.
+* **L2** — recomputation of the zero sums (≈1450 CPU-h, 340 GB, up to 2.9·10^11 zeros per row);
+  **not done**, and not feasible here (public zeros cover 19 of the 24 rows / 19 % of the CPU time).
+
+### `idx 6` and `idx 12`: no extra hundredth
+
+The reconstructed rule is `M⁻ = ⌊fmin·100⌋/100 − 0.01` (31/31 exact) and
+`M⁺ = ⌈fmax·100⌉/100 + 0.01` (**29/31**). Rows **6** and **12** use plain
+`⌈fmax·100⌉/100`, with no extra hundredth; they are still strictly outside the log bound
+(`+0.004436` and `+0.004642`). Do **not** claim the table equals `ceil(f)+0.01` uniformly.
+
+`reports/coverage.tsv` (columns `id, points, active_claims, max_exp, verdict, evidence_line`)
+is the pool-side appendix: of the 441 free tasks, **37** close with one Büthe Theorem 2(a)
+axiom (`T2a`), **0** need a Table 1 row set (`row:<idx>`), and **404** are out of scope on a
+syntax-level reading. See `PACK.md` in the handoff directory for the full discussion.
+
+## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,
 interface design and receipts: this repository, released for reuse with citation of both.

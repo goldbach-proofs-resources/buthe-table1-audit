@@ -1,0 +1,114 @@
+{
+  "schema": "goldbach.buthe.receipt/v1",
+  "idx": 22,
+  "x": 20000000000000000,
+  "mLo": -87,
+  "mHi": 70,
+  "interval": [
+    20000000000000000,
+    40000000000000000
+  ],
+  "tail24": true,
+  "fmin": -0.853426,
+  "fmax": 0.686379,
+  "run": {
+    "c": 28.0,
+    "eps": "1.4e-09",
+    "T1_max": 10000000000,
+    "Nzeros": 32130158315,
+    "cpu_h": 19.394,
+    "pieces": 4,
+    "E1_E5": [
+      0.034728,
+      0.043057,
+      0.028219,
+      0.009817,
+      0.025333
+    ]
+  },
+  "margin_lo": 0.016574,
+  "margin_hi": 0.013621,
+  "margin_convention": {
+    "margin_lo": "fmin - mLo/100 (positive: table lower bound is below the author's final lower bound)",
+    "margin_hi": "mHi/100 - fmax (positive: table upper bound is above the author's final upper bound)",
+    "note": "prompt form 'mLo/100 - fmin' is the negative of this; |diff| is identical. Signed form is -margin_lo."
+  },
+  "rounding_rule": {
+    "lower": "M^- = floor(fmin*100)/100 - 0.01",
+    "upper": "M^+ = ceil(fmax*100)/100 + 0.01",
+    "applied_upper_pad_hundredths": 1,
+    "upper_rule_for_this_row": "ceil(fmax*100)/100 + 0.01",
+    "outward": true,
+    "verified": "lower exact 31/31; upper exact 29/31 (idx 6, 12 plain ceil); 31/31 strictly outside fmin/fmax",
+    "reference": "ROUNDING.md sections 4.3-4.4"
+  },
+  "trust_level": "L1",
+  "lean_statement": {
+    "combined": "∀ t ∈ Set.Icc (20000000000000000 : ℝ) (2 * (20000000000000000 : ℝ)), (-87 : ℝ) / 100 ≤ (t - Chebyshev.psi t) / Real.sqrt t ∧ (t - Chebyshev.psi t) / Real.sqrt t ≤ (70 : ℝ) / 100",
+    "lower": "∀ t ∈ Set.Icc (20000000000000000 : ℝ) (2 * (20000000000000000 : ℝ)), (-87 : ℝ) / 100 ≤ (t - Chebyshev.psi t) / Real.sqrt t",
+    "upper": "∀ t ∈ Set.Icc (20000000000000000 : ℝ) (2 * (20000000000000000 : ℝ)), (t - Chebyshev.psi t) / Real.sqrt t ≤ (70 : ℝ) / 100",
+    "imports": [
+      "Mathlib.NumberTheory.Chebyshev",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+    ]
+  },
+  "claim_lean": {
+    "lower": "Numerics.Buthe.r22_lower",
+    "upper": "Numerics.Buthe.r22_upper",
+    "row_upper": "Numerics.Buthe.Row.upper",
+    "row_lower": "Numerics.Buthe.Row.lower"
+  },
+  "sources": {
+    "paper": {
+      "citation": "J. Büthe, An analytic method for bounding ψ(x)",
+      "arxiv": "1511.02032v2 (2017-10-22), §6 \"Numerical results\", Table 1",
+      "journal": "Math. Comp. 87 (2018), no. 312, 1991-2009",
+      "doi": "10.1090/mcom/3264",
+      "table": "Table 1"
+    },
+    "thesis": {
+      "citation": "J. P. Büthe, Untersuchung der Primzahlzählfunktion und verwandter Funktionen",
+      "degree": "Dissertation, Univ. Bonn, Juni 2014",
+      "urn": "urn:nbn:de:hbz:5n-39732",
+      "table": "Tabelle 4.1",
+      "appendix": "Anhang B"
+    },
+    "log": {
+      "url": "https://d-nb.info/1080561056/34",
+      "member": "netpub/dnb~files/3973-data.zip",
+      "member_sha256": "04fc360c2cae7268cdc675ade594a48893303e69797db05663c7310482843b4a",
+      "note": "public DNB deposit; the outer download zip is regenerated per request, the member hash is stable",
+      "file": "3973-data/PsiBounds/1e16-1e19.psb",
+      "file_sha256": "4f639589251974473a666f9176746279170ef8fc7186792c6fa43b9e139a9282",
+      "file_sha256_verified_now": true,
+      "block_lookup": "grid_params: x0 = the row's x"
+    },
+    "pnt_plus": {
+      "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+      "file": "PrimeNumberTheoremAnd/IEANTN/Buthe.lean",
+      "defs": [
+        "table_1 (31 tuples)",
+        "eq_6_2",
+        "theorem_2a (sorry)"
+      ],
+      "role": "independent third-party transcription"
+    }
+  },
+  "audit": {
+    "level": "L1-arithmetic",
+    "status": "pass",
+    "checked": [
+      "table value matches paper Table 1 / thesis Tabelle 4.1 / PNT+ table_1 (31/31, DESIGN.md section 1.1)",
+      "mHi/100 - fmax = +0.013621 > 0",
+      "fmin - mLo/100 = +0.016574 > 0",
+      "Nzeros == N(T1max) by Riemann-von Mangoldt (31/31, DESIGN.md section 2.1)",
+      "upper/lower rounding rule reproduced from fmin/fmax"
+    ],
+    "not_checked": [
+      "recomputation of the zero sums (L2; needs ~1450 CPU-h, 340 GB, up to 2.9e11 zeros)",
+      "Lean kernel check (this is a literature-trusted L1 receipt, not a proof)",
+      "journal (Math. Comp.) PDF: not obtained (AMS Cloudflare 403); arXiv v2 used"
+    ],
+    "note": "Trust anchor is the peer-reviewed paper and the author's log, not this receipt. The receipt pins provenance and arithmetic only."
+  }
+}

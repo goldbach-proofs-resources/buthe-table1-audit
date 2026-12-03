@@ -281,6 +281,23 @@ compared whitespace-normalised — **54/54 identical**, none `proved`, none `cla
 temporarily unclaimable at that moment (two held one active claim each, one was in pending verification).
 Points drift: the same 54 entries read 116,476 that morning versus 114,812 at match time.
 
+## 8e. Independent merge audit (2026-12-04)
+
+`reports/merge_audit_2026-12-04.md` records a static audit of the 40 largest Lean modules merged into
+`goldbach-proofs` during the preceding 36 hours (159 modules of ≥50 added lines appeared in that window):
+
+* **0 red flags** — no `sorry` / `sorryAx` / `admit` / self-declared `axiom` / `native_decide` / `unsafe` /
+  `implemented_by` / `opaque` / `#eval` in any of the 40 files (also checked with comments and strings unmasked);
+* **40/40 statements matched** the frozen platform statement (whitespace-normalised), including the five
+  refutations (Erdős 60, 176, 706, 859, 872);
+* every file's git blob SHA-1 matched the downloaded bytes;
+* `maxHeartbeats 0` appears 5,991 times across 9 of the files — that is a per-command performance setting
+  for heavy `decide` blocks, not a correctness issue.
+
+**Limitation, stated plainly:** this is a *static* check. Nothing was compiled and `#print axioms` was not run,
+so it does not establish that the proofs are correct — only that they contain no obvious escape hatch and
+state what the platform says they state.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

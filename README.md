@@ -244,7 +244,7 @@ Scope note: this shows the five frozen statements follow from that one axiom; it
 formalization of Büthe's proof, and 32 of the 37 Büthe-2(a) tasks (plus the 17 BMOBR ones) are not
 included yet. Statements were copied verbatim from the platform snapshot and cross-checked 5/5.
 
-## 8d. Full compiled run: 57 tasks, five trusted inputs
+## 8d. Full compiled run: 58 tasks, six trusted inputs (batches: 41 + 17)
 
 `lean/Buthe2a_Full.lean`, `lean/Bmobr.lean` and `lean/Extra.lean` together cover **every task the
 literature match identified** — 57 tasks, 121,137 points, `compiled = yes` for all 57 in `COVERAGE.tsv`.
@@ -255,6 +255,7 @@ literature match identified** — 57 tasks, 121,137 points, `compiled = yes` for
 | `bmobr_thm1_1_blanket` (BMOBR Thm 1.1, `c_ψ≤1/840`, `x≥8·10^9`) | 17 | 36,328 | `Bmobr.lean` | 0 / 7.83 s / 3.75 GB |
 | `buthe_theorem_2b` + `buthe_theorem_2c` (Büthe 2018 (1.6), (1.7)) | 2 | 4,216 | `Extra.lean` | 0 / 9.05 s / 3.27 GB |
 | `bklmts_2021_psi_table` (BKLNW 2021 psi table) | 1 | 2,109 | `Extra.lean` | (same run) |
+| `theta_bounds_buthe` (Buethe Thm 2, theta conjuncts, `1427 <= x`; separate grant unit) | 1 | 2,227 | `numeric batch` | 0 / 3.19 GiB |
 | **total** | **57** | **121,137** | | |
 
 The Nat↔Real AP bridge (`psiAP_nat`) is a **proof**, not an axiom. Every task theorem's

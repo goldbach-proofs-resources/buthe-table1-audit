@@ -221,3 +221,20 @@ LEAN_PATH="$D:$LP" lake env lean -j1 -R "$D" $D/Evidence9d71819fLower.lean
 
 Disk footprint of the whole directory: 1.8 MB (olean 12 KB). No `lake build`,
 no clone, no network writes.
+
+## 附：`9d71819f` 是 TauCeti 路线图里的公开目标
+
+检索发现，我们近失的那条 θ 任务的两个合取项，与 TauCetiRoadmap 的
+`TauCetiRoadmap/ExplicitPrimeCounting/Suggested.lean`（第 176–177 行）**逐字同源**：
+
+```lean
+(∀ x : ℝ, 1427 ≤ x → x ≤ 10 ^ 19 → x - Chebyshev.theta x ≤ 1.95 * √x) ∧
+(∀ x : ℝ, 1 ≤ x → x ≤ 10 ^ 19 → 0.05 * √x < x - Chebyshev.theta x) ∧
+```
+
+那份文件是**目标签名**（全部带 `sorry`），说明这条题在 TauCeti 那里也是一个尚未形式化的公开目标。
+这解释了我们看到的缺口为什么是这样：它的上界需要 Büthe 2015/2016 的**有限区间计算**
+（`Buthe2016Range` 等），不是一条能从 `|ψ−x| ≤ 0.94√x` 推出的初等结论。
+
+我们的进展是：**下界已在 `x ≥ 1427` 全区间证出**，**上界只到 `[1e13,1e19]`**（链在 x=1e12 给 1.95138√x）。
+也就是说：若这条题的区间从 `1e13` 起，我们就能闭合它；从 1427 起则需要 TauCeti 路线图里那个有限区间输入。

@@ -181,6 +181,31 @@ is the pool-side appendix: of the 441 free tasks, **37** close with one Büthe T
 axiom (`T2a`), **0** need a Table 1 row set (`row:<idx>`), and **404** are out of scope on a
 syntax-level reading. See `PACK.md` in the handoff directory for the full discussion.
 
+## 8b. Which open tasks these theorems would close (`reports/litmatch_MATCH.tsv`)
+
+A separate sweep (all 441 claimable tasks / 933,580 points, statements classified by shape and matched
+against published explicit bounds) found **57 tasks / 121,137 points (13.0 %)** closable at the L1
+(authoritative-literature) trust level by **four** theorems:
+
+| Theorem | Tasks | Points |
+|---|---:|---:|
+| Büthe 2018, **Thm 2(a)** (`0.94√x` on `11 < x ≤ 10^19`) | 37 | 78,484 |
+| Büthe 2018, **Thm 2(b)+(c)** | 2 | 4,216 |
+| BKLNW 2021, appendix table | 1 | 2,109 |
+| **BMOBR, *Explicit bounds for primes in AP*, Thm 1** (`|ψ(x;q,a) − x/φ(q)| < c_ψ(q)·x/log x`, `c_ψ(q) ≤ 1/840`, `3 ≤ q ≤ 10^4`, `x ≥ 8·10^9`) | 17 | 36,328 |
+
+The other 384 tasks (812,443 points) are **not** reachable this way; `reports/litmatch_REPORT.md` documents the
+near misses (20 AP tasks would need a `4√x`-type bound on Dirichlet L-sums; 9 need constants below the smallest in
+the published literature; 10 Mertens-type tasks need a table valid from `x ≥ 10^12`, while the available row only
+starts at `e^30`).
+
+**Caveat:** BMOBR is *to appear*; the numbers used are from arXiv:1802.00085**v3**, whose comments state that most
+constants changed relative to v2. If the journal version changes them again, the 17 tasks must be re-matched.
+
+**Correction (2026-12-04):** the three sub-0.94 tasks listed in §7b are `claims_closed = true`
+(reason `cut_inactive`), i.e. they are **not claimable**; their row coverage is therefore theoretical until the
+cut is reactivated.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

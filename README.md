@@ -244,6 +244,32 @@ Scope note: this shows the five frozen statements follow from that one axiom; it
 formalization of Büthe's proof, and 32 of the 37 Büthe-2(a) tasks (plus the 17 BMOBR ones) are not
 included yet. Statements were copied verbatim from the platform snapshot and cross-checked 5/5.
 
+## 8d. Full compiled run: 54 tasks, two axioms
+
+`lean/Buthe2a_Full.lean` and `lean/Bmobr.lean` extend the proof of concept above to **every task that the
+receipts cover**:
+
+| file | tasks | axiom | rc | time | peak RSS |
+|---|---:|---|---:|---:|---:|
+| `Buthe2a_Full.lean` | 37 (ψ `0.94√x`) | `buthe_theorem_2a` | 0 | 14.27 s | 3.24 GB |
+| `Bmobr.lean` | 17 (AP-ψ, `c_ψ ≤ 1/840`) | `bmobr_thm1_1_blanket` | 0 | 7.83 s | 3.75 GB |
+
+All 54 statements were copied **verbatim** from the platform snapshot and cross-checked 54/54;
+`COVERAGE.tsv` records `task_id, points, axiom_used, proof_lines, compiled` — **compiled = yes for all 54**.
+The Nat↔Real AP bridge (`psiAP_nat`) is a **proof**, not an axiom: its `#print axioms` lists only
+`propext, Classical.choice, Quot.sound`. Each task theorem reports exactly one non-standard input, e.g.
+
+```
+'Buthe2aFull.task_cc06f2117ef76f499077bcc3' depends on axioms:
+  [buthe_theorem_2a, propext, Classical.choice, Quot.sound]
+```
+
+Three of the 57 matched tasks (6 325 points: two Büthe Thm 2(b)/(c) items and one BKLNW item) are **not**
+included — they would need a third and fourth trusted input.
+
+**Point drift:** `COVERAGE.tsv` also records `points_snapshot`; the platform re-scores tasks over time
+(e.g. `cc06f211` moved 2 011 → 2 196), so the 114 812 total is the MATCH-time figure, not a promise.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

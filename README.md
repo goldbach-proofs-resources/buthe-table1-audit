@@ -244,31 +244,42 @@ Scope note: this shows the five frozen statements follow from that one axiom; it
 formalization of Büthe's proof, and 32 of the 37 Büthe-2(a) tasks (plus the 17 BMOBR ones) are not
 included yet. Statements were copied verbatim from the platform snapshot and cross-checked 5/5.
 
-## 8d. Full compiled run: 54 tasks, two axioms
+## 8d. Full compiled run: 57 tasks, five trusted inputs
 
-`lean/Buthe2a_Full.lean` and `lean/Bmobr.lean` extend the proof of concept above to **every task that the
-receipts cover**:
+`lean/Buthe2a_Full.lean`, `lean/Bmobr.lean` and `lean/Extra.lean` together cover **every task the
+literature match identified** — 57 tasks, 121,137 points, `compiled = yes` for all 57 in `COVERAGE.tsv`.
 
-| file | tasks | axiom | rc | time | peak RSS |
-|---|---:|---|---:|---:|---:|
-| `Buthe2a_Full.lean` | 37 (ψ `0.94√x`) | `buthe_theorem_2a` | 0 | 14.27 s | 3.24 GB |
-| `Bmobr.lean` | 17 (AP-ψ, `c_ψ ≤ 1/840`) | `bmobr_thm1_1_blanket` | 0 | 7.83 s | 3.75 GB |
+| trusted input (axiom) | tasks | points | file | rc / time / peak |
+|---|---:|---:|---|---|
+| `buthe_theorem_2a` (Büthe 2018 Thm 2(a), `0.94√x` on `11<x≤10^19`) | 37 | 78,484 | `Buthe2a_Full.lean` | 0 / 14.27 s / 3.24 GB |
+| `bmobr_thm1_1_blanket` (BMOBR Thm 1.1, `c_ψ≤1/840`, `x≥8·10^9`) | 17 | 36,328 | `Bmobr.lean` | 0 / 7.83 s / 3.75 GB |
+| `buthe_theorem_2b` + `buthe_theorem_2c` (Büthe 2018 (1.6), (1.7)) | 2 | 4,216 | `Extra.lean` | 0 / 9.05 s / 3.27 GB |
+| `bklmts_2021_psi_table` (BKLNW 2021 psi table) | 1 | 2,109 | `Extra.lean` | (same run) |
+| **total** | **57** | **121,137** | | |
 
-All 54 statements were copied **verbatim** from the platform snapshot and cross-checked 54/54;
-`COVERAGE.tsv` records `task_id, points, axiom_used, proof_lines, compiled` — **compiled = yes for all 54**.
-The Nat↔Real AP bridge (`psiAP_nat`) is a **proof**, not an axiom: its `#print axioms` lists only
-`propext, Classical.choice, Quot.sound`. Each task theorem reports exactly one non-standard input, e.g.
+The Nat↔Real AP bridge (`psiAP_nat`) is a **proof**, not an axiom. Every task theorem's
+`#print axioms` lists exactly its own trusted input plus `propext, Classical.choice, Quot.sound`, e.g.
 
 ```
 'Buthe2aFull.task_cc06f2117ef76f499077bcc3' depends on axioms:
   [buthe_theorem_2a, propext, Classical.choice, Quot.sound]
 ```
 
-Three of the 57 matched tasks (6 325 points: two Büthe Thm 2(b)/(c) items and one BKLNW item) are **not**
-included — they would need a third and fourth trusted input.
+**Trust surface grows with coverage.** The "one axiom" story holds only for the 37-task file; the full
+57-task set needs **five** literature inputs. Treat them as separable grants, not one bundle:
 
-**Point drift:** `COVERAGE.tsv` also records `points_snapshot`; the platform re-scores tasks over time
-(e.g. `cc06f211` moved 2 011 → 2 196), so the 114 812 total is the MATCH-time figure, not a promise.
+* `buthe_theorem_2a`, `buthe_theorem_2b`, `buthe_theorem_2c` — published theorems, but the journal PDF
+  was not obtained; the numbering used is arXiv:1511.02032**v2** (the same numbering the task statements cite);
+* `bmobr_thm1_1_blanket` — verified against **Illinois J. Math. 62 (2018) 427–532, Thm 1.1**;
+* `bklmts_2021_psi_table` — the four table rows agree digit-for-digit with the source, but the source
+  labels them `Wedpsixvals` while the task text cites "Appendix B.1, Table 8"; and **that table assumes
+  Wedeniwski's partial RH verification height `H₀ = 2 445 999 556 030`**. This is the most assumption-laden
+  entry of the five and should be granted, if at all, on its own.
+
+**Statement freshness (2026-12-04 03:14 +0800):** all 54 then-existing statements re-fetched from the API and
+compared whitespace-normalised — **54/54 identical**, none `proved`, none `claims_closed`; three were
+temporarily unclaimable at that moment (two held one active claim each, one was in pending verification).
+Points drift: the same 54 entries read 116,476 that morning versus 114,812 at match time.
 
 ## 9. Attribution
 

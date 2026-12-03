@@ -1,0 +1,154 @@
+diff --git a/tools/goldbach.py b/tools/goldbach.py
+--- a/tools/goldbach.py
++++ b/tools/goldbach.py
+@@ -487,7 +487,7 @@
+             break
+         mod = match.group(1)
+         # These grh_show_term namespaces are part of the pinned package, like Mathlib.
+-        base_ok = mod in {"Mathlib", "Main", "Statements"} or mod.startswith(("Mathlib.", "Lib.", "New."))
++        base_ok = mod in {"Mathlib", "Main", "Statements"} or mod.startswith(("Mathlib.", "Lib.", "New.", "Numerics."))
+         listed_ok = mod in allowed or (
+             "ResearchSupport.GRH" in allowed and mod.startswith("ResearchSupport.GRHSource.")
+         )
+diff --git a/.github/scripts/outside-guard.mjs b/.github/scripts/outside-guard.mjs
+--- a/.github/scripts/outside-guard.mjs
++++ b/.github/scripts/outside-guard.mjs
+@@ -22,7 +22,7 @@
+ // Challenge.lean (the sorry-bearing comparator file) is not a module of the package.
+ export const GRH_SRC = 'Migrated/lsernau/grh-lean/grh_show_term/src';
+ export const GRH_MODULE_RE = /^(?:(?:Lib|New)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
+-export const MODULE_RE = /^(?:(?:ResearchSupport|Conjectures)(\.[A-Za-z][A-Za-z0-9_]*)+|(?:Lib|New)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
++export const MODULE_RE = /^(?:(?:ResearchSupport|Conjectures)(\.[A-Za-z][A-Za-z0-9_]*)+|(?:Lib|New|Numerics)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
+ export const MAX_BYTES = 2 * 1024 * 1024;
+ const SHA_RE = /^[0-9a-f]{40}$/;
+ const LOGIN_RE = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})(\[bot\])?$/;
+@@ -95,7 +95,7 @@
+     const m = /^import ([A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)*)[ \t]*$/.exec(l);
+     if (!m) break;
+     const name = m[1];
+-    if (!(name === 'Mathlib' || name.startsWith('Mathlib.') || ok.has(name) || GRH_MODULE_RE.test(name) || (ok.has('ResearchSupport.GRH') && name.startsWith('ResearchSupport.GRHSource.')))) refuse(`line ${i + 1}: import ${name} is not allowed (only Mathlib, the GRH modules and the modules the gap lists)`);
++    if (!(name === 'Mathlib' || name.startsWith('Mathlib.') || ok.has(name) || GRH_MODULE_RE.test(name) || name.startsWith('Numerics.') || (ok.has('ResearchSupport.GRH') && name.startsWith('ResearchSupport.GRHSource.')))) refuse(`line ${i + 1}: import ${name} is not allowed (only Mathlib, the GRH and Numerics modules and the modules the gap lists)`);
+     seen.push(name);
+   }
+   for (; i < lines.length; i += 1) {
+@@ -168,8 +168,8 @@
+ // them; fleet helpers built on outside proofs stay off the lists.
+ export const OUTSIDE_MODULE_RE = /^Conjectures\.[A-Z][A-Za-z0-9]*\.[A-Z][A-Za-z0-9]*$/;
+ export const MAX_OUTSIDE = 16;
+-const PROJECT_RE = /^(?:(?:ResearchSupport|Conjectures|CheckerSuite)(\.[A-Za-z][A-Za-z0-9_]*)*|(?:Lib|New)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
+-const BASE_ROOT_RE = /^(?:(?:ResearchSupport|Conjectures)(\.[A-Za-z][A-Za-z0-9_]*)*|(?:Lib|New)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
++const PROJECT_RE = /^(?:(?:ResearchSupport|Conjectures|CheckerSuite)(\.[A-Za-z][A-Za-z0-9_]*)*|(?:Lib|New|Numerics)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
++const BASE_ROOT_RE = /^(?:(?:ResearchSupport|Conjectures)(\.[A-Za-z][A-Za-z0-9_]*)*|(?:Lib|New|Numerics)(\.[A-Za-z][A-Za-z0-9_]*)+|Main|Statements)$/;
+ const isOutside = (m) => m === 'Conjectures' || m.startsWith('Conjectures.');
+ 
+ // Where a module's source stands in the base tree. The GRH modules live under the Migrated
+diff --git a/.github/scripts/outside-guard.test.mjs b/.github/scripts/outside-guard.test.mjs
+--- a/.github/scripts/outside-guard.test.mjs
++++ b/.github/scripts/outside-guard.test.mjs
+@@ -233,3 +233,32 @@
+   assert.deepEqual(closure(['Main'], { Main: 'import New.Main\n', 'New.Main': 'import Lib.Analytic.DirichletTheta\n', 'Lib.Analytic.DirichletTheta': 'import Mathlib\n' }),
+     { outside: [], base: ['Lib.Analytic.DirichletTheta', 'Main', 'New.Main'] });
+ });
++
++// The trusted explicit-numerics bundle (lean/Numerics): base modules a judged proof may import
++// without the gap listing them, built in the base step like ResearchSupport and the GRH modules.
++test('closure: a community proof may import the trusted Numerics bundle', () => {
++  const files = {
++    'Conjectures.Goldbach.X2': proof(['Numerics.PsiBethe'], 'Conjectures.Goldbach.X2'),
++    'Numerics.PsiBethe': 'import Mathlib\nimport Numerics.Smoke\n',
++    'Numerics.Smoke': 'import Mathlib\n',
++  };
++  assert.deepEqual(closure(['Conjectures.Goldbach.X2'], files), {
++    outside: ['Conjectures.Goldbach.X2'],
++    base: ['Numerics.PsiBethe', 'Numerics.Smoke'],
++  });
++});
++test('closure: Numerics is base, and the imports command carries it into the build list', (t) => {
++  assert.deepEqual(closure(['Numerics.Smoke'], {
++    'Numerics.Smoke': 'import Mathlib\nimport Numerics.PsiBethe\n',
++    'Numerics.PsiBethe': 'import Mathlib\n',
++  }), { outside: [], base: ['Numerics.PsiBethe', 'Numerics.Smoke'] });
++  assert.equal(sourcePath('/base', 'Numerics.Smoke'), join('/base', 'lean', 'Numerics', 'Smoke.lean'));
++  assert.equal(GRH_MODULE_RE.test('Numerics.Smoke'), false);
++  const dir = mkdtempSync(join(tmpdir(), 'goldbach-numerics-'));
++  t.after(() => rmSync(dir, { recursive: true, force: true }));
++  writeFileSync(join(dir, 'proof.lean'), 'import Numerics.Smoke\n' + thm);
++  writeFileSync(join(dir, 'imports.json'), '[]');
++  const guard = (...args) => execFileSync(process.execPath, [fileURLToPath(new URL('./outside-guard.mjs', import.meta.url)), ...args]);
++  guard('imports', join(dir, 'proof.lean'), join(dir, 'imports.json'), join(dir, 'build-imports.json'));
++  assert.deepEqual(JSON.parse(readFileSync(join(dir, 'build-imports.json'))), ['Numerics.Smoke']);
++});
+diff --git a/lean/lakefile.toml b/lean/lakefile.toml
+--- a/lean/lakefile.toml
++++ b/lean/lakefile.toml
+@@ -14,6 +14,12 @@
+ [[lean_lib]]
+ name = "Conjectures"
+ globs = ["Conjectures.+"]
++
++# The trusted explicit-numerics bundle: base code, built with the trusted parts before the
++# locked step; a judged proof may import it without the gap listing it.
++[[lean_lib]]
++name = "Numerics"
++globs = ["Numerics.+"]
+ 
+ # The GRH verification workflow builds and checks CheckerSuite.GRHConsumer.
+ [[lean_lib]]
+diff --git a/lean/Numerics/Smoke.lean b/lean/Numerics/Smoke.lean
+new file mode 100644
+--- /dev/null
++++ b/lean/Numerics/Smoke.lean
+@@ -0,0 +1,13 @@
++/-
++  Numerics.Smoke: the build/import link for the trusted explicit-numerics bundle.
++  This file is base code (lean/Numerics), not a task file: nothing here is judged.
++-/
++
++namespace Numerics
++
++/-- A tiny definition: importing `Numerics.Smoke` builds if this file builds. -/
++def smoke : Nat := 1
++
++example : smoke = 1 := rfl
++
++end Numerics
+diff --git a/lean/Numerics/PsiBethe.lean b/lean/Numerics/PsiBethe.lean
+new file mode 100644
+--- /dev/null
++++ b/lean/Numerics/PsiBethe.lean
+@@ -0,0 +1,17 @@
++import Mathlib
++
++/-
++  Numerics.PsiBethe: placeholder for the explicit psi-error bundle (Buthe type).
++  Statement shape only. Do not replace the placeholders with `axiom`: this bundle must
++  stay sound, and the real bounds are to be proved, not assumed.
++-/
++
++namespace Numerics
++
++/-- Placeholder for the explicit psi-error bound; replace with the real inequality. -/
++def PsiBetheBound (x : ℝ) : Prop := True
++
++/-- Placeholder for the numerical certificate the eventual proof will consume. -/
++def PsiBetheCertificate : Prop := True
++
++end Numerics
+diff --git a/lean/Numerics/ApPsiBmor.lean b/lean/Numerics/ApPsiBmor.lean
+new file mode 100644
+--- /dev/null
++++ b/lean/Numerics/ApPsiBmor.lean
+@@ -0,0 +1,13 @@
++import Mathlib
++
++/-
++  Numerics.ApPsiBmor: placeholder for the AP-psi (BMOR) explicit bound.
++  Statement shape only. No axiom: the real bound is to be proved, not assumed.
++-/
++
++namespace Numerics
++
++/-- Placeholder for the AP-psi (BMOR) explicit bound; replace with the real inequality. -/
++def ApPsiBmorBound (x : ℝ) : Prop := True
++
++end Numerics

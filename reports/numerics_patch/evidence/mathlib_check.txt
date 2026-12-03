@@ -1,0 +1,18 @@
+# Mathlib Numerics check — 2026-12-03T20:07:13Z
+
+## 1. mathlib4 tree at pinned rev fc4f59e (truncated flag, Numerics path count)
+false	0
+
+## 2. vendored mathlib copy in goldbach-proofs tree: Mathlib/.../Numerics paths
+false	0
+
+## 3. GitHub code search: exact phrase 'namespace Numerics' in mathlib4
+0
+
+## 4. sanity: 'namespace Finset' in mathlib4
+162
+
+## 5. any 'Numerics' in mathlib4 Lean files (paths)
+2
+Mathlib/Algebra/ContinuedFractions/Basic.lean
+Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean

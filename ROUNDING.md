@@ -340,6 +340,7 @@ fmin  ≈  1.01 · ( ymin − E1−E2−E3−E4−E5 − err )
 - 不要说：*“我们复算了 Table 1”* 或 *“这些界是 Lean 证明的”*。
 - 若平台只信任一条：仍建议用 **Theorem 2(a)**（`|ψ(x)−x| ≤ 0.94√x`）那条公理；24 行表只在需要 <0.94 的常数时才有额外价值。
 - 若要用逐行表：回执里把“rounding convention verified outward, 31/31, margin ≥0.0044/0.0107”写进 `audit` 字段，并把 `idx 6`/`idx 12` 标为“upper pad omitted（仍安全）”。
+- **仓库 README §3 仍写着**“Do not treat the two-decimal entries as proven statements”和“Row idx=30 … zero margin”；这是取整审计前的状态。本报告已把取整这一项查清，建议维护者更新 README/DESIGN §6-R1（本子代理按约束未改他人文件）。
 
 ### 6.3 还有哪些未决（明确标注）
 

@@ -40,20 +40,32 @@ Two easy transcription errors, both avoided here:
 
 All 31 numeric rows agree across these sources.
 
-## 3. What this repository does **not** claim
+## 3. Rounding (resolved) and what this repository still does **not** claim
 
-* **The two-decimal values are not re-derived here.** The paper does not state how the printed
-  two-decimal values were rounded from the computed extrema; in the log the margin between the
-  printed value and the computed extremum is only **0.0044–0.0195**, while the printed `E1..E5`
-  error components are **0.07–0.5** and cannot simply be added. **Do not treat the two-decimal
-  entries as proven statements** until the author's rounding / error-composition convention is recovered.
-  Row `idx = 30` has `M⁺ = 0.94`, exactly the constant used downstream, i.e. **zero margin**.
-* **The table cannot be recomputed on a small machine.** Reported total: ≈ **1450 CPU-hours**,
-  **340 GB** peak memory, zeros up to height **8.158·10¹⁰** (largest single row: 2.8937·10¹¹ zeros;
-  **1.651·10¹²** summation terms in total; 2.3–4.6 TB of zero data). Public zero data
-  (LMFDB, 1.038·10¹¹ zeros, ≈ height 3.06·10¹⁰) covers 19 of the 24 tail rows and only **19 %**
-  of the CPU time; the five most expensive rows (81 %) lie beyond public coverage.
-  Hence this can only be a **literature-level (L1) trusted input**.
+**Update 2026-12-04:** the two-decimal rounding question is now settled — see [`ROUNDING.md`](ROUNDING.md).
+
+* The paper, the dissertation (§4.4, Tabelle 4.1, Anhang A/B) and the author's log README do **not** state a
+  rounding rule in words.
+* From the author's original log it can be reconstructed: the printed values are rounded **outwards**.
+  31/31 upper bounds satisfy `M⁺ ≥ ⌈fmax·100⌉/100` and 31/31 lower bounds satisfy `M⁻ ≤ ⌊fmin·100⌋/100`;
+  a nearest-rounding rule is excluded (13/31 upper and 15/31 lower entries would then fall *inside* the computed bound).
+  The empirical rule is `M⁻ = ⌊fmin·100⌋/100 − 0.01` (31/31) and `M⁺ = ⌈fmax·100⌉/100 + 0.01` (29/31).
+* The apparent contradiction between the 0.0044–0.0195 margin and the printed `E1..E5` of 0.07–0.5 is resolved:
+  the log field `f` is already the **final** bound and already contains `ΣE`; the 0.0044–0.0195 gap is the
+  rounding margin, not an error budget.
+* The four rows that touch a downstream constant are all **strictly inside** it
+  (`idx 30`: 0.94 vs 0.920769; `idx 4`: −0.88 vs −0.864114; `idx 5`: −0.88 vs −0.864913; `idx 6`: −0.66 vs −0.643169).
+* Two upper-bound rows (`idx 6`, `idx 12`) carry no extra hundredth but still lie strictly outside
+  (`+0.004436`, `+0.004642`), so do **not** claim the table equals `ceil(f)+0.01` uniformly.
+
+What is still **not** claimed:
+
+* **The table is not recomputed here.** Reported total: ≈ **1450 CPU-hours**, **340 GB** peak memory,
+  zeros up to height **8.158·10¹⁰** (largest single row: 2.8937·10¹¹ zeros; **1.651·10¹²** summation terms;
+  2.3–4.6 TB of zero data). Public zero data (LMFDB, 1.038·10¹¹ zeros, ≈ height 3.06·10¹⁰) covers 19 of the
+  24 tail rows and only **19 %** of the CPU time; the five most expensive rows (81 %) lie beyond public coverage.
+* Therefore the table can only serve as a **literature-level (L1) trusted input**: the remaining trust is in
+  Büthe's theorem and its program, not in the two decimals.
 
 ## 4. The cheapest route is not the 24 rows
 
@@ -92,6 +104,8 @@ python3 tools/buthe_audit.py        # exit 0 = all 31 rows mutually consistent a
 | `table1.tsv` | 31 rows: `idx, x, mLo, mHi, tail24, T1max, Nzeros, cpu_h, pieces, fmin, fmax, E1..E5` |
 | `DESIGN.md` | full design: row semantics, Lean interface, receipt format, cost table, risks |
 | `audit.json` | machine-readable audit output |
+| `ROUNDING.md` | reconstruction of the two-decimal rounding rule, 31-row fit, boundary-row verdicts |
+| `tools/fit_rounding.py` | reproduces the rounding fit |
 | `tools/buthe_audit.py` | L1 audit (no Lean required) |
 | `receipts/row30.json` | sample per-row receipt |
 

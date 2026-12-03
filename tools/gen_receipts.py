@@ -299,6 +299,7 @@ def main():
 
     index = {
         "schema": INDEX_SCHEMA,
+        "path_base": "repository root",
         "generated_local": __import__("datetime").datetime.now().astimezone().isoformat(timespec="seconds"),
         "table": {
             "file": "table1.tsv",

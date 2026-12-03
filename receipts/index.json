@@ -1,5 +1,6 @@
 {
   "schema": "goldbach.buthe.receipt-index/v1",
+  "path_base": "repository root",
   "generated_local": "2026-12-04T01:47:21+08:00",
   "table": {
     "file": "table1.tsv",

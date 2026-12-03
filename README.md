@@ -153,7 +153,8 @@ v1 receipt for the same row and supersedes it as data.
 3. Weaken only where you consume: `mHi ≤ 94` is decidable, and for a tighter constant `c` check
    `mLo ≥ −100c` and `mHi ≤ 100c` on exactly the cells you use (see `reports/coverage.tsv`).
 4. Trust nothing implicitly: `index.json` pins each receipt by sha256, the receipts pin the log
-   member by sha256, and `table.sha256` pins `table1.tsv`.
+   member by sha256, and `table.sha256` pins `table1.tsv`. Paths in `index.json` are relative to
+   the repository root (`path_base`).
 
 Note that the last cell ends at `10240000000000000000 > 2^63 − 1`: parse the `interval` values
 as bignums (Python `int`, Lean `Nat`), not as int64.

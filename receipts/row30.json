@@ -1,0 +1,61 @@
+{
+  "schema": "goldbach.buthe.receipt/v0",
+  "row": 30,
+  "claim_lean": "Numerics.Buthe.r30.upper",
+  "x": 5120000000000000000,
+  "mLo": -83,
+  "mHi": 94,
+  "statement": "forall t in [x, 2x], (t - psi(t))/sqrt(t) <= 94/100",
+  "source": {
+    "paper": {
+      "author": "Jan Buethe",
+      "title": "An analytic method for bounding psi(x)",
+      "journal": "Math. Comp. 87 (2018), no. 312, 1991-2009",
+      "doi": "10.1090/mcom/3264",
+      "arxiv": "1511.02032v2",
+      "table": "Table 1",
+      "section": "6 (Numerical results)"
+    },
+    "thesis": {
+      "title": "Untersuchung der Primzahlzaehlfunktion und verwandter Funktionen",
+      "degree": "Dissertation, Universitaet Bonn, Juni 2014",
+      "urn": "urn:nbn:de:hbz:5n-39732",
+      "table": "Tabelle 4.1",
+      "appendix": "Anhang B (Daten)"
+    },
+    "deposit": {
+      "url": "https://d-nb.info/1080561056/34",
+      "outer_zip_sha256": "56c6bf3847f295f7d6a1b144e178167df13046fcaff7039b1cc9beeae27bd0f3",
+      "member": "netpub/dnb~files/3973-data.zip",
+      "member_sha256": "04fc360c2cae7268cdc675ade594a48893303e69797db05663c7310482843b4a",
+      "log_member": "3973-data/PsiBounds/1e16-1e19.psb",
+      "log_sha256": "4f639589251974473a666f9176746279170ef8fc7186792c6fa43b9e139a9282"
+    }
+  },
+  "run": {
+    "c": 31.0,
+    "eps": "1.9e-10",
+    "pieces": 26,
+    "T1_max": 81578947368,
+    "Nzeros": 289367040451,
+    "cpu_seconds": 1014682.2,
+    "fmin": -0.813516,
+    "fmax": 0.920769,
+    "E": [0.075409, 0.078266, 0.035335, 0.008707, 0.016663]
+  },
+  "audit": {
+    "level": "L1-arithmetic",
+    "status": "partial",
+    "checked": [
+      "table value matches paper Table 1 / thesis Tabelle 4.1 / PNT+ table_1",
+      "mHi=94 >= logged fmax=0.920769 (margin 0.019231)",
+      "mLo=-83 <= logged fmin=-0.813516 (margin 0.016484)",
+      "Nzeros == N(T1_max) by Riemann-von Mangoldt (matches to 1e-9 relative)"
+    ],
+    "not_checked": [
+      "that the 2-decimal values are outward-rounded rigorous bounds (thesis Satz 4.2 / program output convention)",
+      "recomputation of the zero sum (needs ~1450 CPU-h, 340 GB, 2.9e11 zeros)"
+    ],
+    "note": "Trust anchor is the peer-reviewed paper, not this receipt. The receipt only pins provenance and the arithmetic checks."
+  }
+}

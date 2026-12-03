@@ -206,6 +206,44 @@ constants changed relative to v2. If the journal version changes them again, the
 (reason `cut_inactive`), i.e. they are **not claimable**; their row coverage is therefore theoretical until the
 cut is reactivated.
 
+## 8c. Compiled proof of concept (`lean/Buthe2a.lean`)
+
+A single Lean 4.36 file, **4 575 B**, containing **exactly one axiom**:
+
+```lean
+axiom buthe_theorem_2a : ∀ x : ℝ, 11 < x → x ≤ 10 ^ 19 → |Chebyshev.psi x - x| ≤ (0.94 : ℝ) * Real.sqrt x
+```
+
+and five **verbatim frozen pool statements** (the task texts, unchanged) derived from it:
+
+| task | points | side used |
+|---|---:|---|
+| `L-goldbach-cut-cc06f2117ef76f499077bcc3` | 2 011 | both |
+| `L-goldbach-cut-dc020fe256f426af9c414594` | 1 999 | both |
+| `L-goldbach-cut-8ad20b50f23b0177733da610` | 1 992 | both |
+| `L-goldbach-cut-e2fa1784786a076297930b27` | 1 996 | upper |
+| `L-goldbach-cut-8c8d4336aafe8cf26e14733f` | 1 982 | lower |
+
+Build (with the pinned toolchain 4.36.0 and the Mathlib cache):
+
+```bash
+cd lean && ./run_lean.sh Buthe2a.lean check -o Buthe2a.olean && python3 verify_stmts.py
+```
+
+Result: `rc = 0`, peak RSS **3 116 MB**, 6.05 s, and every theorem reports
+
+```
+'Buthe2a.task_8c8d4336aafe8cf26e14733f' depends on axioms:
+  [buthe_theorem_2a, propext, Classical.choice, Quot.sound]
+```
+
+i.e. the only non-standard input is the single trusted theorem. No `sorry`, no `native_decide`,
+no second axiom (checked by `verify_stmts.py` after stripping comments).
+
+Scope note: this shows the five frozen statements follow from that one axiom; it is **not** a
+formalization of Büthe's proof, and 32 of the 37 Büthe-2(a) tasks (plus the 17 BMOBR ones) are not
+included yet. Statements were copied verbatim from the platform snapshot and cross-checked 5/5.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

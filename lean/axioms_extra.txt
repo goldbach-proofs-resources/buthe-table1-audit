@@ -1,0 +1,14 @@
+'buthe_theorem_2b' depends on axioms: [buthe_theorem_2b, propext, Classical.choice, Quot.sound]
+'buthe_theorem_2c' depends on axioms: [buthe_theorem_2c, propext, Classical.choice, Quot.sound]
+'bklmts_2021_psi_table' depends on axioms: [bklmts_2021_psi_table, propext, Classical.choice, Quot.sound]
+'Extra.task_ddcd994327b2928ec65b3f50' depends on axioms: [bklmts_2021_psi_table, propext, Classical.choice, Quot.sound]
+'Extra.task_9d71819fe7ab5e3668be5390' depends on axioms: [buthe_theorem_2b,
+ buthe_theorem_2c,
+ propext,
+ Classical.choice,
+ Quot.sound]
+'Extra.task_4852f9188fd05dfe6564b445' depends on axioms: [buthe_theorem_2b,
+ buthe_theorem_2c,
+ propext,
+ Classical.choice,
+ Quot.sound]

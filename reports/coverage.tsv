@@ -439,4 +439,6 @@ L-goldbach-cut-5c78f3f2d7edd0d1e06ac99b	2061	0	3	none	analytic/existential state
 L-goldbach-cut-74cce65ff2c379c937e8bb50	2059	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
 L-goldbach-li-liu-macroscopic-mixed-obstruction	659	0	-	none	no frozen Lean statement in the 607-entry snapshot (plain_statement only)
 L-goldbach-li-liu-window-sieve-obstruction	636	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
-L-goldbach-liouville-reflected-moments	460	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta bound
+L-goldbach-liouville-reflected-moments	460	0	1	none	analytic/existential statement (∃); no explicit pointwise psi/theta boundL-goldbach-cut-2fc13ff835ae24e91955c291	2140	0	12	row:3-6	needs psi-x<=0.88 (x<=6.4e11) and <=0.66 (x>6.4e11); mLo of idx3(-80)/idx4(-88)/idx5(-88)/idx6(-66) give exactly that (note: mLo bounds (t-psi)/sqrt t from BELOW => psi-t <= -mLo*sqrt t)
+L-goldbach-cut-9b58909b0cc0355b55f4289e	2128	0	12	row:3-5	psi-x<=0.88 on [9e10,6.4e11]; idx3 mLo=-80 (strict) + idx4/idx5 mLo=-88 (exact)
+L-goldbach-cut-592867f955671cb338dc8bba	2128	0	12	row:6	psi-x<=0.66 on (6.4e11,1e12]; idx6 mLo=-66 (exact), interval [6.4e11,1.28e12] covers it

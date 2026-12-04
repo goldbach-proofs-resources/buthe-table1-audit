@@ -337,9 +337,20 @@ single command checks a file exactly the way the platform would:
 # static guard only (no Lean needed)
 scripts/verify_task.sh batch/lean/Conjectures/Cuts/Task1237ef4b01e4e1d51b71f01b.lean --guard-only
 
-# guard + real compile + `#print axioms`
+# guard + real compile + `#print axioms`  (REPO must point at a goldbach-proofs checkout with a built Mathlib)
 REPO=~/goldbach-proofs scripts/verify_task.sh batch/lean/Conjectures/Cuts/Task1237ef4b01e4e1d51b71f01b.lean
+
+# expected tail:
+#   ok   static guard (605 bytes)
+#   ok   compiled
+#   'Conjectures.Cuts.Task1237ef4b01e4e1d51b71f01b' depends on axioms: [propext,
+#    Classical.choice, Quot.sound, Lib.Numerics.psi_error_bound_094]
 ```
+
+The script builds the `Lib.Numerics.*` module oleans first, then compiles the task and probes its axioms.
+Two implementation notes, both learned the hard way: **`lake env lean` resets `LEAN_PATH`**, so the script
+calls the `lean` binary directly with `LEAN_PATH` obtained from `lake env printenv LEAN_PATH`; and the task's
+`.olean` is written next to its source, because Lean resolves `import Conjectures.Cuts.…` through the `-R` root.
 
 All 58 files pass the guard stage (`58/58`), and each file's axiom footprint is exactly
 `propext, Classical.choice, Quot.sound` plus the single `Lib.Numerics.*` name it documents.

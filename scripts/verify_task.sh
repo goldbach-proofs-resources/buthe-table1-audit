@@ -13,7 +13,7 @@
 # Requirements: elan/lake, a built Mathlib (the proof repo's own .lake), and
 # bash.  Nothing else.  Exit code 0 means all checks passed.
 set -u
-FILE=${1:?usage: verify_task.sh <task.lean> [--guard-only]}
+FILE=$(realpath "${1:?usage: verify_task.sh <task.lean> [--guard-only]}")
 GUARD_ONLY=${2:-}
 fail(){ printf 'FAIL\t%s\n' "$*"; exit 1; }
 ok(){   printf 'ok\t%s\n' "$*"; }
@@ -35,17 +35,30 @@ ok "static guard ($sz bytes)"
 
 [ "$GUARD_ONLY" = "--guard-only" ] && exit 0
 
-# 2. compile
-REPO=${REPO:-$PWD/../goldbach-proofs}
-[ -d "$REPO/lean" ] || fail "set REPO=<path to a goldbach-proofs checkout> (expected $REPO/lean)"
-SRC=${SRC:-$PWD/batch/lean}
-( cd "$REPO/lean" && lake env lean -j1 -R "$SRC" "$FILE" ) || fail "lean exited non-zero"
+# 2. build the trusted modules, then the task
+REPO=${REPO:?set REPO=<path to a goldbach-proofs checkout>}
+[ -d "$REPO/lean" ] || fail "no lake tree at $REPO/lean"
+SRC=$(realpath "${SRC:-$PWD/batch/lean}")
+cd "$REPO/lean" || fail "cannot cd to $REPO/lean"
+LP=$(lake env printenv LEAN_PATH 2>/dev/null) || fail "lake env failed"
+# NOTE: `lake env lean` would RESET LEAN_PATH, so call the binary directly.
+LEANBIN=$(command -v lean) || fail "lean not on PATH"
+
+for m in "$SRC"/Lib/Numerics/*.lean; do
+  [ -f "$m" ] || continue
+  [ -f "${m%.lean}.olean" ] && continue
+  LEAN_PATH="$SRC:$LP" "$LEANBIN" -j1 -R "$SRC" -o "${m%.lean}.olean" "$m" >/dev/null 2>&1 \
+    || fail "could not build module $(basename "$m")"
+done
+TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
+MOD=$(grep -m1 -oE 'theorem +Conjectures\.Cuts\.[A-Za-z0-9_]+' "$FILE" | awk '{print $2}')
+[ -n "$MOD" ] || fail "could not find the theorem name"
+MODPATH=$(printf "%s" "$MOD" | tr "." "/")
+mkdir -p "$TMP/$(dirname "$MODPATH")"
+LEAN_PATH="$SRC:$LP" "$LEANBIN" -j1 -R "$SRC" -o "$SRC/$MODPATH.olean" "$FILE" || fail "lean exited non-zero"
 ok "compiled"
 
 # 3. axioms
-MOD=$(grep -m1 -oE 'theorem +Conjectures\.Cuts\.[A-Za-z0-9_]+' "$FILE" | awk '{print $2}')
-[ -n "$MOD" ] || fail "could not find the theorem name"
-TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 printf 'import %s\n#print axioms %s\n' "$MOD" "$MOD" >"$TMP/probe.lean"
-( cd "$REPO/lean" && lake env lean -j1 -R "$SRC" "$TMP/probe.lean" ) || fail "axiom probe failed"
-printf 'ok\taxioms printed above; expect exactly propext, Classical.choice, Quot.sound and one Lib.Numerics.*\n'
+LEAN_PATH="$SRC:$LP" "$LEANBIN" -j1 -R "$SRC" "$TMP/probe.lean" || fail "axiom probe failed"
+printf 'ok\tcheck the axioms line above: expect propext, Classical.choice, Quot.sound and one Lib.Numerics.*\n'

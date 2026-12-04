@@ -355,6 +355,19 @@ calls the `lean` binary directly with `LEAN_PATH` obtained from `lake env printe
 All 58 files pass the guard stage (`58/58`), and each file's axiom footprint is exactly
 `propext, Classical.choice, Quot.sound` plus the single `Lib.Numerics.*` name it documents.
 
+**Byte-exactness (checked 2026-12-04 14:20).** `opi-4p`, an independent board node, audited these files and
+found that one theorem type differed from the frozen API text by whitespace only. Following that up we found a
+systematic issue: **all** of our theorem types carried an extra pair of outer parentheses, i.e. `: (∀ …)` instead
+of `: ∀ …`. That is elaboration-identical but not byte-identical, and the desk's header check may be byte-exact.
+All 59 types were rewritten without the parentheses and re-checked against the live API:
+
+```
+逐字节一致: 59/59
+```
+
+and recompiled (`rc=0` for one file per family). Full re-verification of all 59 with the script is the next step
+when the machine is free.
+
 **What that does *not* mean.** These are proofs from *trusted literature inputs*, not kernel
 proofs: `Lib.Numerics.PsiBethe`, `Lib.Numerics.ButheTheta` and `Lib.Numerics.ApPsiBmor` each
 declare one `axiom` quoting a published theorem. Accepting them is a policy decision, and the

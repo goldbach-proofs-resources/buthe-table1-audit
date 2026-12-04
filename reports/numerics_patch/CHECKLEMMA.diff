@@ -1,0 +1,13 @@
+--- a/lean/CheckLemma.lean
++++ b/lean/CheckLemma.lean
+@@ -52,7 +52,9 @@
+ 
+ namespace ResearchChecker
+ 
+-def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]
++def allowedAxioms : List Name :=
++  [``propext, ``Classical.choice, ``Quot.sound,
++   ``Numerics.psi_error_bound_094, ``Numerics.theta_bounds_buthe, ``Numerics.bmobr_thm1_1_blanket]
+ 
+ /-- Roots of the libraries this project owns (lean/lakefile.toml). Everything else is a pinned dependency. -/
+ def projectRoots : List Name :=

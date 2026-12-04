@@ -326,6 +326,30 @@ Two near misses, with precise gaps (not hand-waving):
 Compiled evidence for the two `9d71819f` halves is in `handoff/derive/lean/` in the working tree
 (`rc = 0`, axioms `[propext, Classical.choice, psi_error_bound_094, Quot.sound]`).
 
+## 8g. Verifying our claims yourself (no trust required)
+
+`batch/lean/` contains the final, ready-to-submit form of all **58** compiled task files
+(41 psi/theta on `numerics-l1-batch`, 17 AP-psi on `numerics-bmobr-batch`) plus the three
+`Lib.Numerics` trusted-input modules they import. Layout mirrors the proof repository, so a
+single command checks a file exactly the way the platform would:
+
+```bash
+# static guard only (no Lean needed)
+scripts/verify_task.sh batch/lean/Conjectures/Cuts/Task1237ef4b01e4e1d51b71f01b.lean --guard-only
+
+# guard + real compile + `#print axioms`
+REPO=~/goldbach-proofs scripts/verify_task.sh batch/lean/Conjectures/Cuts/Task1237ef4b01e4e1d51b71f01b.lean
+```
+
+All 58 files pass the guard stage (`58/58`), and each file's axiom footprint is exactly
+`propext, Classical.choice, Quot.sound` plus the single `Lib.Numerics.*` name it documents.
+
+**What that does *not* mean.** These are proofs from *trusted literature inputs*, not kernel
+proofs: `Lib.Numerics.PsiBethe`, `Lib.Numerics.ButheTheta` and `Lib.Numerics.ApPsiBmor` each
+declare one `axiom` quoting a published theorem. Accepting them is a policy decision, and the
+repository does not pretend otherwise. Today the platform rejects them at two places
+(`CheckLemma.allowedAxioms` and the missing lake target); see `reports/DECISION.md`.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

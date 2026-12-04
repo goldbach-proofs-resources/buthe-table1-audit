@@ -385,6 +385,25 @@ footprint of exactly `propext, Classical.choice, Quot.sound` plus **one** `Lib.N
 
 No file depends on two trusted names, which is what makes the three units separately grantable.
 
+## 8i. `scripts/triage_task.py` — five-minute triage for a new task
+
+Encodes what this repository learned about *which* pool tasks the three trusted inputs can close:
+
+```bash
+python3 scripts/triage_task.py 1237ef4b01e4e1d51b71f01b     # or the full L-goldbach-cut-… id
+# verdict : CLOSABLE / NO / MANUAL
+# reason  : which trusted name, or exactly what is missing
+```
+
+Validation on our own data: of the **58** tasks we know are closable it says `CLOSABLE` for **58** (one needed a
+live fetch because the cached statement was missing), and it flags **0** genuinely missed tasks among the 439
+previously-labelled "not derivable" (the 17 it marked `CLOSABLE` there are all already in our batch — that label
+was stale, not wrong).
+
+The rules, in order: ψ with constant `0.94` → closable; θ bounds `0 ≤ x−θ` / `x−θ ≤ 2√x` / `1.95√x` → closable
+via the ψ axiom or Büthe's θ conjunct; AP-ψ with `1/840` → closable; AP-ψ asking for `4√x` → **NO** (GRH-strength);
+Mertens `∑1/p` → **NO** (the constant needs information a √x bound cannot carry); anything else → `MANUAL`.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

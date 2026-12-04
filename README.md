@@ -361,6 +361,27 @@ declare one `axiom` quoting a published theorem. Accepting them is a policy deci
 repository does not pretend otherwise. Today the platform rejects them at two places
 (`CheckLemma.allowedAxioms` and the missing lake target); see `reports/DECISION.md`.
 
+## 8h. End-to-end re-verification of all 58 (2026-12-04 12:56)
+
+`reports/verify58.tsv` is the output of running **`scripts/verify_task.sh` — the published script, not our
+internal pipeline — once per file**, from a clean state (`batch/lean` contains only sources; the script builds
+the `Lib.Numerics` modules itself):
+
+```
+ok=58  bad=0
+```
+
+Every one of the 58 files passed the static guard, compiled against a real Mathlib tree, and reported an axiom
+footprint of exactly `propext, Classical.choice, Quot.sound` plus **one** `Lib.Numerics.*` name:
+
+| trusted name | tasks |
+|---|---:|
+| `Lib.Numerics.psi_error_bound_094` | 39 |
+| `Lib.Numerics.bmobr_thm1_1_blanket` | 17 |
+| `Lib.Numerics.theta_bounds_buthe` | 2 |
+
+No file depends on two trusted names, which is what makes the three units separately grantable.
+
 ## 9. Attribution
 
 Table data: J. Büthe (paper and DNB computation log), cited above. Transcription, audit tooling,

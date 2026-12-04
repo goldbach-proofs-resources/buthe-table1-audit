@@ -6,6 +6,7 @@ Task1237ef4b01e4e1d51b71f01b.lean	OK	axioms: [propext,  Classical.choice,  Quot.
 Task1244051226c122061f4b3ec3.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
 Task18aa7d21e1283178e76f1209.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
 Task319c8c9ce11f69a667b147b6.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
+Task3537015d38d362618b8d74fe.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.bmobr_thm1_1_blanket]
 Task4852f9188fd05dfe6564b445.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
 Task49562f55ceaf3164fb89b51a.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
 Task498840293f696e4e9bc7dcd0.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
@@ -57,4 +58,4 @@ Taskefffdf1e2a405c12cc38a31b.lean	OK	axioms: [propext,  Classical.choice,  Quot.
 Taskf018922cb96b55bc467ee2de.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.bmobr_thm1_1_blanket]
 Taskfb2c441af1c9e20115063e05.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
 Taskff33afb52859eb3c3f708d6b.lean	OK	axioms: [propext,  Classical.choice,  Quot.sound,  Lib.Numerics.psi_error_bound_094]
-ok=58 bad=0
+ok=59 bad=0

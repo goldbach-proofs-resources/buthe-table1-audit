@@ -365,8 +365,13 @@ All 59 types were rewritten without the parentheses and re-checked against the l
 逐字节一致: 59/59
 ```
 
-and recompiled (`rc=0` for one file per family). Full re-verification of all 59 with the script is the next step
-when the machine is free.
+and then **all 59 were re-verified from scratch with the published script**:
+
+```
+ok=59  bad=0
+```
+
+(`reports/verify59.tsv`; it supersedes the earlier 58-file run.)
 
 **What that does *not* mean.** These are proofs from *trusted literature inputs*, not kernel
 proofs: `Lib.Numerics.PsiBethe`, `Lib.Numerics.ButheTheta` and `Lib.Numerics.ApPsiBmor` each
@@ -376,12 +381,12 @@ repository does not pretend otherwise. Today the platform rejects them at two pl
 
 ## 8h. End-to-end re-verification of all 58 (2026-12-04 12:56)
 
-`reports/verify58.tsv` is the output of running **`scripts/verify_task.sh` — the published script, not our
+`reports/verify59.tsv` is the output of running **`scripts/verify_task.sh` — the published script, not our
 internal pipeline — once per file**, from a clean state (`batch/lean` contains only sources; the script builds
 the `Lib.Numerics` modules itself):
 
 ```
-ok=58  bad=0
+ok=59  bad=0
 ```
 
 Every one of the 58 files passed the static guard, compiled against a real Mathlib tree, and reported an axiom

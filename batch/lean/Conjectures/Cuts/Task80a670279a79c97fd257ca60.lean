@@ -1,7 +1,7 @@
 import Mathlib.NumberTheory.Chebyshev
 import Lib.Numerics.PsiBethe
 
-theorem Conjectures.Cuts.Task80a670279a79c97fd257ca60 : (∀ (x1 : ℝ), (10 : ℝ) ^ (12 : ℕ) < x1 → x1 ≤ (10 : ℝ) ^ (14 : ℕ) → x1 ≤ (10 : ℝ) ^ (13 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1) := by
+theorem Conjectures.Cuts.Task80a670279a79c97fd257ca60 : ∀ (x1 : ℝ), (10 : ℝ) ^ (12 : ℕ) < x1 → x1 ≤ (10 : ℝ) ^ (14 : ℕ) → x1 ≤ (10 : ℝ) ^ (13 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1 := by
   intro x1 h1 h2 h3
   have h11 : (11 : ℝ) < x1 := by
     have hA : (11 : ℝ) < ((10 : ℝ) ^ (12 : ℕ)) := by norm_num

@@ -1,0 +1,463 @@
+task_id	points	verdict	reason	statement_zh
+L-goldbach-cut-2dfccb3db4c7921d4e294589	2876	NO-STMT	no cached statement	
+L-goldbach-chen-common-prime-two-targets	2867	NO-STMT	no cached statement	
+L-goldbach-cut-23f45784cd5bd1d5849dceef	2700	NO	Goldbach/Chen 强度（奇偶性壁垒）	素数加素数的中央质量（解析输入）：对充分大的每个偶数 N，中央窗 [N/4, 3N/4] 中使 N−p 为素数的素数 p 至少有 (9/10)·C₀·D·N/(
+L-goldbach-cut-18e2796d5b1f02703e2a8091	2645	NO-STMT	no cached statement	
+L-goldbach-cut-05f926bcb1e9e23cc1ef9e1d	2576	NO-STMT	no cached statement	
+L-goldbach-cut-ebef0364d7174814abd151af	2534	NO-STMT	no cached statement	
+L-goldbach-cut-6d4cac5dc2204777d92a5307	2495	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。
+L-goldbach-cut-688449931307bb674ac649ab	2475	NO-STMT	no cached statement	
+L-goldbach-cut-29a8d5f040854d5918f0232a	2471	NO-STMT	no cached statement	
+L-goldbach-cut-a897910265227402b63b2351	2466	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：对每个大于 0 的 x1，结论的其余条件成立。
+L-goldbach-cut-e0263c8991518850ae2d4a45	2455	NO-STMT	no cached statement	
+L-goldbach-cut-a8f269c4323cea669ca2e209	2445	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-912c938106b5c25f04a60345 的拆题前提 2/2
+L-goldbach-cut-023dc8a04ab14a91cdcb1776	2433	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-54125c1a9d17f89204b68c5e 的拆题前提 2/2
+L-goldbach-cut-75a7a5ba5efc3b910d70d8a8	2428	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使大于 20 的每个 x2（不小于阈值）都满足结论的其余条件。
+L-goldbach-cut-08344cae38591af5d6ce3a96	2424	NO	Goldbach/Chen 强度（奇偶性壁垒）	x2 不被 3 整除的目标类上，同一下界成立。
+L-goldbach-cut-36b957809c90ab73bc92b1a0	2424	NO	Goldbach/Chen 强度（奇偶性壁垒）	移位条件的新增损失：同一范围内，是两素数之和、但没有任何表示 p + q 使 q + 6 也是素数的偶数，至多 C·H/(1+log X)^A。这一段承载 q 
+L-goldbach-cut-3f0496c7e7c163c096bdc535	2424	NO	Goldbach/Chen 强度（奇偶性壁垒）	x2 被 3 整除的目标类上，素数对计数的正比例下界成立。
+L-goldbach-cut-50c5e9cdd38f280a0898a66f	2424	MANUAL	形状不在已知三类内 —— 需要人工判断	在每个充分大的二幂目标的中央窗内，双冯·曼戈尔特权相关至少为目标的固定正比例。
+L-goldbach-cut-eb1c6d954754e8bd69d6ef5f	2422	NO	Goldbach/Chen 强度（奇偶性壁垒）	移位条件的新增损失：同一范围内，是两素数之和、但没有任何表示 p + q 使 q + 6 也是素数的偶数，至多 C·H/(1+log X)^A。这一段承载 q 
+L-goldbach-cut-d0c2786404df922ac452d371	2418	NO	Goldbach/Chen 强度（奇偶性壁垒）	子命题 2（后半段 10^6 < x6）：同一对可容许指数下，同一幂节省在阈值之后的上半段成立。
+L-goldbach-cut-78c0ede1f98bdb9e3b392606	2417	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：对每个大于 0 的 x1，结论的其余条件成立。
+L-goldbach-cut-319c8c9ce11f69a667b147b6	2416	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	ψ 误差在 [10^12, 10^13] 上不超过 0.94√x。
+L-goldbach-cut-6dd9c5671c5150dd94a2badd	2416	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-b6d76c238037b44b1f695498 的拆题前提 1/2
+L-goldbach-cut-c445b93e5ccf44f59a402485	2416	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	ψ 误差在 [10^13, 10^14] 上不超过 0.94√x。
+L-goldbach-cut-cca3bd6a9c0200cadb0ad500	2416	NO	Goldbach/Chen 强度（奇偶性壁垒）	下界密度：存在正常数 x1 和阈值 x3，使主项计数不少于 x1 倍 x4。
+L-goldbach-cut-056279e4f73a2786f3335546	2415	NO	Goldbach/Chen 强度（奇偶性壁垒）	同一结论，仅限 x3 > (1000000 : ℕ) 的分支。
+L-goldbach-cut-2ad0eab4fc1ead57a1ac07f4	2415	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	L-goldbach-cut-1a48fa1ee6c0b5b7e670fcb6 的拆题前提 4/4
+L-goldbach-cut-6f9c96a742cea02671ada649	2415	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	L-goldbach-cut-1a48fa1ee6c0b5b7e670fcb6 的拆题前提 2/4
+L-goldbach-cut-a524b481c147274b52d61807	2415	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	L-goldbach-cut-1a48fa1ee6c0b5b7e670fcb6 的拆题前提 3/4
+L-goldbach-cut-e0ddd3d0f27589398aed9d49	2415	MANUAL	形状不在已知三类内 —— 需要人工判断	对其余光滑模数，控制新 II 型权重的最坏既约类误差，并保留各模数独立选取余类的量词。
+L-goldbach-cut-e73dcacce46d487ac81f33a8	2415	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数位移上的中段带符号超额：位移 h ≤ ⌊√n⌋ 且 h 为偶数时，超额至多 n/9216。
+L-goldbach-cut-f260ade737cb9fa6fb30d473	2415	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	L-goldbach-cut-1a48fa1ee6c0b5b7e670fcb6 的拆题前提 1/4
+L-goldbach-cut-ac21cbfc6b3ea0da898faa58	2414	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	奇模数层：3 ≤ q ≤ 30 且 q 为奇数时，同一双侧界成立（可经 CRT 归约到奇素数幂）。
+L-goldbach-cut-cbd7fabc58fe95de117017f7	2414	MANUAL	形状不在已知三类内 —— 需要人工判断	极光滑模数：所有素因子 p 满足 p⁸ ≤ X 的模数。这类 q 可以在 X^(1/8) 的精度内任意分解成 q = rs，适合用色散法、良可分解权重处理同一误
+L-goldbach-cut-ce90653a321f4322354e5466	2414	MANUAL	形状不在已知三类内 —— 需要人工判断	含中等素因子的模数：至少有一个素因子 p 满足 X^(1/8) < p ≤ X^(1/4)，即 q = p·m。这一段要利用这个素因子的结构单独估计同一误差和。
+L-goldbach-cut-ddf812610e5ac79fcdd6919d	2414	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-2f12f42eb3492649260d27c9 的拆题前提 2/2
+L-goldbach-cut-10797a62cd6af1a82d2f6e56	2413	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	L-goldbach-cut-034e8e0f372f7536196a1f81 的拆题前提 2/2
+L-goldbach-cut-4791bc7b846a11d507c88136	2413	MANUAL	形状不在已知三类内 —— 需要人工判断	奇合数模 3 ≤ q ≤ 105、x ≥ 10^12 时，θ(x; q, a) 满足同一误差界。
+L-goldbach-cut-6f45adaf7a957b962a2f766b	2413	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	L-goldbach-cut-034e8e0f372f7536196a1f81 的拆题前提 1/2
+L-goldbach-cut-8ad20b50f23b0177733da610	2413	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	ψ 误差在 [10^15, 10^17] 上不超过 0.94√x。
+L-goldbach-cut-ccc77366a7738e33fe14f95c	2413	MANUAL	形状不在已知三类内 —— 需要人工判断	奇素数模 3 ≤ q ≤ 105、x ≥ 10^12 时，θ(x; q, a) 的误差不超过 x/(3360 log x) − (log 4·√x + 2x^(
+L-goldbach-cut-d6659f1c16e35e582958aa61	2413	MANUAL	形状不在已知三类内 —— 需要人工判断	同一结论，仅限参数 x1 > (1 : ℝ) 的情形。
+L-goldbach-cut-f92b7d76dd31147c38d2f8af	2412	MANUAL	形状不在已知三类内 —— 需要人工判断	含中等素因子的模数：所有素因子不超过 X^(3/10)，但至少有一个素因子落在 (X^(1/10), X^(3/10)]。这一段要利用这个素因子单独估计同一误差
+L-goldbach-cut-112b5fd2e28640c297528e54	2411	MANUAL	形状不在已知三类内 —— 需要人工判断	同一结论，仅限参数 x1 ≤ (1 : ℝ) 的情形。
+L-goldbach-cut-3ece3e10921d19d17ba06755	2411	MANUAL	形状不在已知三类内 —— 需要人工判断	同一结论，仅限参数 x1 > (1 : ℝ) 的情形。
+L-goldbach-cut-4d06ae77fc9f8616aea077e4	2411	MANUAL	形状不在已知三类内 —— 需要人工判断	中等大素因子：√X < q ≤ X^(3/5) 有素因子 p > X^(3/10)，但所有素因子都不超过 √X。此时 q = p·m 且 m ≤ X^(3/10
+L-goldbach-cut-ac47ff306746681c7cc0ecdc	2411	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-afbf366ef0003b16d3e1e0e4 的拆题前提 1/2
+L-goldbach-cut-cd1070aafbd0c0e2f4972771	2411	MANUAL	形状不在已知三类内 —— 需要人工判断	近素数模数：q 有素因子 p > √X，所以 q = p·m 且 m < X^(1/10)。这一段几乎是素数模数，可以按素数模数的方法估计同一误差和。
+L-goldbach-cut-e9b5d0d842d916ab94945fcb	2410	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-110f8ec1eedb468a4b32f7d1 的拆题前提 2/2
+L-goldbach-cut-6daa12d83c2737cc97cd0a38	2409	NO	Goldbach/Chen 强度（奇偶性壁垒）	同一结论，仅限 x3 > (2000000 : ℕ) 的分支。
+L-goldbach-cut-7a29f3410b41a14bb6f83d06	2409	NO	Goldbach/Chen 强度（奇偶性壁垒）	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-c69ff96dd27b279d2abd2b10	2409	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-35d05a47eb26f61a1d223d68 的拆题前提 1/2
+L-goldbach-cut-dfad9a49a235966dbc4c6c30	2409	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-35d05a47eb26f61a1d223d68 的拆题前提 2/2
+L-goldbach-cut-67e91b9225d5ec6de3e5ee0a	2408	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	8*10^9 <= x3 <= 10^12 上的显式 BMOR von Mangoldt 上界。
+L-goldbach-cut-b0894a525680bd74d3459650	2408	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-598fb96fc5c6a885fcb810bb 的拆题前提 2/2
+L-goldbach-cut-bfd3c74a6eced010f9c21c47	2408	NO	Goldbach/Chen 强度（奇偶性壁垒）	仅陈素数升级：同一范围内能写成上述平衡素数对之和、但没有任何平衡表示使 p+2 与 q+2 都至多两个素因子的 m，个数至多为 X^(1−δ₂)/4（对充分大的
+L-goldbach-cut-5155bb69f13305670a4ad0fb	2407	MANUAL	形状不在已知三类内 —— 需要人工判断	同一断言限制在尾部段 2^20 < n。
+L-goldbach-cut-956a22743a2ba66a0814a728	2407	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使得对每个大于 1000000 的 x2，结论的其余条件成立。
+L-goldbach-cut-cddac25a1db6c929ae38cec5	2406	MANUAL	形状不在已知三类内 —— 需要人工判断	筛法内容（基数形式）：对子区间内每个 n，存在容许参数 z、y，使两组整除计数之和严格小于 2·|A2|。
+L-goldbach-cut-45a1f08edbd61494f5167215	2405	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-06b70cb961b56615eafad36b 的拆题前提 1/2
+L-goldbach-cut-47f772ce078ce44db344b2fe	2405	NO-STMT	no cached statement	
+L-goldbach-cut-5229070759d798b3af37b88a	2405	NO	Goldbach/Chen 强度（奇偶性壁垒）	在中点左边只计与目标互素的配对，保留两侧截断和至少一侧超过五分之二次幂的条件，其数目最终至多占终筛体积的十六分之三。
+L-goldbach-cut-39ad58262804071a1bed84a3	2404	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-ccf7b5ffa2a528df92f758d9 的拆题前提 2/2
+L-goldbach-cut-57342c13ecd6aaf9c43df743	2404	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-bbbaaa64935c388162443f2a 的拆题前提 2/2
+L-goldbach-cut-6aca426eea862a017768cc63	2404	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-06b70cb961b56615eafad36b 的拆题前提 1/2
+L-goldbach-cut-7554d9c4f274f8eb73d63268	2404	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使得对每个大于 1000000 的 x2，结论的其余条件成立。
+L-goldbach-cut-8b4236b134d0713f75a7ed78	2404	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-06b70cb961b56615eafad36b 的拆题前提 2/2
+L-goldbach-cut-de8571b1e02b04bf61ffc074	2404	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使得对每个大于 1000000 的 x2，结论的其余条件成立。
+L-goldbach-cut-3682c2ccd12c2f4d70ac58f2	2403	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	层 q = 2 mod 4 上 10^10 <= x3 <= 10^11 的显式 von Mangoldt 估计。
+L-goldbach-cut-5d561f4a599dcb3d82fec57a	2403	MANUAL	形状不在已知三类内 —— 需要人工判断	在相同净光滑模数端点带上，控制上述长 Möbius 对数卷积的最坏既约类误差总和。
+L-goldbach-cut-7aebf8488cf942446345e284	2403	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	层 q = 2 mod 4 上 10^11 <= x3 <= 10^12 的显式 von Mangoldt 估计。
+L-goldbach-cut-85ed6f8b6e2169f99c82f19b	2403	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	8*10^9 <= x3 <= 10^12 上的显式 BMOR von Mangoldt 下界。
+L-goldbach-cut-b48573e403a8d8d6c16f0db7	2403	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-077956e37329beac7e64ae49 的拆题前提 2/2
+L-goldbach-cut-c37f7a7c14aea28e069c1b9e	2403	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-35d05a47eb26f61a1d223d68 的拆题前提 2/3
+L-goldbach-cut-dd73c60dfae421e085fd7f02	2403	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-35d05a47eb26f61a1d223d68 的拆题前提 1/3
+L-goldbach-cut-f849e9453b5612ed7e12dc8e	2403	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	剩余有限对数段：对 10^12 < x 且 log x ≤ 136，证明 −2.964e-6/log x 与 6.836e-6/log x 的双侧界（Axler
+L-goldbach-cut-0ad539d62a93ecfbfe274a9d	2402	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-26b6cafdb6d41fa76cbd3c17 的拆题前提 2/3
+L-goldbach-cut-0ff9cb93cd6b93dc7d28fd5c	2402	NO	Goldbach/Chen 强度（奇偶性壁垒）	在模 12 余 4 的子层上，模 6 余 4 的 Chen 型表示结论成立。
+L-goldbach-cut-11f3b4bade9cc618f9eb7cd4	2402	MANUAL	形状不在已知三类内 —— 需要人工判断	高次情形：对次数至少为 4 的整系数多项式 P 与任意 ε>0，存在常数 C>0，使得对所有 N≥3 及 A⊆[1,N]，同一碰撞数不超过 C·N^ε·|A|^
+L-goldbach-cut-1e6f865cb896baafce502f88	2402	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-26b6cafdb6d41fa76cbd3c17 的拆题前提 3/3
+L-goldbach-cut-2cc7d5494c890b16a605349e	2402	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-26b6cafdb6d41fa76cbd3c17 的拆题前提 1/3
+L-goldbach-cut-8c8d4336aafe8cf26e14733f	2402	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	大范围：对每个大于 9999999999 的 x1，结论的其余条件成立。
+L-goldbach-cut-a6166c186675a36596379a79	2402	NO	Goldbach/Chen 强度（奇偶性壁垒）	在模 12 不余 4（即余 10）的子层上，同一结论成立。
+L-goldbach-cut-7aeffee92f9427994f6c04dd	2401	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-1a9440c032dad8895d89bc0e 的拆题前提 1/2
+L-goldbach-cut-5669129cf74b24af5bbb03d2	2400	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-e4616dff33c8318f3f093a3a 的拆题前提 2/2
+L-goldbach-cut-6390e23aa5643b1ee0467b9a	2400	NO	Goldbach/Chen 强度（奇偶性壁垒）	在模 12 不余 2（即余 8）的子层上，同一结论成立。
+L-goldbach-cut-8912cb70f23181070c89033d	2400	NO	Goldbach/Chen 强度（奇偶性壁垒）	窗口起点为偶数时，模 6 余 4、不能写成两素数和、也不能写成两个陈素数之和的数的个数有幂节省上界。
+L-goldbach-cut-aee135cd068d53aac7c16a5d	2400	NO	Goldbach/Chen 强度（奇偶性壁垒）	在模 12 余 2 的子层上，模 6 余 2 的 Chen 型表示结论成立。
+L-goldbach-cut-526c9b49614d44d25300ea64	2399	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-7f711c3212f9c97c8f16ab2b 的拆题前提 1/2
+L-goldbach-cut-6d0e85b5f6b7095cf41985dc	2399	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	每个宽度至多一万的网格区间，用左端点的素数幂和验证右端点主项所需的下界。
+L-goldbach-cut-af6b70c951568623abfc80d0	2399	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6603fcbda3ce2c6ade3ec859 的拆题前提 2/2
+L-goldbach-cut-bf99458b63cd7d88a67f5614	2399	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6603fcbda3ce2c6ade3ec859 的拆题前提 1/2
+L-goldbach-cut-c83fcd7a65be97e2bbaf87e7	2399	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	L-goldbach-cut-388db3aa983ee245ed3ff9b0 的拆题前提 2/2
+L-goldbach-cut-d200d70e89927f9eb7a52ab0	2399	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-143692a735bfa610dec5254e 的拆题前提 2/2
+L-goldbach-cut-db224990207d55f40b279c8c	2399	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-7f711c3212f9c97c8f16ab2b 的拆题前提 2/2
+L-goldbach-cut-dc28c3d4c3ae7427b0133676	2399	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	L-goldbach-cut-388db3aa983ee245ed3ff9b0 的拆题前提 1/2
+L-goldbach-cut-3db45b50d0af6990b21a80ef	2398	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-8a73d1c81446287ec44b6c48 的拆题前提 2/2
+L-goldbach-cut-656876ab063be3f18e2749e4	2398	NO	Goldbach/Chen 强度（奇偶性壁垒）	在模 12 余 0 的子层上，模 6 余 0 的 Chen 型表示结论成立。
+L-goldbach-cut-7c6f5c900ef8f3722339db1b	2398	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-9b7f7e6adc47a52cd6384eb9 的拆题前提 2/2
+L-goldbach-cut-ab690ff1ff1e54c783ea6ef8	2398	NO	Goldbach/Chen 强度（奇偶性壁垒）	在模 12 不余 0（即余 6）的子层上，同一结论成立。
+L-goldbach-cut-b2b7b370fea4bb25bdceb4a5	2398	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-a02b1e66c58ae8104e91f54a 的拆题前提 2/2
+L-goldbach-cut-e136ca2f49e6ecaaeabefe9c	2398	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	Bennett–Martin–O'Bryant–Rechnitzer（2018，Illinois J. Math. 62，427–532）定理 1.9 的 ψ 
+L-goldbach-cut-29eef1db5fbd281a0f1a843c	2397	NO	Goldbach/Chen 强度（奇偶性壁垒）	存在阈值，使所有 ≥ 阈值的偶数满足二幂陈型计数不等式。
+L-goldbach-cut-498840293f696e4e9bc7dcd0	2397	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6f90adf3986f360fc2f1a9b0 的拆题前提 4/4
+L-goldbach-cut-55cbc7703cb275ccd2356327	2397	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6f90adf3986f360fc2f1a9b0 的拆题前提 3/4
+L-goldbach-cut-812e3a374e7fafc74e4a1b4c	2397	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6f90adf3986f360fc2f1a9b0 的拆题前提 2/4
+L-goldbach-cut-98cccb4249babf560e5501be	2397	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-e9f6502da9cbd24625d1a6cc 的拆题前提 2/2
+L-goldbach-cut-ea88180b63a7fbae287c1934	2397	MANUAL	形状不在已知三类内 —— 需要人工判断	大窗口 4096 ≤ x6：同一个例外计数界成立。
+L-goldbach-cut-fd4f14ba76c3bb16a1f727af	2397	MANUAL	形状不在已知三类内 —— 需要人工判断	尾段 n > 10^12 上的同一估计。
+L-goldbach-cut-3d23a626e72d6dbbbb5f614f	2396	NO	Goldbach/Chen 强度（奇偶性壁垒）	陈氏约束的新增损失：同一批区块中，n ≡ 4 (mod 6)、是两素数之和、但没有两个陈氏素数之和表示的数至多 H^(1−δ)。这一段承载 p+2 与 q+2 
+L-goldbach-cut-89fc3bfaf3da3060798cf0fa	2396	MANUAL	形状不在已知三类内 —— 需要人工判断	子带平均误差残项：Σ R ≥ Σ main − (99/1000)|B|2^k。
+L-goldbach-cut-0402fef7887046492dbe9c3c	2395	NO	Goldbach/Chen 强度（奇偶性壁垒）	大 x3 区间内的同一不等式
+L-goldbach-cut-25585ce02bc9c835920df467	2395	NO-STMT	no cached statement	
+L-goldbach-cut-dd1a6d81e42ba543b36e7239	2395	MANUAL	形状不在已知三类内 —— 需要人工判断	尾段 n > 10^12 上的同一估计。
+L-goldbach-cut-2761af16f83c234a8d122b94	2394	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-4c0b2a791d8064029ecc35c2 的拆题前提 1/2
+L-goldbach-cut-7c492909635718c9eca0ecc7	2394	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	在整数网格 (10^12, 10^13] 上证明同一条素数倒数和离散下界。
+L-goldbach-cut-ad9b2997ac4b2ecdb26d14c2	2393	NO	Goldbach/Chen 强度（奇偶性壁垒）	窗口长度是 3 的倍数时，模 6 余 4、不能写成两素数和、也不能写成两个陈素数之和的数的个数有幂节省上界。
+L-goldbach-cut-fbfbf3ca427805eb9ff28b06	2393	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-f3b8295147feeadf4ba8e477 的拆题前提 2/2
+L-goldbach-cut-809443f05dd96b1004378037	2392	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-c1964a55e9a8644b37bb18db 的拆题前提 2/2
+L-goldbach-cut-eeb1dc653a3c0d629f81874f	2392	MANUAL	形状不在已知三类内 —— 需要人工判断	小 ε 段 (ε ≤ 1/2) 上，三次多项式例外指标计数界成立。
+L-goldbach-cut-264b3049e8c18745630a0681	2390	MANUAL	形状不在已知三类内 —— 需要人工判断	小 ε 段 (ε ≤ 3/16) 上，三次多项式例外指标计数界成立。
+L-goldbach-cut-a53df537372e8abced6092f9	2390	MANUAL	形状不在已知三类内 —— 需要人工判断	大 ε 段 (3/16 < ε ≤ 3/8) 上，同一计数界成立。
+L-goldbach-cut-cebaf4acdd26dde741506bf6	2390	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-110f8ec1eedb468a4b32f7d1 的拆题前提 2/2
+L-goldbach-cut-da2e53820ebfaafc742ebdcf	2390	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾部版本：要求大于 10000000 的偶数 x2 满足中央素数表示。
+L-goldbach-cut-fd92dcf55e7917f02fc3c05a	2390	MANUAL	形状不在已知三类内 —— 需要人工判断	深次弧实部估计，右侧余因子超过 n^(7/12)，右侧除数至多 n^(5/12)。
+L-goldbach-cut-228a41dc12bdea27707c9d9c	2389	MANUAL	形状不在已知三类内 —— 需要人工判断	下侧误差界 -B ≤ E。
+L-goldbach-cut-5d7f06e0f956869b5150d5cd	2389	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-c57899ac2ab86a58ab57cac9 的拆题前提 2/2
+L-goldbach-cut-8e0fdfc2b70180e9ab70f870	2389	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-40c3028e42775952983f6668 的拆题前提 2/2
+L-goldbach-cut-b36b10faaacd3eb712512f75	2389	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	下侧误差界 -B ≤ E。
+L-goldbach-cut-c2a4c92ac58d68c589c4564c	2389	NO	Goldbach/Chen 强度（奇偶性壁垒）	小指数区间：0 < x1 ≤ 1 时的同一例外界。
+L-goldbach-cut-c6498fe956c98a261585a195	2389	MANUAL	形状不在已知三类内 —— 需要人工判断	上侧误差界 E ≤ B。
+L-goldbach-cut-38b794215f0a23525ceabcc8	2388	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-ab690ff1ff1e54c783ea6ef8 的拆题前提 2/2
+L-goldbach-cut-5e5a1b94db8b4cb035c467fd	2388	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-ab690ff1ff1e54c783ea6ef8 的拆题前提 1/2
+L-goldbach-cut-6e65d420c1e68e9dd463fe4e	2388	NO	Goldbach/Chen 强度（奇偶性壁垒）	三个不同素因子：对充分大的偶数 N，候选集中补数为三个不同素数之积者至多占候选集的 19/100（预期约 0.146）。
+L-goldbach-cut-ac0ba378244c29a0bbc6c229	2388	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾部：在 x5 至少为 3 时，模 6 余 4 的计数满足指数为 1 减 x3 的幂次上界。
+L-goldbach-cut-11eb996a7363206a0588d938	2387	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-110f8ec1eedb468a4b32f7d1 的拆题前提 1/2
+L-goldbach-cut-1b6c6edffd3d1aba902fcbe7	2387	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-beca9d61c71201cec1ceeb1b 的拆题前提 2/2
+L-goldbach-cut-836feedce41ddf6ddbb7b5a3	2387	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-ecd0e82ef6beb6b92495281b 的拆题前提 2/2
+L-goldbach-cut-950a36cf6c58938f5b4fa141	2387	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾段 U > 10^6 上的同一预算。
+L-goldbach-cut-3bdf25a10eed5a7d0644045d	2386	NO	Goldbach/Chen 强度（奇偶性壁垒）	对超过立方根阈值的两个素数之积（含平方），按既约剩余类估计对数权相对互素均值的总偏差。
+L-goldbach-cut-5ce05f31975318305a6ac258	2386	NO	Goldbach/Chen 强度（奇偶性壁垒）	低段：对充分大的偶数 N，候选集中补数恰有两个素因子且最小素因子 q 满足 q³ > N、q⁸ < N³ 者，至多占候选集的 13/100（预期约 0.065，
+L-goldbach-cut-7c5686ed315ecc9eea9db24c	2386	NO	Goldbach/Chen 强度（奇偶性壁垒）	高段：对充分大的偶数 N，候选集中补数恰有两个素因子且最小素因子 q 满足 q⁸ ≥ N³ 者，至多占候选集的 26/100（预期约 0.182，真正的难点在此
+L-goldbach-cut-ccea707372c4f352f6999a61	2386	NO	Goldbach/Chen 强度（奇偶性壁垒）	阈值以上同一估计
+L-goldbach-cut-d7eb5af2774e7c70e921128c	2386	NO	Goldbach/Chen 强度（奇偶性壁垒）	保留筛素数本身，将立方根筛余数的对数权分布与素数主项加上剩余半素数的既约类均值作比较，控制总误差。
+L-goldbach-cut-870e5821bb35cbea2278e8b5	2385	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：对每个大于 0 的 x1，结论的其余条件成立。
+L-goldbach-cut-a96bf03589407fc456fbf9a4	2385	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-bfd05d31f16b427f2832968b 的拆题前提 2/2
+L-goldbach-cut-0e3188b4178e3ab5f5cb9b9e	2384	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾部版本：要求大于 100000000 的偶数 x2。
+L-goldbach-cut-6b414565f7ec583a3569bbb8	2384	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-b0bff4117ca08b95a747eab6 的拆题前提 1/2
+L-goldbach-cut-acbbbe62afaf5ca6db7aef25	2384	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-b0bff4117ca08b95a747eab6 的拆题前提 2/2
+L-goldbach-cut-b9d2e78493adbb53a4b306f2	2384	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	中段：x 在 10^12 到 10^15 之间时的素数倒数和上界。
+L-goldbach-cut-ed01bc2110840266d34f0ce9	2384	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	大范围：对每个大于 99999999999999 的 x1，结论的其余条件成立。
+L-goldbach-cut-26840b973b7c51913003379e	2383	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	在 5·10¹¹ ≤ x3 ≤ 10¹² 的上半段上，误差不超过 4√x3 + log x3。
+L-goldbach-cut-57ce53e7f8878f48153b468b	2383	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-4094335db2babeed7cd0ca1e 的拆题前提 2/2
+L-goldbach-cut-9b9154c5f9898ffb2a0bcc2e	2383	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	在 8·10⁹ ≤ x3 ≤ 5·10¹¹ 的下半段上，误差不超过 4√x3 + log x3。
+L-goldbach-cut-033885e5cd421be191213ec7	2382	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-598fb96fc5c6a885fcb810bb 的拆题前提 2/2
+L-goldbach-cut-131f3e381f0f0411ab9feb56	2382	NO	Goldbach/Chen 强度（奇偶性壁垒）	陈氏与共享条件的新增损失：同一范围内，有这样的普通表示、但没有 p + q 使 p、q、q+6 都是陈氏素数的 n 至多 C·X^(1−δ)。这一段承载陈氏条件
+L-goldbach-cut-3646dad1a91d4eaf8cc07379	2382	NO	Goldbach/Chen 强度（奇偶性壁垒）	大段 x2 超过一百万，同一比例上界成立。
+L-goldbach-cut-8030a3c624ef513b4b697704	2382	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	大范围：前置条件不变，对每个大于 100000000000 的 x3，结论的其余条件成立。
+L-goldbach-cut-a3d1b750d0a2b54a4809da15	2382	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-598fb96fc5c6a885fcb810bb 的拆题前提 1/2
+L-goldbach-cut-caaa17091399b8c2155e669a	2382	NO	Goldbach/Chen 强度（奇偶性壁垒）	深次弧系数在 n 处的单侧线性下界：对每个 ε>0，充分大偶数 n 满足 c_n ≥ −ε·n。
+L-goldbach-cut-e7e84ceef9977803512759b4	2382	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾部版本：要求大于 100000000 的偶数 x2 满足中央素数表示。
+L-goldbach-cut-e82add5d162f6b1361c1aa9d	2382	MANUAL	形状不在已知三类内 —— 需要人工判断	x8 >= 10^14 段上的同阶估计。
+L-goldbach-cut-a278927a04a0f894ec41393e	2381	MANUAL	形状不在已知三类内 —— 需要人工判断	在原题的支撑和两项和条件下，控制所有跨侧多项式值之差的绝对值都大于 M 的 ε/4 次幂的碰撞数。
+L-goldbach-cut-efffdf1e2a405c12cc38a31b	2381	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	大范围：前置条件不变，对每个大于 10000000000 的 x3，结论的其余条件成立。
+L-goldbach-cut-f018922cb96b55bc467ee2de	2381	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	大范围：前置条件不变，对每个大于 10000000000 的 x3，结论的其余条件成立。
+L-goldbach-cut-4b747af91cdb3631d7271685	2380	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾部 x2 > 10^6 上存在局部阈值使结论成立。
+L-goldbach-cut-a489855d91035d7ec4069293	2380	MANUAL	形状不在已知三类内 —— 需要人工判断	只对指数参数 x4 不超过 1 的情形证明同样的积分上界。
+L-goldbach-cut-ebd65971772cd0960bdbc27c	2380	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	大范围：前置条件不变，对每个大于 10000000000 的 x3，结论的其余条件成立。
+L-goldbach-cut-64287feb30ec46d7666da762	2379	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	低段 10^10 ≤ x3 ≤ 10^11 上奇模数的 von Mangoldt 进展误差界。
+L-goldbach-cut-64cebb2d287231209660deaf	2379	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	高段 10^11 < x3 ≤ 10^12 上的同一误差界。
+L-goldbach-cut-65131a75511afaff3d2a2e32	2379	NO	Goldbach/Chen 强度（奇偶性壁垒）	将满足互素条件的间距六素数对数乘以对数三次方再除以 n+1，证明供应量低于一的偶数目标具有任意对数幂节省。
+L-goldbach-cut-a74ae05126f2c733fedadf52	2379	NO	Goldbach/Chen 强度（奇偶性壁垒）	比较归一化素数对供应量与按对数五次方归一化的三素数表示数，证明正亏损的平方和具有任意对数幂节省。
+L-goldbach-cut-2ed018b22ab96f5d2ce2195c	2378	NO	Goldbach/Chen 强度（奇偶性壁垒）	在 d 的八次方大于 N 的中间余因子区，同一误差和有任意对数幂节省。
+L-goldbach-cut-4932edd908fc888293d70d53	2378	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-e4616dff33c8318f3f093a3a 的拆题前提 2/2
+L-goldbach-cut-5ba8e7d4411b8feadbab7ff0	2378	NO	Goldbach/Chen 强度（奇偶性壁垒）	在 d 的八次方不超过 N 的偏斜因子区，最坏既约类误差和有任意对数幂节省。
+L-goldbach-cut-62740379397a41f2b0458125	2378	MANUAL	形状不在已知三类内 —— 需要人工判断	只对不能被 4 整除的偶数长度 x7 证明同样的积分上界。
+L-goldbach-cut-e1e26934d71636798b10a5c5	2378	MANUAL	形状不在已知三类内 —— 需要人工判断	只对能被 4 整除的偶数长度 x7 证明同样的积分上界。
+L-goldbach-cut-f5b7b74ab23ac88cd6fb4ad7	2378	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-e4616dff33c8318f3f093a3a 的拆题前提 1/2
+L-goldbach-cut-2db5449c8e0e07916013943a	2377	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-6cdb76c0b24e169b265a3cb3 的拆题前提 2/2
+L-goldbach-cut-c4b890f21e270377cc5fb15f	2377	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-6cdb76c0b24e169b265a3cb3 的拆题前提 1/2
+L-goldbach-cut-fec46a84da50b4df25c73f6e	2377	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-d5e96a1b5ac604ae8a6b79c4 的拆题前提 1/2
+L-goldbach-cut-4b64f4c8ac255a510aef47f3	2376	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-598fb96fc5c6a885fcb810bb 的拆题前提 2/2
+L-goldbach-cut-6ea36e95c9fb53fc7fef00a4	2376	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-598fb96fc5c6a885fcb810bb 的拆题前提 1/2
+L-goldbach-cut-088292b427ce8e51201cb625	2375	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-25227af4b08d825909a14616 的拆题前提 2/2
+L-goldbach-cut-0e384f3bbcfa8e778558293f	2375	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-0e3188b4178e3ab5f5cb9b9e 的拆题前提 2/2
+L-goldbach-cut-16ec3bc8cc0ddc2407f91184	2375	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	高段 10^11 < x3 ≤ 10^12 上的同一误差界。
+L-goldbach-cut-195bcaa1f54089794efa3a70	2375	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-25227af4b08d825909a14616 的拆题前提 1/2
+L-goldbach-cut-7dee3ef443c6e4b9035e78b3	2375	NO	Goldbach/Chen 强度（奇偶性壁垒）	当 3 不整除 x 时，对充分大的 x，2·x^6 是两个素数之和（此时目标模 3 余 2，无 3 进增益）。
+L-goldbach-cut-8a134f5e610b68feac708f69	2375	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	低段 10^10 ≤ x3 ≤ 10^11 上偶模数的 von Mangoldt 进展误差界。
+L-goldbach-cut-f71f8c3d84b8363f6f2a7975	2375	NO	Goldbach/Chen 强度（奇偶性壁垒）	当 3 整除 x 时，对充分大的 x，2·x^6 是两个素数之和（此时 3 整除目标，奇异级数含额外的 3 进因子）。
+L-goldbach-cut-1bd504c9e61251cadfe5a96f	2374	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-15aca350dd6927857b709c4b 的拆题前提 2/2
+L-goldbach-cut-287bc1e5990c9ff96f88101b	2374	NO	Goldbach/Chen 强度（奇偶性壁垒）	次弧单侧下界：对每个 e > 0 存在阈值 K，使对所有 k ≥ K 与 n = 2^k，上述被积函数在主弧并集补集上的积分实部至少为 -e·n。
+L-goldbach-cut-8312a8834eb25c44982d9e9f	2374	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-15aca350dd6927857b709c4b 的拆题前提 1/2
+L-goldbach-cut-df2542b4f39010386d955d3b	2374	NO	Goldbach/Chen 强度（奇偶性壁垒）	冻结的短窗例外集上界，附加 0 ≤ x7 的冗余条件。
+L-goldbach-cut-22b288d4e25fffdd500be451	2370	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-c69e8f22cbf34272f806eb5d 的拆题前提 2/2
+L-goldbach-cut-2849aa4dee3ad31925618bd9	2370	MANUAL	形状不在已知三类内 —— 需要人工判断	算术内容：在该段上 r(n) 至少为莫比乌斯模型减 3n/20（定量哥德巴赫下界，不再含积分）。
+L-goldbach-cut-4f6ba66e12e793b333a57ff2	2370	NO	Goldbach/Chen 强度（奇偶性壁垒）	同一下界，附加 0 ≤ x4 的冗余条件。
+L-goldbach-cut-71df45848647d9192117ae93	2370	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-e4c40d6a3d36cc6570746e82 的拆题前提 1/2
+L-goldbach-cut-825b27be4b7289aa20ded7b7	2370	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-e4c40d6a3d36cc6570746e82 的拆题前提 2/2
+L-goldbach-cut-a50ccc9ce378567b79c577f6	2370	NO	Goldbach/Chen 强度（奇偶性壁垒）	只对 210 倍位移估计高段真实素数对，用恒定密度 35/8 中心化，保留原掩膜与系数 2，对充分大的偶数控制在 n/442368。
+L-goldbach-cut-f75e3abab42a3088dd3b7aa6	2363	NO	Goldbach/Chen 强度（奇偶性壁垒）	两边都是两个不同素因子乘积的主力情形，已剥离平方对角项；这正是二维上界筛要处理的主体，预算为 (157/2000) * V(n)。
+L-goldbach-cut-046def37b33e6508da8b7c2f	2362	NO	Goldbach/Chen 强度（奇偶性壁垒）	分子在后半的情形：2a(p) > p 的分母上的同一计数界。由共轭对称 |S(a/p)| = |S((p−a)/p)|，这一段可以化归到前半的情形。
+L-goldbach-cut-c9364cf718bd04ead568ad0d	2362	NO	Goldbach/Chen 强度（奇偶性壁垒）	分子在前半的情形：对每个素分母 p 选定的分子满足 2a(p) ≤ p 时，振幅 |S(a(p)/p)| 超过 N^(3/4) 的分母个数最终至多 N^(19/
+L-goldbach-cut-c97f1751a96f29f0095571aa	2362	NO	Goldbach/Chen 强度（奇偶性壁垒）	把两个平移素数条件放宽为素数幂。在容许目标上，系数至多为 X 的三分之二次幂的例外数具有幂节省。
+L-goldbach-cut-17181e8c8b04678882b5a046	2361	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-e6de7e2f803420070f9c86a2 的拆题前提 2/2
+L-goldbach-cut-69bc74a4e5072d5d31c18812	2361	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-e6de7e2f803420070f9c86a2 的拆题前提 1/2
+L-goldbach-cut-e83f5cae9b143143d5096382	2361	NO	Goldbach/Chen 强度（奇偶性壁垒）	在二进区间 [X, 2X] 内模 6 余 4 的目标中，短端陈素数配对数少于 X^(31/48) 的例外个数具有幂次节省。
+L-goldbach-cut-ecd6db38bd2c328def69ada6	2361	MANUAL	形状不在已知三类内 —— 需要人工判断	对截断奇异级数的定量哥德巴赫下界：D* 上对数加权素数对个数至少为 n·T(n) − 3n/20。
+L-goldbach-cut-0c1e7654fb0f02318c37df62	2360	NO	Goldbach/Chen 强度（奇偶性壁垒）	分子在前半的情形：对每个素分母 p 选定的分子满足 2a(p) ≤ p 时，振幅 |S(a(p)/p)| 落在 (N^(17/24), N^(3/4)] 的分母
+L-goldbach-cut-18aa7d21e1283178e76f1209	2360	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	参数在十的十八到十九次方之间时同一边界成立。
+L-goldbach-cut-1d49ccaa7cef9ae610bed975	2360	NO	Goldbach/Chen 强度（奇偶性壁垒）	只对偶数截断长度 x7 证明同样的计数上界。
+L-goldbach-cut-8b8d13cc21972c8e848bf860	2360	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	参数不超过十的十八次方时，psi 的显式上界成立。
+L-goldbach-cut-a524a6ca93e2b7922b3ecc4f	2360	MANUAL	形状不在已知三类内 —— 需要人工判断	保留原题的远值条件、等和条件及二项和与平方和限制，估计两组四元组合计至少有七个不同输入的数量。
+L-goldbach-cut-d8228d266a2eb4116fbd2816	2360	NO	Goldbach/Chen 强度（奇偶性壁垒）	只对奇数截断长度 x7 证明同样的计数上界。
+L-goldbach-cut-07e285bf8aaf5dfcc1775d8b	2359	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-25227af4b08d825909a14616 的拆题前提 1/2
+L-goldbach-cut-6d87ee809bbf383799992c4c	2359	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	大剩余类情形，即 x1 ≤ 2 * x2 时的偏差估计。
+L-goldbach-cut-8f9df0999f9efb43c5202775	2359	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	小剩余类情形，即 2 * x2 < x1 时的偏差估计。
+L-goldbach-cut-a92fd3e49bce06893a30b652	2359	NO	Goldbach/Chen 强度（奇偶性壁垒）	长位移中段：对充分大的偶数 n，位移 h 满足 (L n)^2 < h 且 h 至多 n 除以 2 的那一部分带符号超额至多为 n 除以 2304。
+L-goldbach-cut-b0825e6604efcdfa590e1f2c	2359	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	参数在十的十二到十五次方之间时同样成立。
+L-goldbach-cut-705d8d8d633b0155e47f2392	2358	NO	Goldbach/Chen 强度（奇偶性壁垒）	亚 BHP 短窗区（X ≤ H^2 且 H^5 < X^3）：当 √X ≤ H < X^(3/5) 时，上述唯一表示奇数个数至少为 c₂·H。
+L-goldbach-cut-6f432d963e23dbb22037e045	2357	NO	Goldbach/Chen 强度（奇偶性壁垒）	右半段 (3n/2, 2n]：同样的移位至少有 (2/ε²)·n^(3/4) 个。两段相加给出原题的 (4/ε²)·n^(3/4)。
+L-goldbach-cut-d84a87647b55cae6910eeb5c	2357	NO	Goldbach/Chen 强度（奇偶性壁垒）	左半段 [n, 3n/2]：移位积分实部不超过对角项加 εn/2 的 m 至少有 (2/ε²)·n^(3/4) 个。门槛 n^(3/4) 远小于半段长度 n/2
+L-goldbach-cut-b656578360c3af5698cc2882	2356	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数移位 h：Selberg 上界筛法给出的同一 (283/50+ε)·C₀·N·∏(p−1)/(p−2)/log²N 上界。这一段承载全部筛法内容。
+L-goldbach-cut-ebd0f6654e60d89da6c6c0f7	2356	NO	Goldbach/Chen 强度（奇偶性壁垒）	将剩余除数和按短余因子重排后，在选定素分母上证明平方均值上界。
+L-goldbach-cut-3ccf213b48af2878637b3690	2354	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-4f6ba66e12e793b333a57ff2 的拆题前提 2/2
+L-goldbach-cut-67c7296f464e20bb44328237	2354	MANUAL	形状不在已知三类内 —— 需要人工判断	上段 x3 超过五乘十的十八次方时成立。
+L-goldbach-cut-70ad4bb0ba5d935d28a8b871	2354	MANUAL	形状不在已知三类内 —— 需要人工判断	只对实指数 x3 不超过二分之一的范围给出同样的三元组碰撞计数上界。
+L-goldbach-cut-b6ed78cf0d0837d46685ebb8	2354	MANUAL	形状不在已知三类内 —— 需要人工判断	下段 x3 不超过五乘十的十八次方时成立。
+L-goldbach-cut-18c43de3a43ddabe65fec5bf	2352	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-251be5ceaa70e6f8cfd7b3e9 的拆题前提 2/2
+L-goldbach-cut-2afa0b9382d6c1a4e913e9ed	2352	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-faa55fdfe2bfc4277c4b1e15 的拆题前提 2/2
+L-goldbach-cut-2e2260f6709829cb3b5b3845	2352	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-faa55fdfe2bfc4277c4b1e15 的拆题前提 1/2
+L-goldbach-cut-ac3803fca1360dcf53a233b7	2352	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-251be5ceaa70e6f8cfd7b3e9 的拆题前提 1/2
+L-goldbach-cut-8b8c56601b131e24163a31e2	2349	MANUAL	形状不在已知三类内 —— 需要人工判断	只对偶数截断长度 x7 给出同样的三元组碰撞计数上界。
+L-goldbach-cut-aad0385d46d5e4a005187b43	2349	MANUAL	形状不在已知三类内 —— 需要人工判断	只对奇数截断长度 x7 给出同样的三元组碰撞计数上界。
+L-goldbach-cut-3b988bfb9a3e2806b0548bb9	2346	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	小范围：前置条件不变，对每个不超过 100000000000 的 x3，结论的其余条件成立。
+L-goldbach-cut-9c9f2f882b71191f050e3723	2346	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	大范围：前置条件不变，对每个大于 100000000000 的 x3，结论的其余条件成立。
+L-goldbach-cut-cddf24893d4dc3224bc9439d	2346	NO	Goldbach/Chen 强度（奇偶性壁垒）	第三个目标 n+2 上的加权卷积有正下界：对充分大的偶 n（6 的倍数），该卷积不小于 2。
+L-goldbach-cut-e3f859c19b669307387ec710	2346	NO	Goldbach/Chen 强度（奇偶性壁垒）	保留原来的互素分子选择，只统计所选分子出现大峰且大峰分子总数小于 N^(11/60) 的带内素分母。
+L-goldbach-cut-182dea50451efc4af4105fb9	2345	MANUAL	形状不在已知三类内 —— 需要人工判断	大范围：在原有三个假设之外再加 10^19 ≤ x1 时结论成立。
+L-goldbach-cut-23d037356f86b452f28e2e42	2345	NO	Goldbach/Chen 强度（奇偶性壁垒）	奇数 k 时的二进带质量下界
+L-goldbach-cut-3668d24b82fecb1e82c39cd4	2345	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数 k 时的二进带质量下界
+L-goldbach-cut-4858e8e683e067f3f4144ae4	2345	MANUAL	形状不在已知三类内 —— 需要人工判断	小范围：在原有三个假设之外再加 x1 ≤ 10^19，即 4·10^18 < x1 ≤ 10^19 且 30 | x1 时结论成立。
+L-goldbach-cut-4decb32526afb890692d383d	2345	NO	Goldbach/Chen 强度（奇偶性壁垒）	远对的全圆系数与其宽弧系数之差，最终在每个充分大偶数 n 上具有任意小的线性范数预算。
+L-goldbach-cut-9d71819fe7ab5e3668be5390	2345	CLOSABLE	Büthe Thm 2 的 θ 合取项 —— Lib.Numerics.theta_bounds_buthe	Büthe（2018，Math. Comp. 87，1991–2009）定理 2 的 (1.6)(1.7)，取 x ≥ 1427（原文 (1.6) 印作 142
+L-goldbach-cut-ddcd994327b2928ec65b3f50	2345	MANUAL	形状不在已知三类内 —— 需要人工判断	Broadbent–Kadiri–Lumley–Ng–Wilk（2021，Math. Comp. 90，2281–2315）附录 B.1 表 8 的 b = 4
+L-goldbach-cut-eaa7c6f7a3663216933e4981	2345	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-4f6ba66e12e793b333a57ff2 的拆题前提 2/2
+L-goldbach-cut-f3e7a3e20629caa423d38d8f	2345	NO	Goldbach/Chen 强度（奇偶性壁垒）	在与平方根尺度对齐的单个区块上，存在正下界主模型使得双陈素数表示数与模型的方差和呈现幂次节省。
+L-goldbach-cut-08dc0ebd61425ffb63ee7960	2344	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	合数奇模数 9、15、21 等使用其欧拉函数分解结构得到同一误差界。
+L-goldbach-cut-3f0c4d11ef4890f18736b639	2344	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-2b1d8a3e77ce6f8193c23095 的拆题前提 2/2
+L-goldbach-cut-47bbf76622f83f5a77fce608	2344	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-25fdf1cc2597522008bace5c 的拆题前提 2/2
+L-goldbach-cut-915d5090d7d69c2dcd4ddd88	2344	NO	Goldbach/Chen 强度（奇偶性壁垒）	只对不超过一的容差 x7 给出同样的渐近密度结论。
+L-goldbach-cut-a31d1c027f364c492c7a3a4d	2344	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	素模数 3、5、7 等使用整约剩余系的显式分式估计得到该段的 von Mangoldt 进度误差界。
+L-goldbach-cut-c45444cc2cec5e1d614158c0	2344	NO	Goldbach/Chen 强度（奇偶性壁垒）	中段位移只保留偶数项，原带符号超额对充分大偶数 n 至多为 n/4608。
+L-goldbach-cut-10b256d6380f10199ff91240	2343	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数上界 x2 再按模 4 细分：x2 是 4 的倍数时，2*x2^6 的哥德巴赫表示个数为正。
+L-goldbach-cut-11aa66b58ba95cc4cba5d9fa	2343	NO	Goldbach/Chen 强度（奇偶性壁垒）	对每个带内素分母 q，在 q 不整除 m 时保留长除数 d≥q 且余因子 k=m/d 满足 N<k⁴ 的项。对这一双线性区间证明相同的截断四阶矩估计。
+L-goldbach-cut-192406f4b7bab180ea134527	2343	MANUAL	形状不在已知三类内 —— 需要人工判断	存在正常数 a 与阈值 K，使对一切 k ≥ K 的二幂目标 N = 2^k，中央窗冯·曼戈尔特指数和平方与 e(-N t) 在 [0, 1] 上积分的实部至少
+L-goldbach-cut-463d7d3640b3118f7baab926	2343	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数上界 x2 不是 4 的倍数（除以 4 余 2）时的同一结论。
+L-goldbach-cut-4852f9188fd05dfe6564b445	2343	CLOSABLE	θ 的界（如 0 ≤ x−θ 或 x−θ ≤ 2√x）—— 由 Lib.Numerics.psi_error_bound_094 推导	Büthe 有限区间切比雪夫下界（Math. Comp. 87, 2018, 定理 2）：在 10^12 ≤ t ≤ 10^19 上 0 ≤ t - θ(t) 
+L-goldbach-cut-e6419b0a691b795aeef7f029	2343	NO	Goldbach/Chen 强度（奇偶性壁垒）	对每个带内素分母 q，仅在 q 不整除 m 时保留长除数 d≥q 且余因子 k=m/d 满足 k⁴≤N 的项。在各选定既约分子上，证明这些和的截断四阶矩至多为 
+L-goldbach-cut-000622f7d10923c60eb4ad6a	2342	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数 x3 上，按窗口长度 x4 的奇偶拆分：x4 为偶数时，区间 Ico x3 (x3+x4) 内满足条件的奇数个数不少于 13*x4/100。
+L-goldbach-cut-05bda1690eb46f6f4c39f615	2342	NO	Goldbach/Chen 强度（奇偶性壁垒）	下半窗（2p ≤ x2）的素数对计数至少是冻结下界的一半。
+L-goldbach-cut-08063777887f268f334f94c7	2342	NO	Goldbach/Chen 强度（奇偶性壁垒）	窗口长度 x4 为奇数时的同一结论。
+L-goldbach-cut-15537a159dbc26b618021fcd	2342	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	数值段 10¹² < x ≤ 10¹⁹：在 Büthe 已核验 |ψ(x) − x| < 0.94√x 的范围内，用分部求和把这个误差界转成 Mertens 素
+L-goldbach-cut-49fd89d1bab7eb48c2ff1ddb	2342	NO	Goldbach/Chen 强度（奇偶性壁垒）	上半窗（2p > x2）的素数对计数至少是冻结下界的一半。
+L-goldbach-cut-5187a2cd884a89005d4e0a19	2340	NO	Goldbach/Chen 强度（奇偶性壁垒）	在给定的次幂窗口内选取位数 L。对所有间隔为三十二的区块，十五个连续偶数候选都没有二素数表示的坏中心能够被少于 L 选三项的集合覆盖。
+L-goldbach-cut-318070940db26a1fa1bb5d48	2339	NO	Goldbach/Chen 强度（奇偶性壁垒）	保留原题的方向、截顶和分离，只计互素配对并证明其占比至多为 79/1000。
+L-goldbach-cut-3537015d38d362618b8d74fe	2339	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	小剩余类情形，即 x2 + x2 < x1 时的偏差估计
+L-goldbach-cut-5f14d658274c7588198982f5	2339	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-644146d13e2a49153dafa48d 的拆题前提 2/2
+L-goldbach-cut-603c9974b7ca5f6d53dae6f0	2339	NO	Goldbach/Chen 强度（奇偶性壁垒）	平方自由的筛后合数互补项，最终至多有 (21/20)n/log² n 个。
+L-goldbach-cut-80a670279a79c97fd257ca60	2339	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-644146d13e2a49153dafa48d 的拆题前提 1/2
+L-goldbach-cut-cd1f9bf54c9d1b43dfffad84	2339	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	大剩余类情形，即 x1 ≤ x2 + x2 时的偏差估计
+L-goldbach-cut-2f067999ceec29261d376f77	2338	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：对每个大于 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-3b234a66e4e0b06a599d42b7	2338	NO	Goldbach/Chen 强度（奇偶性壁垒）	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-7b34a9c2b20ae674da6b29ba	2338	NO	Goldbach/Chen 强度（奇偶性壁垒）	对每个素分母独立选定既约分子，证明带相位的非对角项实部之和至多 N^(23/12+ε)。
+L-goldbach-cut-9e665313f511e04926555456	2338	NO	Goldbach/Chen 强度（奇偶性壁垒）	只对是 4 的倍数但不是 3 的倍数的 x10 给出同样的渐近密度结论。
+L-goldbach-cut-b5fc5f9eba67ab550bcee284	2338	MANUAL	形状不在已知三类内 —— 需要人工判断	大素因子模数带上的单模、单既约类误差界：每个模数、每个既约类都被同一个显式权函数 X/(phi(q) log^(e+2) X) 控制。
+L-goldbach-cut-bd2e94f11d0697b557c71513	2338	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-f8cbe73a92e051eca60afd81 的拆题前提 1/2
+L-goldbach-cut-cc0907e33538780537f0e07f	2338	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-1a4f0528ab7da705f3aa3906 的拆题前提 1/2
+L-goldbach-cut-e8a8cefcbe533cb6484f1603	2338	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-edffa4fb599639603b779242 的拆题前提 1/2
+L-goldbach-cut-f4519b86b2d5b3e5c8bfcc8e	2338	NO	Goldbach/Chen 强度（奇偶性壁垒）	只对既是 4 的倍数又是 3 的倍数的 x10 给出同样的渐近密度结论。
+L-goldbach-cut-83b992944ebbed4c398ca8a4	2337	NO	Goldbach/Chen 强度（奇偶性壁垒）	有内容的层级 2^j ≤ n：深次弧上振幅平方落在 (2^j·T, 2^(j+1)·T] 的部分（T = n(1+log n)⁴），其加权测度至多 n/(10⁵
+L-goldbach-cut-0101d5ad04bd8322d98f0dff	2336	NO	Goldbach/Chen 强度（奇偶性壁垒）	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-5dd98d79fcdff2058340bbe5	2336	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：对每个大于 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-c4073170396c29328645847d	2336	MANUAL	形状不在已知三类内 —— 需要人工判断	光滑模数带（素因子均不超过 X^(3/10)）上的单模、单既约类误差界，显式权函数 X/(phi(q) log^(e+2) X)。
+L-goldbach-cut-320dba64af591edcec532b12	2335	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-2849aa4dee3ad31925618bd9 的拆题前提 1/2
+L-goldbach-cut-37154c01ac66e71f8ae91ef2	2335	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-a7139871ace81aa46d790b67 的拆题前提 2/2
+L-goldbach-cut-5ce7d6e8dca20bc66a267462	2335	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-a7139871ace81aa46d790b67 的拆题前提 1/2
+L-goldbach-cut-794e4a9595fd69edb85f6b7c	2335	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-2849aa4dee3ad31925618bd9 的拆题前提 2/2
+L-goldbach-cut-b35c60d4581b1b2f19b76965	2335	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-586f88a31fda3e961e000440 的拆题前提 1/2
+L-goldbach-cut-b81c1768ce64bdae582e2fdf	2335	MANUAL	形状不在已知三类内 —— 需要人工判断	单位区间右半段 (1/2,1] 上的同一上界。
+L-goldbach-cut-dfa5d522e7a1a43fbe31bbf3	2335	MANUAL	形状不在已知三类内 —— 需要人工判断	单位区间左半段 (0,1/2] 上的八阶矩上界，形如 C·M^ε·|A|⁵。
+L-goldbach-cut-028bf601a8ed30c702724f49	2334	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	模数恰含一个因子 2 时，约化剩余系等同于模 m 的约化剩余系，用无四阶特征的显式估计。
+L-goldbach-cut-24a87d87cfb93f86aaa3a3c5	2334	MANUAL	形状不在已知三类内 —— 需要人工判断	大范围：对每个大于 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-35a4a878beffaa0ef8c33956	2334	MANUAL	形状不在已知三类内 —— 需要人工判断	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-36faa11ad302801cdcc9b0c9	2334	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-faa55fdfe2bfc4277c4b1e15 的拆题前提 2/2
+L-goldbach-cut-a27ac046d59fdce26986bd25	2334	NO	AP-ψ 要 4√x 型界 = GRH 强度；无条件只有 O(x/log x)，差约 5 个数量级	模数被 4 整除时出现四阶特征，需要单独的显式估计处理这些额外类。
+L-goldbach-cut-497ca8c8b8c97af57983f084	2333	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-13b3d3b4b95ca79b453fa5b1 的拆题前提 2/2
+L-goldbach-cut-53b64e0bcdd99f854c5a6f6e	2333	MANUAL	形状不在已知三类内 —— 需要人工判断	对充分大的 k ≥ 12，将纯素数权替换为冯·曼戈尔特权后，区间 [n/2, n/2 + n/8) 上的哥德巴赫和减去块均值乘积之和满足下界 -15 n / 1
+L-goldbach-cut-56aa331fe914ad8386a38faa	2333	MANUAL	形状不在已知三类内 —— 需要人工判断	交叉积分的实部至少为任意给定正数与靶点一半的负乘积。
+L-goldbach-cut-5b923299da8408ed9d9fffe7	2333	MANUAL	形状不在已知三类内 —— 需要人工判断	交叉积分的实部至多为任意给定正数与靶点一半的乘积。
+L-goldbach-cut-8a67811860395774cf021c18	2333	MANUAL	形状不在已知三类内 —— 需要人工判断	大范围：对每个大于 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-bfa6109dad5ed963cec5146f	2333	NO	Goldbach/Chen 强度（奇偶性壁垒）	起点为零的短窗内，双陈型表示计数满足 c * (欧拉局部因子) * b / log^2 n 的下界。
+L-goldbach-cut-f712104bc5855598aa3a9e09	2333	MANUAL	形状不在已知三类内 —— 需要人工判断	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-1b7711c387ddeae27ed90d18	2332	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-51398934dcf76242850edc32 的拆题前提 1/2
+L-goldbach-cut-4cd80d5d861f6a465e889b89	2332	NO	Goldbach/Chen 强度（奇偶性壁垒）	处理指数不超过二分之一的较困难情形。
+L-goldbach-cut-5c2f520d68e2f6560d3297dd	2332	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-fa5dd8a08e5aaf2b8a7d80f2 的拆题前提 1/2
+L-goldbach-cut-a4d516a3a6c7ef90a2f3b5b7	2332	NO	Goldbach/Chen 强度（奇偶性壁垒）	解析输入：对充分大的 x2，二倍六次幂上的对数加权素对和为正。
+L-goldbach-cut-b86b547d91b79eb5f23ad6db	2332	MANUAL	形状不在已知三类内 —— 需要人工判断	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-b955fb4dd844f91b71bfabe2	2332	MANUAL	形状不在已知三类内 —— 需要人工判断	大范围：对每个大于 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-008ad20d4c39e8816793e4fb	2331	NO	Goldbach/Chen 强度（奇偶性壁垒）	远小弧 (x7 n ∪ x6 n)ᶜ \ C n 上的积分实部，在更强预算 -(e/2)n 下有无条件单侧下界。
+L-goldbach-cut-5e9f8a8dd0dc91001a5656ec	2331	MANUAL	形状不在已知三类内 —— 需要人工判断	劣弧抵消：对任意 ε > 0，存在阈值 K，使对一切 k ≥ K 的 N = 2^k，劣弧上积分实部的绝对值不超过 ε·N。
+L-goldbach-cut-f660bcfe79b97b8cbb00ca8e	2331	NO	Goldbach/Chen 强度（奇偶性壁垒）	在下半分子 2a(p) 不超过 p 时，高振幅素分母的计数上界。
+L-goldbach-cut-15ec6f95212970625efd9eac	2330	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-a50ccc9ce378567b79c577f6 的拆题前提 2/2
+L-goldbach-cut-3472aa6911c3c8220f87f3de	2330	NO	Goldbach/Chen 强度（奇偶性壁垒）	在同一对数主弧的补集（次弧）上，素数加权二进移位余弦相关积分对所有大于 1000000 的充分大 X 与双带指数一致满足单侧下界 -(1/4) * X。
+L-goldbach-cut-7a690fd9a5ed34537d148603	2330	NO	Goldbach/Chen 强度（奇偶性壁垒）	幂次为后继的分支：对每个 x1 > 0 与每个 k，存在 x4 > 0 与阈值 x5，使同样三条件下的窗口例外计数不超过 x4·x7/(1+log x6)^(k
+L-goldbach-cut-8038881d52c525fd58312782	2330	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-c14b9bc500dd29d540343781 的拆题前提 1/2
+L-goldbach-cut-8474cfc34ca843832ef7743b	2330	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使得对每个大于 1000000 的 x2（满足原有的前提），结论的其余条件成立。
+L-goldbach-cut-1a5a5cc4866aadf7924213de	2329	NO	Goldbach/Chen 强度（奇偶性壁垒）	对每个固定的 0<c<1，区块内的双陈例外计数满足 n^(1-c) 上界（起点常数与指数分离）。
+L-goldbach-cut-500ad90de54cd094869c6a59	2329	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	在 [10^14, 5×10^14] 上，单侧切比雪夫误差由 0.94√x 控制。
+L-goldbach-cut-763ccc578a7c17c4ef193875	2328	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	小剩余类情形，即 x2 * x2 < x1 时的偏差估计
+L-goldbach-cut-902043ca991c5f6f0160a854	2328	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-a4d516a3a6c7ef90a2f3b5b7 的拆题前提 2/2
+L-goldbach-cut-9cf8b2b7020fc2b446e78a08	2328	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-b06c07d69ca6733bc740faf5 的拆题前提 2/2
+L-goldbach-cut-a93fcf8a93e9313dbf51d2a3	2328	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-d5e96a1b5ac604ae8a6b79c4 的拆题前提 2/2
+L-goldbach-cut-b90b40306b82c88bfc92f078	2328	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	大剩余类情形，即 x1 ≤ x2 * x2 时的偏差估计
+L-goldbach-cut-e4683fb8c796ebc7d5ab377e	2328	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-d5e96a1b5ac604ae8a6b79c4 的拆题前提 1/2
+L-goldbach-cut-fa07c7207992ab5e67083656	2328	NO	Goldbach/Chen 强度（奇偶性壁垒）	有序三素数乘积补数上界：存在阈值 N0，使对一切充分大的偶数 n，中央五次粗糙候选集中补数可表为有序三素数乘积 u * v * w 的候选个数乘以 5 不超过候
+L-goldbach-cut-5f86190609bf32232d64c9a8	2327	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-76cf8a3d7d185dceeacad756 的拆题前提 2/2
+L-goldbach-cut-917e34c2ea1b2361b2f775a7	2327	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-76cf8a3d7d185dceeacad756 的拆题前提 1/2
+L-goldbach-cut-1bb7e8435b68257f2fe7182e	2326	NO	Goldbach/Chen 强度（奇偶性壁垒）	对模二十四余六的充分大整数，三个候选和中至少一个可由两个素数表示，且第一个素数在原整数的中心闭区间内。
+L-goldbach-cut-e1640339741d868d61651d3c	2326	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-4094335db2babeed7cd0ca1e 的拆题前提 2/2
+L-goldbach-cut-98f1e6ed95f1987072b71616	2325	NO	Goldbach/Chen 强度（奇偶性壁垒）	以位移二倍换元后，在半尺度精确区间上使用模十五均值，保留原 n/4608 的带符号预算。
+L-goldbach-cut-35dd9b9d87d539042e203eb4	2323	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-11a9f43dfdc210065ed143cf 的拆题前提 2/2
+L-goldbach-cut-4ca790f7a110ece87817dbdf	2323	NO	Goldbach/Chen 强度（奇偶性壁垒）	对某个固定倍数带宽，去掉含五次粗糙近因子对的三因子补数后，其余三因子补数至多占载体的一个固定小于一的比例。
+L-goldbach-cut-33968aab8b665e5361626b9d	2322	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-ac0ba378244c29a0bbc6c229 的拆题前提 1/2
+L-goldbach-cut-35bcf367b07b88c3931bb6f4	2322	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-c106d5542170955c4df9f75f 的拆题前提 2/2
+L-goldbach-cut-d1489cb6fd3b946138f9cbf4	2322	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-ac0ba378244c29a0bbc6c229 的拆题前提 2/2
+L-goldbach-cut-e66717d13b445cc78d43d3b5	2322	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	左半区间：在同一区间中点及以下的部分上，同一估计成立。
+L-goldbach-cut-08437a2fe7b06764506b7704	2321	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-fb1d3b3602e949b7d39cc64c 的拆题前提 2/2
+L-goldbach-cut-0abe2f66ae5cfc4c9ae3e57e	2321	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-ef1c9219e04f076f20f9d009 的拆题前提 2/2
+L-goldbach-cut-0c8eb4310de7346ff5a0dd5e	2321	NO	Goldbach/Chen 强度（奇偶性壁垒）	对充分大偶数 n，在中等偶位移区块 L(n)² < h ≤ ⌊√n⌋ 上，高段素数对相关减去模 30 轮模型的余弦带符号加权和至多为 n/2304。
+L-goldbach-cut-1c8b5e305598ce5c7d3de01b	2321	NO	Goldbach/Chen 强度（奇偶性壁垒）	对充分大偶数 n，在远偶位移区块 ⌊√n⌋ < h ≤ n（且 h > L(n)²）上，高段素数对相关减去模 30 轮模型的余弦带符号加权和至多为 n/2304
+L-goldbach-cut-474cb6da608c4447edb68643	2321	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-852027f283f3bef1872f4fec 的拆题前提 2/2
+L-goldbach-cut-50704961094d2c982424f4c5	2321	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-44924341d9ed7fd5b329568d 的拆题前提 1/2
+L-goldbach-cut-ae39fc485b13d63edea41961	2321	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-991fba3dc9691a61bf8f6a62 的拆题前提 2/2
+L-goldbach-cut-ed413d7558e2a025ed8c5443	2321	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-44924341d9ed7fd5b329568d 的拆题前提 2/2
+L-goldbach-cut-f48e38de01670eb7d812c641	2321	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-ef1c9219e04f076f20f9d009 的拆题前提 1/2
+L-goldbach-cut-09d6fb92b5c26e3af402af1c	2320	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-39a7c9bfd1028e263cc3e532 的拆题前提 2/2
+L-goldbach-cut-0d5a57782fb275866cff3678	2320	NO	Goldbach/Chen 强度（奇偶性壁垒）	在同一位移区间中，使原频率的中心四阶差分低于 −n/96 的位移至多占一半。
+L-goldbach-cut-12a4466b7af3140e43be3413	2320	NO	Goldbach/Chen 强度（奇偶性壁垒）	较长短窗尺度 (X^3 <= H^4 且 H <= X) 上，双陈表示数低于阈值 X/(log X)^5 的 L2 亏格受 H^(1-delta2) 控制。
+L-goldbach-cut-6aff3078131fa5bf07fe800c	2320	NO	Goldbach/Chen 强度（奇偶性壁垒）	临界短窗尺度 (X <= H^2 且 H^4 <= X^3) 上，双陈表示数低于阈值 X/(log X)^5 的 L2 亏格受 H^(1-delta1) 控制。
+L-goldbach-cut-6ce6802139a1ab466bf948e6	2320	NO	Goldbach/Chen 强度（奇偶性壁垒）	另一半同样不超过冻结界的一半。
+L-goldbach-cut-76ae0cf496a4da1a59c37bca	2320	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-39a7c9bfd1028e263cc3e532 的拆题前提 1/2
+L-goldbach-cut-bf3c3e96bac67e952d188b73	2320	NO	Goldbach/Chen 强度（奇偶性壁垒）	固定原偶数的素数权和次弧。在对数宽的位移区间中，超过半数位移的四个邻频组合不低于 −n/96。
+L-goldbach-cut-00ebf375a1d219b8ba976e18	2319	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：存在阈值，使得对每个大于 1000000 的 x2（满足原有的前提），结论的其余条件成立。
+L-goldbach-cut-0b87ebedfa63e360be39db47	2319	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-902043ca991c5f6f0160a854 的拆题前提 2/2
+L-goldbach-cut-17c761e18e79f6d930e43c05	2319	MANUAL	形状不在已知三类内 —— 需要人工判断	单侧下界：同一实部不小于负的 eps n / 4。
+L-goldbach-cut-3d6f850c9874ab61ed1a3705	2319	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-902043ca991c5f6f0160a854 的拆题前提 1/2
+L-goldbach-cut-8b74fab952887cc361b3050a	2319	NO-STMT	no cached statement	
+L-goldbach-cut-b0ff81cb33d2ffeff9994238	2319	CLOSABLE	AP-ψ 1/840 族 —— Lib.Numerics.bmobr_thm1_1_blanket	L-goldbach-cut-ac21cbfc6b3ea0da898faa58 的拆题前提 2/2
+L-goldbach-cut-09812fc158dca46835319e50	2318	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-fc46cbd85d9332a71220e591 的拆题前提 1/2
+L-goldbach-cut-3004cc7f660effb7ab6572ac	2318	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数 x3 上，按模 3 拆分：x3 是 3 的倍数时，区间 Ico x3 (x3+x4) 内满足条件的奇数个数不少于 13*x4/100。
+L-goldbach-cut-38c428003e894a9c0c200b44	2318	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数 x3 不是 3 的倍数时的同一结论。
+L-goldbach-cut-97277361a9a326cfb96dfc63	2318	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-fc46cbd85d9332a71220e591 的拆题前提 2/2
+L-goldbach-cut-b5a96839f57b8bbcb26fb308	2318	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-5d52004190d92bca93be121a 的拆题前提 2/2
+L-goldbach-cut-17b79fdbe42e257aa44251f5	2317	NO	Goldbach/Chen 强度（奇偶性壁垒）	半窗右半（m > n/2）的表示数同样不超过 8/25。
+L-goldbach-cut-6ccc2f3669eee25340732962	2317	NO	Goldbach/Chen 强度（奇偶性壁垒）	二幂带质量下界，只对带内奇数指标 j 求和的奇指标子带情形。
+L-goldbach-cut-71569282ffd366307538181c	2317	NO	Goldbach/Chen 强度（奇偶性壁垒）	半窗左半（m ≤ n/2）的表示数不超过体积的 8/25。
+L-goldbach-cut-a19cce8d83d1a549e6787858	2317	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-70ad4bb0ba5d935d28a8b871 的拆题前提 2/2
+L-goldbach-cut-f02de6d26e0c6b2129a78605	2317	NO	Goldbach/Chen 强度（奇偶性壁垒）	二幂带质量下界，只对带内偶数指标 j 求和的偶指标子带情形。
+L-goldbach-cut-fb2c441af1c9e20115063e05	2317	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	区间 [10^14, 5·10^14] 上 psi 的显式误差界成立。
+L-goldbach-cut-22ed19e2946c10a83715eddb	2316	NO	Goldbach/Chen 强度（奇偶性壁垒）	x2 被 3 整除的目标类上，中央素数对下界成立。
+L-goldbach-cut-3afc4d35d7c70aa383c4ad53	2316	NO	Goldbach/Chen 强度（奇偶性壁垒）	x2 不被 3 整除的目标类上，同一下界成立。
+L-goldbach-cut-4cf4b6462039d74d1b38c388	2316	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-71df45848647d9192117ae93 的拆题前提 2/2
+L-goldbach-cut-9e35162ccd3a887fd15c4f7e	2316	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-71df45848647d9192117ae93 的拆题前提 1/2
+L-goldbach-cut-d553c5e489b135db6cb1dc5b	2316	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-6e19167a14dd121b82e53b0f 的拆题前提 2/2
+L-goldbach-cut-c298be249cbc85eb8c0d0828	2315	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-474cb6da608c4447edb68643 的拆题前提 2/2
+L-goldbach-cut-c861867c51b9e82863d0819e	2315	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-1bb7e8435b68257f2fe7182e 的拆题前提 2/2
+L-goldbach-cut-a5fdb2ff3f516c2c9921833b	2314	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-3c8567a048a0784f50d520a9 的拆题前提 2/2
+L-goldbach-cut-d448a429e8a4eb020643db3d	2314	NO	Goldbach/Chen 强度（奇偶性壁垒）	解析输入：GRH 下，单点相关 r(n) 有统一正下界。
+L-goldbach-cut-69c32d27a631ecd4a4cd9d69	2313	MANUAL	形状不在已知三类内 —— 需要人工判断	纯素数 Chebyshev θ 主项误差界：对 x ≥ 10¹²，纯素数对数和与 x 之差的绝对值不超过扣除素数幂与筛余量后的显式预算。
+L-goldbach-cut-f43cf436fb2466e130d05cd6	2313	NO	Goldbach/Chen 强度（奇偶性壁垒）	尾部段：目标超过十亿时的分析核心。
+L-goldbach-cut-19193a6567225f497b2c29bd	2311	NO	Goldbach/Chen 强度（奇偶性壁垒）	小范围：对每个不超过 1/4 的 x1，结论的其余条件成立。
+L-goldbach-cut-7122434e3bce94a0c7ec085d	2311	NO	Goldbach/Chen 强度（奇偶性壁垒）	大范围：对每个大于 1/4 的 x1，结论的其余条件成立。
+L-goldbach-cut-a9b2ca099f2070bb4b806fd0	2311	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-403fef03f7314792065e206b 的拆题前提 2/2
+L-goldbach-cut-af9de710fbe2647053d3ac17	2311	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-403fef03f7314792065e206b 的拆题前提 1/2
+L-goldbach-cut-31b075f4e82d73510ae53b94	2310	NO	Goldbach/Chen 强度（奇偶性壁垒）	奇数参数时同样成立。
+L-goldbach-cut-46252a8123dedd6190c1fed4	2310	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-1a5a5cc4866aadf7924213de 的拆题前提 2/3
+L-goldbach-cut-473131ab41c7eebffd77b641	2310	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-6e19167a14dd121b82e53b0f 的拆题前提 2/2
+L-goldbach-cut-6a69a591a70543aba2fd6a0e	2310	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-1a5a5cc4866aadf7924213de 的拆题前提 3/3
+L-goldbach-cut-75073aeec8255aa9da2bd567	2310	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-1a5a5cc4866aadf7924213de 的拆题前提 1/3
+L-goldbach-cut-acd9a4786a528a15f9d1673a	2310	NO	Goldbach/Chen 强度（奇偶性壁垒）	偶数参数时，二倍六次幂有素数对表示。
+L-goldbach-cut-acf73c78a87c5196119039d9	2310	NO	Mertens 族：需要常数项 ∫(ψ−t)K = γ−c₀，ψ 公理只钉到 ±1.335（差 5.4e6×）—— 信息不足	L-goldbach-cut-d5e96a1b5ac604ae8a6b79c4 的拆题前提 2/2
+L-goldbach-cut-c05259562c2631f07218d0d2	2310	NO	Goldbach/Chen 强度（奇偶性壁垒）	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-cae381bd0714d9cb12994231	2310	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-319c8c9ce11f69a667b147b6 的拆题前提 2/2
+L-goldbach-cut-9b2e408a744a73fb18cc85cb	2309	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-3f153d6d2ee00a2de9073927 的拆题前提 1/2
+L-goldbach-cut-a0608f5737e6db66e1856f11	2309	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-3f153d6d2ee00a2de9073927 的拆题前提 2/2
+L-goldbach-cut-2c8fb421fb8310d54f38e898	2308	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-f3b8295147feeadf4ba8e477 的拆题前提 2/3
+L-goldbach-cut-59e1c58c31d10c92ff839ba0	2308	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6f90adf3986f360fc2f1a9b0 的拆题前提 1/2
+L-goldbach-cut-86d827bcc0f0442b5bdc0012	2308	NO-STMT	no cached statement	
+L-goldbach-cut-8f639050b49883ed15445c35	2308	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-9cf8b2b7020fc2b446e78a08 的拆题前提 2/2
+L-goldbach-cut-b731fc55779d7b5571ba52a2	2308	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-6f90adf3986f360fc2f1a9b0 的拆题前提 2/2
+L-goldbach-cut-49562f55ceaf3164fb89b51a	2307	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	在区间 (10^12, 10^14] 上，素数加权和满足下界 x - 0.94*sqrt(x) <= psi(x)。
+L-goldbach-cut-9057c7842ab93d414494323b	2307	NO	Goldbach/Chen 强度（奇偶性壁垒）	小范围：对每个不超过 1 的 x1，结论的其余条件成立。
+L-goldbach-cut-dddb9a652e1087250c72bb18	2307	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-6e19167a14dd121b82e53b0f 的拆题前提 2/2
+L-goldbach-cut-f236d8edb2e78cdbe38508ac	2307	NO	Goldbach/Chen 强度（奇偶性壁垒）	在原题第一段中，对数加权素数和的固定 105 次弧实部至少为 −899999n/500000。
+L-goldbach-cut-4472257c0bbb14527effcefc	2306	NO	Goldbach/Chen 强度（奇偶性壁垒）	指标模三非零的类
+L-goldbach-cut-8bded40ba3887f762398c3e3	2306	NO	Goldbach/Chen 强度（奇偶性壁垒）	指标模三为零的类
+L-goldbach-cut-adfbe3186c4ed0b7492166c6	2306	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-5c3ff4bc55792cbba5684975 的拆题前提 2/2
+L-goldbach-cut-cc4b15b885967ea4663d9c81	2306	MANUAL	形状不在已知三类内 —— 需要人工判断	L-goldbach-cut-5c3ff4bc55792cbba5684975 的拆题前提 1/2
+L-goldbach-cut-387de8c368f86cf059140678	2305	NO	Goldbach/Chen 强度（奇偶性壁垒）	在充分大偶数的中央窗内，素数 p 的补数最小素因子的立方超过 N 的计数至少为原题尺度的 33/20。
+L-goldbach-cut-5cd72398ad3afe732d32edba	2305	NO	Goldbach/Chen 强度（奇偶性壁垒）	对充分大偶数 N，满足 q≤r、q³>N 且 N−qr 为中央窗内素数的素数因子对至多为原题尺度的 3/4，允许 q=r。
+L-goldbach-cut-79b59cc80492c2671af897f0	2305	NO	Goldbach/Chen 强度（奇偶性壁垒）	角色互换双线性带（N^(1/6) < q₁ ≤ N^(1/3)）：对素因子 q₁ 与互补素因子 q₂ 求和，使 N - q₁ q₂ 为落入中央区间 [N/4, 
+L-goldbach-cut-446e375b6725543eae923059	2304	MANUAL	形状不在已知三类内 —— 需要人工判断	同一余集的其余部分，即指数和模长平方超过 n 的那一片，积分实部同样不低于负十分之九倍的 n。
+L-goldbach-cut-4c61fe5dff45d4985e280ec6	2304	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-d7c6a71fd8ede82d3cf647d1 的拆题前提 1/2
+L-goldbach-cut-4ca2432d7da277e448146d10	2304	NO	Goldbach/Chen 强度（奇偶性壁垒）	稀疏坏分子分母的贡献（硬核）：在坏分子数 B_q 小于 N^(11/60) 的分母上，所选分子的振幅平方和不超过 N^(23/12+η)/2。
+L-goldbach-cut-ec74707f0b03981c06a5f02d	2304	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-d7c6a71fd8ede82d3cf647d1 的拆题前提 2/2
+L-goldbach-cut-28b73832ec508c44ba7be12b	2303	MANUAL	形状不在已知三类内 —— 需要人工判断	同一命题，但内部阈值变量 x4 限制为偶数。
+L-goldbach-cut-72857c09a80dc13f80f19f51	2303	MANUAL	形状不在已知三类内 —— 需要人工判断	同一命题，但内部阈值变量 x4 限制为奇数。
+L-goldbach-cut-109b544ec4f00fec39df3435	2302	NO	Goldbach/Chen 强度（奇偶性壁垒）	存在阈值，使所有 n 不小于该阈值且大于 10^19 的偶数 n 满足同一一侧下界。
+L-goldbach-cut-63daabae123d51b284d2d8e1	2302	NO	Goldbach/Chen 强度（奇偶性壁垒）	三目标加权表示数下界（算术核心）：对每个 ε>0，充分大的偶数 n 满足 Re∫₀¹ Fs ≤ Σ_{j<3} Σ_{x∈I} θ(x)θ(n+2j−2−x) 
+L-goldbach-cut-6c1a5c776f4e091c4b7fdfe2	2302	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-53cfbfce238b7a952e2f3f8c 的拆题前提 1/2
+L-goldbach-cut-cf3025c3b3283fe1fd97786a	2302	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	L-goldbach-cut-53cfbfce238b7a952e2f3f8c 的拆题前提 2/2
+L-goldbach-cut-0bcdba874af5d18083535dda	2300	MANUAL	形状不在已知三类内 —— 需要人工判断	同一命题，但变量 x6 限制为偶数。
+L-goldbach-cut-2b3aaa7fefe7bb0145d87177	2300	MANUAL	形状不在已知三类内 —— 需要人工判断	同一命题，但变量 x6 限制为奇数。
+L-goldbach-cut-5c1ada8d2dfd84e562020a68	2300	MANUAL	形状不在已知三类内 —— 需要人工判断	非偶指数情形：在 x3 不为偶数时，同一积分实部同样至少为 a*N。
+L-goldbach-cut-61d9afdecea7af79e412160a	2300	NO	Goldbach/Chen 强度（奇偶性壁垒）	短窗陈氏筛主筛升级：在 [X+3H/4+1, X+7H/8] 模 6 余 4 目标上，双陈素数表示数相对 c2 倍双素数配 X^(1/32)-粗平移计数的 L2
+L-goldbach-cut-667e6a56fecf5461fbfd3e70	2300	MANUAL	形状不在已知三类内 —— 需要人工判断	偶指数情形：在 x3 为偶数时，中央窗指数和平方与 e(-N t) 的积分实部至少为 a*N，其中 N = 2^x3。
+L-goldbach-cut-4f1477444d5e0789c5e2de55	2299	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-033adc55bf95ef1ce7133285 的拆题前提 2/2
+L-goldbach-cut-e94b529c1beada626a65046d	2299	NO	Goldbach/Chen 强度（奇偶性壁垒）	正次幂分支：同一计数在对数幂 k+1 下的估计。（标记 4b8ea2e4）
+L-goldbach-cut-10977f96488db8504a37009c	2298	MANUAL	形状不在已知三类内 —— 需要人工判断	正偏差：31 ≤ q ≤ 105、a 与 q 互素、x ≥ 10¹² 时，该剩余类上的 ψ 误差不超过 x/(6720·log x)。
+L-goldbach-cut-384617b9b3f09863c358a6c7	2298	NO	Goldbach/Chen 强度（奇偶性壁垒）	L-goldbach-cut-bbc0081abcf7c8039dc972f6 的拆题前提 2/2
+L-goldbach-cut-d01ea712b82c5962ce2d67a1	2298	MANUAL	形状不在已知三类内 —— 需要人工判断	负偏差：同一假设下，该剩余类上的 ψ 误差的相反数也不超过 x/(6720·log x)。
+L-goldbach-cut-ebf806f4f3c225d54c4bcd14	2298	MANUAL	形状不在已知三类内 —— 需要人工判断	在 X 大于 1000000 的倍长区间上，两个跨频带二幂移位的冯·曼戈尔特相关和具有一致的线性下界 c * X。
+L-goldbach-cut-ff33afb52859eb3c3f708d6b	2298	CLOSABLE	psi 0.94 族 —— 用 Lib.Numerics.psi_error_bound_094（若有区间上界 ≤1e19）	上段：10^15 < x1 ≤ (10^10+10^19)/2 上的同一单向 psi 下界。
+L-goldbach-cut-5c78f3f2d7edd0d1e06ac99b	2297	NO	Goldbach/Chen 强度（奇偶性壁垒）	紧贴轮模型区的一段：在位移 h ≤ L(n)² + 1 + ⌊√n/8⌋ 的范围内，高段素数对相关减去含奇偶限制的模 30 周期均值后的余量至多为 n/9216
+L-goldbach-cut-74cce65ff2c379c937e8bb50	2295	MANUAL	形状不在已知三类内 —— 需要人工判断	其余偶数无平方因子移位
+L-goldbach-li-liu-macroscopic-mixed-obstruction	895	NO-STMT	no cached statement	
+L-goldbach-li-liu-window-sieve-obstruction	871	MANUAL	形状不在已知三类内 —— 需要人工判断	对每个固定内部窗口，在无界多个 4 的倍数上，用平方筛权上界减去同窗粗半素数的实际个数，将剩余预算压到两个有序表示以下。
+L-goldbach-red-team-b-geometry-inverse-window	704	MANUAL	形状不在已知三类内 —— 需要人工判断	红队 B · 结构几何。每个长 n^(2/3) 的逆元窗须留下粗筛质量；若 n 漏表，求其中不同首次命中素数的下界。
+L-goldbach-red-team-a-hecke-progression-moments	235	NO-STMT	no cached statement	
+L-goldbach-red-team-a-rough-fifth-composite-mass	235	NO-STMT	no cached statement	
+L-goldbach-red-team-b-hecke-sign-fiber-variance	235	NO-STMT	no cached statement	
+L-goldbach-red-team-b-rough-triples-short-cells	225	NO-STMT	no cached statement	
+L-goldbach-blue-kloosterman-modulation	210	NO-STMT	no cached statement	
+L-goldbach-blue-rough-fifth-early-switch	210	NO-STMT	no cached statement	
+L-goldbach-blue-spectral-dyadic-gram	210	NO-STMT	no cached statement	
+L-goldbach-blue-farey-first-hit-lower-late-band	193	NO-STMT	no cached statement	
+L-goldbach-blue-hecke-fiber-short-displacements	193	NO-STMT	no cached statement	
+L-goldbach-blue-linnik-short-two-power-variance	193	NO-STMT	no cached statement	
+L-goldbach-blue-rough-fifth-small-product-switch	193	NO-STMT	no cached statement	
+L-goldbach-blue-central-chen-large-factor-cap	179	NO-STMT	no cached statement	
+L-goldbach-blue-central-chen-small-factor-cap	179	NO-STMT	no cached statement	
+L-goldbach-blue-farey-first-hit-mid-late-band	179	NO-STMT	no cached statement	
+L-goldbach-blue-farey-first-hit-upper-late-band	179	NO-STMT	no cached statement	
+L-goldbach-blue-hecke-fiber-long-displacements	179	NO-STMT	no cached statement	
+L-goldbach-blue-hecke-small-modulus-sign-prefixes	179	NO-STMT	no cached statement	
+L-goldbach-blue-inverse-window-sieve-error-second-moment	179	NO-STMT	no cached statement	
+L-goldbach-blue-linnik-subpower-triple-variance	179	NO-STMT	no cached statement	
+L-goldbach-blue-linnik-two-power-shifts-mod-three-equal	179	NO-STMT	no cached statement	
+L-goldbach-blue-linnik-two-power-shifts-mod-three-unequal	179	NO-STMT	no cached statement	
+L-goldbach-blue-rough-fifth-balanced-product-switch	179	NO-STMT	no cached statement	
+L-goldbach-blue-rough-fifth-skew-product-switch	179	NO-STMT	no cached statement	

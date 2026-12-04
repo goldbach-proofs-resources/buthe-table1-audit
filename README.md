@@ -385,6 +385,12 @@ footprint of exactly `propext, Classical.choice, Quot.sound` plus **one** `Lib.N
 
 No file depends on two trusted names, which is what makes the three units separately grantable.
 
+`batch/lean` later gained a **59th** file — `cut-3537015d` (the same conclusion as `6d87ee80` but with the
+complementary hypothesis `2·x2 < x1`). It was verified separately with the same script:
+`depends on axioms: [propext, Classical.choice, Quot.sound, Lib.Numerics.bmobr_thm1_1_blanket]`.
+We deliberately did **not** claim it (one lease per handle, ours is bound to the PR) and instead published it
+in discussion #7603 for anyone with a free handle; the file is here so they only have to copy it.
+
 ## 8i. `scripts/triage_task.py` — five-minute triage for a new task
 
 Encodes what this repository learned about *which* pool tasks the three trusted inputs can close:

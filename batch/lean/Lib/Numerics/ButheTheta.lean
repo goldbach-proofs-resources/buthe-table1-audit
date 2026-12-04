@@ -1,3 +1,4 @@
+import Mathlib.NumberTheory.Chebyshev
 /-
 Trusted input: the theta-function part of Buethe's Theorem 2.
 
@@ -11,7 +12,6 @@ Scope note: this is a literature input, not a kernel proof, exactly like
 Lib.Numerics.PsiBethe.  It is kept in a separate module so that the two grants can
 be reviewed independently.
 -/
-import Mathlib.NumberTheory.Chebyshev
 
 namespace Lib.Numerics
 

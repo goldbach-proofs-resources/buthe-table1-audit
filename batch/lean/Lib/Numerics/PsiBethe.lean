@@ -1,3 +1,4 @@
+import Mathlib.NumberTheory.Chebyshev
 /-
 Trusted numerical input for the Chebyshev psi error family.
 
@@ -16,7 +17,6 @@ Scope note: this module exists so that task files which only need the
 Theorem 2(a) bound can cite it once, in one place, instead of restating
 constants in every task file.
 -/
-import Mathlib.NumberTheory.Chebyshev
 
 namespace Lib.Numerics
 

@@ -1,3 +1,5 @@
+import Mathlib.NumberTheory.Chebyshev
+import Mathlib.Tactic
 /-
   Lib.Numerics.ApPsiBmor -- trusted BMOBR input for the arithmetic-progression
   prime-distribution family (the pool's psi(x;q,a) cut tasks).
@@ -16,8 +18,6 @@
   trusted entry lives in its own module, so this BMOBR entry stays separate
   from the Buethe psi-error entry (Lib.Numerics.PsiBethe).
 -/
-import Mathlib.NumberTheory.Chebyshev
-import Mathlib.Tactic
 
 open scoped BigOperators
 

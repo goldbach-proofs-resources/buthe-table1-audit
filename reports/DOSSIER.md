@@ -45,10 +45,35 @@ next person who needs them rather than because we used them.
 
 | Task family | What it needs | How far off |
 |---|---|---|
-| AP-ψ with tighter constants | `c ≤ 1/3360` (per the frozen statements) | **below** the smallest published value `1/2729` ⇒ impossible for any modulus |
+| AP-ψ with tighter constants | `c ≤ 1/3360` (per the frozen statements) | **below** the smallest value printed in the tables we surveyed (`1/2729`) ⇒ no *literature input* reaches it. **Correction (2026-12-04): "no published constant" does not mean "not provable"** — see §3b |
 | Mertens family (`∑ 1/p`) | error `≤ 6.836e-6/log x` **and** the constant `M` | the constant needs `∫₂^∞(ψ−t)K = γ − c₀`, which a `√x` bound cannot supply: pinned only to `±1.335`, need `2.47e-7` (**5.4×10^6** short) |
 | `θ` upper bound below `1427` | `x − θ x ≤ 1.95√x` from `x=1427` | a ψ-derived chain gives `2.639√x` at `x=1427` (needs `0.4125`, have `0.94`) — only Büthe's own θ conjunct works |
 | `ψ` beyond `10^19` | any bound above the computed range | Büthe stops at `10^19`; the kernel-checked Zenodo result starts at `2^256 ≈ 1.16e77` |
+
+
+## 3b. Correction: tight-constant AP tasks are expensive, not impossible
+
+While this document was being written, main received a merged, **axiom-free** proof of an AP-psi task:
+
+- `lean/Conjectures/Cuts/Task601166c75b136066768c6290.lean` — **26,887 lines / 2,095,316 bytes**
+  (i.e. right under the 2 MiB per-file cap), 2,234 lemmas/theorems, 26887 lines,
+  merged in commit `1f809a6`, closing `L-goldbach-cut-601166c7…` (q ∈ [3,15], x³ ≥ 8·10⁹, constant `1/840`).
+
+It does this by *computing*: explicit certificates (`relOK`, `cert_sound`), character classification, and
+"auto-generated analytic tails" — all inside one file, checkable by the kernel, with **no trusted axiom**.
+
+So the honest statement about the tight-constant AP family is:
+
+| Claim | Status |
+|---|---|
+| "no published table has the constant the task asks for" | **true** (smallest surveyed: `1/2729`) |
+| "therefore the task cannot be proved" | **false** — it can be proved by explicit computation, as `Task601166c7` shows |
+
+What actually limits that route is **engineering**, not mathematics: the 2 MiB per-file cap
+(their q ≤ 15 case already uses 2.09 MB, and our tasks need q ≤ 105) and the 2700 s kernel budget.
+
+We record this because our earlier sweep labelled this family "not derivable"; that label was about
+*derivability from literature inputs*, and it was being read as a statement about provability. It was not.
 
 ## 4. How to check a claim in this document
 

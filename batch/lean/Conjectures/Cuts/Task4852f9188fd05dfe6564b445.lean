@@ -134,9 +134,7 @@ lemma key_lower {x : ℝ} (hx : (10 : ℝ) ^ (12 : ℕ) ≤ x) :
 
 end ThetaBound
 
-theorem Conjectures.Cuts.Task4852f9188fd05dfe6564b445 :
-    ∀ (x1 : ℝ), (10 : ℝ) ^ (12 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (19 : ℕ) →
-      (0 : ℝ) ≤ x1 - Chebyshev.theta x1 ∧ x1 - Chebyshev.theta x1 ≤ (2 : ℝ) * √x1 := by
+theorem Conjectures.Cuts.Task4852f9188fd05dfe6564b445 : ∀ (x1 : ℝ), (10 : ℝ) ^ (12 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (19 : ℕ) → (0 : ℝ) ≤ x1 - Chebyshev.theta x1 ∧ x1 - Chebyshev.theta x1 ≤ (2 : ℝ) * √x1 := by
   intro x1 h12 h19
   have hx0 : (0 : ℝ) < x1 := lt_of_lt_of_le (by norm_num) h12
   have hx11 : (11 : ℝ) < x1 := by

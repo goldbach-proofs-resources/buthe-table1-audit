@@ -376,9 +376,12 @@ footprint of exactly `propext, Classical.choice, Quot.sound` plus **one** `Lib.N
 
 | trusted name | tasks |
 |---|---:|
-| `Lib.Numerics.psi_error_bound_094` | 39 |
-| `Lib.Numerics.bmobr_thm1_1_blanket` | 17 |
-| `Lib.Numerics.theta_bounds_buthe` | 2 |
+| `Lib.Numerics.psi_error_bound_094` | **40** |
+| `Lib.Numerics.bmobr_thm1_1_blanket` | **17** |
+| `Lib.Numerics.theta_bounds_buthe` | **1** |
+
+(The counts are the ones actually printed by the run, not the ones we expected: one of the two θ tasks is
+*derived* from the ψ bound rather than assuming Büthe's θ conjunct, so only one file cites `theta_bounds_buthe`.)
 
 No file depends on two trusted names, which is what makes the three units separately grantable.
 

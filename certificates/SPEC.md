@@ -70,6 +70,29 @@ Scripts: `bank/py`, `bank/c`, `corr/src`, `walk/gen`. Tables: `bank/CHECK.tsv`, 
 | `[1e12,2e12]` | 4,967 records / 1.423e7 keys / 1,424 pages; **naive generation 81 core-days** (8 cores × 10 days); only **2 files** by bytes; kernel ~**20** modules of 2,700 s |
 | `[1e12,1e19]` | 10.62 TB of records, 5.06e6× the 2 MiB cap, kernel ≈3,854 years ⇒ structurally infeasible |
 
+## 5a. Record endpoints are NOT computed through `tg` (corrected 2026-12-05)
+
+An earlier version of this document claimed that a record's `l,h,u,v` must be obtained from the kernel-identical
+`tg`. That was wrong, and it is worth stating plainly because it changes the remaining work.
+
+`make3 … true` evaluates `slotEnd2 true a l h x y r = addBounds2 a l h (mass (fastBits a)) x y`, and the `Bool.rec`
+discards the cell-loop result, so the endpoints are
+
+```
+u = l + ⌊6·(cnt·4baseL a + mom·slopeL (a+3145728, 96)) / 2^24⌋
+v = h + ⌈6·(cnt·4baseU a + (mom+cnt)·slopeU (a, 96)) / 2^24⌉
+```
+
+where `(cnt, mom) = (Σ c_j, Σ j·c_j)` is the 562-rough wheel count and first moment over the slot. The `3.4e-14`
+figure quoted earlier is the **width of the two-sided interval of `raw2`**, not the error of `tg`.
+
+Consequently the endpoints are reproducible from the wheel counts plus the E-table (`rawBounds`, `baseL`, `baseU`),
+and `tg/` does exactly that: **249/249 records, all four endpoints bit-identical**, no fitting and no unknown seeds.
+For completeness `tg` itself is `phase (pageStart n) (n − pageStart n) >>> 48` with
+`phase n0 u = base72 n0 + lin72 n0·u − quad71 n0·u²`, i.e. `⌊2^24 ln n + 1/32 − ε⌋` with `0 ≤ ε ≤ 4.4e-5` tag —
+`tg − ⌊2^24 ln n⌋ ∈ {0, +1}`, and the `+1` occurs for ~3.1% of n, which is why the page key `k1 = (4·baseL a) >>> 22`
+is not `tg` either.
+
 ## 5b. The emitter (added 2026-12-05)
 
 `emit/emit.py` (364 lines, four modes) reconstructs the module text from the record data. Evidence that it is
@@ -93,6 +116,15 @@ Not mathematics — **a blocked-convolution planner**: pages must be produced fr
 expensive. Recovering `planTot/gridB/gridQ/pl2/pl3a/pl3b/pl4` plus the 345 `bankPart` slices from the missing
 `chain/gen` is the remaining 1–2k lines, and it is what would turn the 81 core-days for `[1e12,2e12]` into
 something practical.
+
+## 5c. What a *new* interval still needs
+
+`tg/records_new.tsv` holds 498 records covering `[1e12, 1e12 + 1e11]` (records 2483…2980), produced at
+1.36e9 numbers/s (148 ms per record), with `u,v` bit-exact and each `l,h` equal to the previous record's `u,v`.
+What is still missing for a *submittable* module is the four room guards (`roomCheckUp/Lo`), whose page lane values
+come from the bank/`corr4` side and are currently only reproduced to **3.7e-7 relative** — the 345 `natK` slice plan
+and the 96-bit page-lane encoding of `bankSlice → pageLitL`. Beyond record 248 there is also no accepted module left
+to validate a new module against, which is why kernel acceptance of a produced module is still unverified.
 
 **Bottom line.** The format is no longer opaque: an independent implementation reproduces every quantity we
 could check, including the hard non-trivial ones. What keeps `(1e12,1e19]` out of reach is scale

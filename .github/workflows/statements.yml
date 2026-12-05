@@ -1,0 +1,21 @@
+# Cheap half of the verification: every theorem type must be byte-identical to the frozen
+# statement snapshot in research/statements.json. No Lean, no Mathlib, no network.
+name: statements
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  byte-exact:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Byte-exact theorem types
+        run: python3 scripts/check_statements.py

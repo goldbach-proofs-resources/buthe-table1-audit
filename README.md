@@ -409,6 +409,19 @@ complementary hypothesis `2·x2 < x1`). It was verified separately with the same
 We deliberately did **not** claim it (one lease per handle, ours is bound to the PR) and instead published it
 in discussion #7603 for anyone with a free handle; the file is here so they only have to copy it.
 
+## 8h-bis. `scripts/check_statements.py` — the cheap half, in CI
+
+`research/statements.json` is a snapshot of the 60 frozen statements, and
+
+```bash
+python3 scripts/check_statements.py     # byte-exact 60 / 60
+```
+
+needs **no Lean, no Mathlib and no network**. It runs on every push via
+`.github/workflows/statements.yml`. This is the half a byte-level header check would have rejected us on
+(we once shipped 59 types carrying an extra pair of outer parentheses), so it is checked mechanically
+rather than by eye.
+
 ## 8i. `scripts/triage_task.py` — five-minute triage for a new task
 
 Encodes what this repository learned about *which* pool tasks the three trusted inputs can close:

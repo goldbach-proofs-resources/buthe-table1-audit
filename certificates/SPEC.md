@@ -70,6 +70,22 @@ Scripts: `bank/py`, `bank/c`, `corr/src`, `walk/gen`. Tables: `bank/CHECK.tsv`, 
 | `[1e12,2e12]` | 4,967 records / 1.423e7 keys / 1,424 pages; **naive generation 81 core-days** (8 cores × 10 days); only **2 files** by bytes; kernel ~**20** modules of 2,700 s |
 | `[1e12,1e19]` | 10.62 TB of records, 5.06e6× the 2 MiB cap, kernel ≈3,854 years ⇒ structurally infeasible |
 
+## 5b. The emitter (added 2026-12-05)
+
+`emit/emit.py` (364 lines, four modes) reconstructs the module text from the record data. Evidence that it is
+correct rather than merely plausible:
+
+| check | result |
+|---|---|
+| `--selftest` re-derives Psi14's `records` / `wk` / `walkA` / `rangeA` | **byte-identical** to the module |
+| `--plan-audit` against **both** accepted modules (Psi13, Psi14) | **27/27** plan parameters correct (`pCap4/K0/K1/CW/KS/NG/WN/TA…UQ`, `pl2/pl3a/pl3b/pl4`, `gridB/gridQ/gridQ2`, `NM`) |
+| skeleton accounting | 25 blocks, bytes sum **exactly** to 1,046,905; only 5 classes vary with the interval, 64% of the bytes are invariant |
+| sample output | `emit/sample_prefix_module.lean`, 16,080 lines / 981,043 B, same theorem shape as Psi14 |
+
+What we could **not** yet do is compile a produced module: `W11b`/`Psi12`/`Psi13` ship as source only (no oleans),
+and building them needs >1 h and >10 GiB resident (our attempts died in GMP at 9.54 GiB). So the kernel
+acceptance of a *new* module is unverified — everything up to the module text is verified.
+
 ## 6. What is still missing (the actual bottleneck)
 
 Not mathematics — **a blocked-convolution planner**: pages must be produced from bank-digit prefix sums in

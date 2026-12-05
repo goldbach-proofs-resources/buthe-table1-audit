@@ -1,0 +1,16 @@
+item	ours	module	diff	inside certificate	note
+psi(A), A=10001334288	10001373305.6937819448140901017324396129447265268869756918078	not stored	-	cross-check pi(1e10)=455052511	corr psi
+pairMoment(pCap,A)	20767845773.0777050201	only via 3S P2-2S P3	-	not separable	corr moments
+tripleMoment(tCap,A)	2753825817.4333845356	only via 3S P2-2S P3	-	not separable	corr moments
+quadMoment(qCap,A)	0	must be 0 (563^4 > A)	0	yes (=)	corr moments
+corr4(A)=correction A	238219210509480502.4474660864	238219219334946569.182430895779659329610004890496231101847687	-8.825466e+09 (rel -3.70e-08)	yes, inside Holds	[firstLo,firstHi]
+accum(A)=6S psi(A)+corr4(A)	489912010878868416.000000	[489911634653455757, 489912404755213210]	midpoint -8.8255e+09 = -0.0229 half-width	yes, relpos 0.48854	W11bTighterSeed.first
+8*corr4(A0)	130226672699371037490.099162972160	[LOW8,UP8]=[130226648713339139269,130226697590510690908]	+2.3986e+13 / +2.4891e+13	yes: width 48877171551639 (3.75e-07 rel)	P:89-99 + pages
+8*corr4(A0) without quad term	130146960271420665193.956376576	must be >= LOW8=130226648713339139269	-7.9688e+16	NO: outside by 4.4 bracket widths	=> 4th term required
+8*corr4(b0)	130282703457823686203.137306132480	[LOW8,UP8]=[130282679541700998344,130282728273627137617]	+2.3916e+13 / +2.4816e+13	yes: width 48731926139273 (3.74e-07 rel)	P:89-99 + pages
+N2(451942594) tag path	62790431145	62790428849 = p2c(A0) product path	+2296 (3.7e-08)	yes	two code paths
+N3(451942594) tag path	19510459000	19510457458 = p3c(A0)	+1542	yes	two code paths
+N4(451942594) tag path	59409922	59409922 = p4c(A0)	+0	yes (exact)	two code paths
+record r0: u-l	12070157912173742.0000	12070157907646457	+4.5273e+06	yes: u-l <= ours	step is corr4-free
+record r0: v-h	12070157912173742.0000	12070157916358529	-4.1848e+06	yes: ours <= v-h	step is corr4-free
+pCap4/tCap4/qCap4	1776203961/3154891/5603	same (P:22-24)	0	yes	floor(B/563^k)

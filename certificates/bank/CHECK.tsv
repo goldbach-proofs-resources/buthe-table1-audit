@@ -1,0 +1,19 @@
+item	ours	module	verdict	evidence
+smallPrimes (100 项)	primes in [5,562]: 100 个, 首 5 末 557	W:4039 字面量表 (100 项)	MATCH	list equality 逐项
+49 组周期 P_i = ∏ 组内素数	49/49 相等; ΣP_i=2276581, max=174743	W:4060..4396 的 exp_i 与 W:4444 gro	MATCH	SIEVE_GROUPS.tsv 每行 P vs ∏primes
+组内素数划分 = smallPrimes	100 个, 无重复	small_spec W:4041 (p∈ ⇔ p prime ∧ 5≤p≤562)	MATCH	集合相等
+种子 SeedOk (j1偶/j5奇/<2p/整除)	49/49 组全部满足 (共 200 条整除)	F:2189 SeedOk, F:2192 seed_dvd_iff	MATCH	val6(0,j1) % p == 0 等 200 条
+sieve a 全 2^20 bit 位级等价	a∈{0,740740734,22020096,500001947664,500203274256,500404600848}: 全等, popcount=268854/278162/280554/278246/278145/278275	W:4574 sieve_spec (bit j ⇔ Rough 562 (val6 a j))	MATCH	c/rough 独立分段筛 vs py/wheel.py 49 掩码
+popcount(sieve A0) = slot0 计数	278246	W:18294 counts_correct ⇒ (roughRange 562 A0 A0+3145728).card	MATCH	record r0 slot 0 的 2^20 bit 窗口
+r0 的 64 个 slot 计数	mask 路径 [278246, 278210, 278143, 278314]… 合计 17804721	C 分段筛路径 [278246, 278210, 278143, 278314]… 合计 17804721	MATCH	两条独立实现逐 slot 相等
+B = A0 + 158946·3145728	1000002830352	1000002830352	MATCH	Psi14:18-20
+pCap4/tCap4/qCap4 = ⌊B/563^k⌋	1776203961/3154891/5603	1776203961/3154891/5603	MATCH	Psi14:22-24
+K0 = ⌊2^24 ln A0⌋-2 , K1 = ⌊2^24 ln B⌋+2	451942592 , 463571659	451942592 , 463571659	MATCH	Psi14:29-30 (50 位 Decimal 算 ln)
+首个 rough 原子的 tag = K0+2	451942594	451942594	MATCH	tag=⌊2^24 ln n⌋; F:51 TagBound 唯一确定 tg
+单 slot tag 跨度最大值	106	Psi14:31-32「106 keys at A0」; SPAN=1023	MATCH	15936 个 slot 全部 ≤ SPAN
+全 walk tag 范围 ⊂ [K0,K1]	451942594..453545603	451942592..463571659	MATCH	Psi14:27-30 注释「first and last key」
+249 条记录的端点链	a_{k+1}=a_k+201326592, u_k=l_{k+1}, v_k=h_{k+1}: True	Psi14:16067-16315 make3 的 (a,l,h,u,v)	MATCH	chain=True link=True A0=True
+r0: 6S·Σ_{rough∈(a,b]} log j	12070157912173742.00	certified [12069365455678691, 12070950368326295] (u-h, v-l)	MATCH	相对位置 0.5000001 (1=上界), 半宽 792456323802, 偏离中点 2.16e-07
+全 249 条记录同项	249/249 落在证书区间内	249 条 make3 记录各 4 个大整数	MATCH	最坏 |x-中点|/半宽 = 2.23e-07 (record 248)
+5.01e10 数内 rough 原子总数/密度	4433351216 个 = 0.08843652 个/整数	Mertens ∏_{p≤562}(1-1/p) = 0.08842859 个/整数	MATCH	比值 1.000090（5e11 处的正常 Mertens 漂移）；每 val6 候选 0.265310 vs 0.265286
+一条记录的字节数	237.56 B (249 条共 59152 B)	Psi14:16067-16315, 文件 1046906 B	MATCH	固定开销 987754 B + 记录 59152 B

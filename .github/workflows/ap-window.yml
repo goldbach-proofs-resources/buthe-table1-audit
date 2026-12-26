@@ -1,0 +1,21 @@
+name: AP window replay
+on:
+  pull_request:
+    paths:
+      - 'certificates/ap-psi/**'
+      - '.github/workflows/ap-window.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay the sample and all 10,000 windows
+        working-directory: certificates/ap-psi
+        run: python3 verify.py

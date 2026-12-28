@@ -1,0 +1,33 @@
+name: AP consumer sources
+on:
+  pull_request:
+    paths:
+      - 'certificates/ap-consumers/**'
+      - '.github/workflows/ap-consumers.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: goldbach-proofs-resources/goldbach-proofs
+          ref: 2ba35ceefe4174302cc564c9f3b8bd14ba76667f
+          path: pinned
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/gaps.json
+            /lean/Conjectures/Goldbach/FinitePhaseAbelTwoRanges.lean
+            /lean/Conjectures/Goldbach/FixedApThetaHalfBudget.lean
+            /lean/Conjectures/Goldbach/FiniteCollarSignedBudget.lean
+            /lean/Conjectures/Goldbach/FiniteMajorBmorConditionalEnergy.lean
+      - name: Regenerate and compare all Lean sources (no theorem compilation)
+        run: python3 -B certificates/ap-consumers/replay.py --repo pinned --sources-only

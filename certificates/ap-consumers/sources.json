@@ -1,0 +1,13 @@
+{
+  "Conjectures/Goldbach/FinitePhaseAbelTwoRanges": "cfdecb687069c2d0342115d4af2bf6fba351f44a0ed2db618e9d1154ad833519",
+  "Conjectures/Goldbach/FixedApThetaHalfBudget": "af99c2dca24d244e748ac01c0b4fb0066269254b175bb28a143bcebaa611b8e1",
+  "Coarse": "eb6eb53fc853022e7e4395b8cd30e4948f1c12b978cd8cdc6e6a023d50708068",
+  "Progression": "88462e37854a2f347ffc7239ac13bf4e4dbe47a0a15f43404c891ef64b35fa82",
+  "MirrorCutoffs": "39913f62fccd5c447756b76b2ccd73851713a03029905dc06e1122def217592b",
+  "CollarPhase": "2dd4f4e7653a932ac46b2754d18f057cdd2cc828beaf98779b28476f0f0f29ed",
+  "Sharper": "4068895b7135dc3fa40b38a839860bc44889cd69634e9554f4a2829d8081639b",
+  "Collar": "87dff0d7ffe6f2dc020109be61445936b0c3f7b73d22e756198e82c5f504cdcb",
+  "EnergyStrong": "284de0f177feb5ae221b266e436049dd62cd3e8e2d6476c5f41270739d50cbf5",
+  "CollarCore": "dc896e0229b9511af78bc0fb083d9116a75d78d495c355f4d89aa6f0f32ef2f4",
+  "Checks": "d90931965bf565da41ae26f0b280bac20b5ed2f646f3816c43a3d6770a1ac77b"
+}

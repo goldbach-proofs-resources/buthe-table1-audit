@@ -97,6 +97,11 @@ with one axiom + one receipt per row. `receipts/row30.json` is a sample receipt 
 python3 tools/buthe_audit.py        # exit 0 = all 31 rows mutually consistent across sources
 ```
 
+To check the reported zero counts independently, see the
+[FLINT replay](certificates/zero-counts/README.md). It verifies the 31 row
+totals offline and, with the original DNB archive, the counts in 147 height
+bands. This does not verify the weighted sums or the bound on ψ.
+
 ## 7. Files
 
 | Path | What |
